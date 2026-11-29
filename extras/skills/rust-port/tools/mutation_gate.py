@@ -1,0 +1,245 @@
+"""Mutation gate: how many small bugs does a port's check catch? Tests the TEST (the recorded cases), not the port.
+
+cargo-mutants lists every mutant of the port's Rust (operators, conditions, returns); each one is applied to a COPY of
+the crate (so a switched-on module is never touched: a rebuilt rust-anything port goes live to callers ungated),
+filtered by `cargo check` (unviable = does not compile), then judged by the tool's own check (non-zero exit = caught).
+  python mutation_gate.py --crate <rust-anything crate> --file src/port.rs            (check: rust-anything build+diff)
+  python mutation_gate.py --crate <crate> --file src/core.rs --check "<cmd>"           (any check command, run in the copy)
+Tested on a translation-string validator: rust-anything's own recording caught 32% of 94 viable mutants; the
+recording plus fast-anything's samples plus a held-out set caught 95%; every survivor was one equivalent mutant or a
+real input gap. Each MISSED line names the code no recorded case exercises: add inputs for it (record --inputs), rerun.
+Exit 0 when the score reaches --min (default 0.9)."""
+import argparse, ctypes, hashlib, json, os, shutil, subprocess, sys, tempfile, time
+
+ap = argparse.ArgumentParser()
+ap.add_argument("--crate", required=True)
+ap.add_argument("--file", action="append", required=True, help="crate-relative .rs to mutate (repeatable)")
+ap.add_argument("--check", default=None, help='shell command run in the copy; default rust-anything build . && diff .')
+ap.add_argument("--min", type=float, default=0.9)
+ap.add_argument("--max", type=int, default=0, help="test at most N mutants (0 = all)")
+ap.add_argument("--sample", type=int, default=0, help="test a seeded random N of the mutants (big ports)")
+ap.add_argument("--timeout", type=float, default=0, help="seconds per check before the mutant counts as caught (a hang); "
+                "default 4x the baseline check, at least 30")
+ap.add_argument("--mem-mb", type=int, default=3072, help="memory cap per process for every build and test (a Windows job "
+                "object; a mutant's test once reached 10.8 GB, a normal rustc peaked at 1.5 GB); the whole job gets 2x")
+ap.add_argument("--work-dir", default=None, help="where the crate copy and its cargo target dir live; default a short "
+                "folder in %%TEMP%% (a crate deep in the scratchpad hit Windows MAX_PATH in the linker: every mutant unviable)")
+ap.add_argument("-v", "--verbose", action="store_true", help="print every verdict, caught ones too")
+ap.add_argument("--rerun", default=None, help="a previous run's log: test only the mutants it marked MISSED (after adding "
+                "inputs for them: minutes instead of a 30-minute full run on a Lua syntax checker)")
+ap.add_argument("--fast", action="store_true", help="rust-anything crate: replay cases.jsonl through src/port.rs from a "
+                "generated cargo test (no Python, ~30x faster per mutant); confirm the final port with rust-anything diff")
+a = ap.parse_args()
+
+
+def replay_test(crate):
+    """A cargo test that calls every exported port fn on cases.jsonl, from the fn signatures in src/port.rs. Errors agree by
+    exception type (what rust-anything diff compares); an argument the bindings would refuse agrees with any recorded error."""
+    import re
+    src = open(os.path.join(crate, "src", "port.rs"), encoding="utf-8").read()
+    lib = re.search(r'(?m)^name\s*=\s*"([^"]+)"', open(os.path.join(crate, "Cargo.toml"), encoding="utf-8").read()).group(1)
+    conv = {"serde_json::Value": "Some(a.clone())", "Value": "Some(a.clone())", "Option<serde_json::Value>": "Some((!und(a)).then(|| a.clone()))",
+            "Option<Value>": "Some((!und(a)).then(|| a.clone()))", "bool": "a.as_bool()", "i64": "a.as_i64()", "f64": "a.as_f64()",
+            "String": "a.as_str().map(String::from)", "&str": "a.as_str()"}
+    arms = []
+    for name, params in re.findall(r"(?ms)^pub fn (\w+)\s*\((.*?)\)\s*->\s*Result<", src):
+        types = [p.split(":", 1)[1].strip() for p in re.split(r",\s*(?![^<]*>)", params.strip().rstrip(",")) if ":" in p]
+        if any(t not in conv for t in types):
+            return None   # a type this generator does not know: use the slow path
+        # an omitted argument: None for an Option parameter; for any other type the binding fills a Python default this
+        # generator cannot see, so that case is skipped (counted)
+        lets = "".join("        let a = args.get(%d).unwrap_or(&u);\n        if und(a) && !%s { return Skip; }\n        let Some(p%d) = (%s) else { return Bind; };\n"
+                       % (i, "true" if t.startswith("Option<") else "false", i, conv[t]) for i, t in enumerate(types))
+        call = ", ".join("p%d" % i for i in range(len(types)))
+        arms.append('    "%s" => {\n%s        Got(%s::port::%s(%s))\n    }' % (name, lets, lib.replace("-", "_"), name, call))
+    if not arms:
+        return None
+    return r'''//! generated by rust-port mutation_gate.py --fast (lives only in the gate's copy of the crate)
+use serde_json::Value;
+enum R { Got(Result<Value, String>), Bind, Skip }
+use R::{Bind, Got, Skip};
+fn und(a: &Value) -> bool { a.get("$undefined") == Some(&Value::Bool(true)) }
+fn run(f: &str, args: &[Value]) -> R {
+    let u = serde_json::json!({"$undefined": true});
+    match f {
+''' + ",\n".join(arms) + r''',
+        _ => Bind,
+    }
+}
+#[test]
+fn replay_gate() {
+    let text = std::fs::read_to_string(concat!(env!("CARGO_MANIFEST_DIR"), "/cases.jsonl")).expect("cases.jsonl");
+    let (mut n, mut bad, mut skip) = (0, 0, 0);
+    for line in text.lines() {
+        let c: Value = serde_json::from_str(line).expect("case json");
+        let args = c["args"].as_array().cloned().unwrap_or_default();
+        let ok = match run(c["fn"].as_str().unwrap_or(""), &args) {
+            Skip => { skip += 1; continue; }
+            Bind => c.get("error").is_some(),
+            Got(Ok(v)) => c.get("ok") == Some(&v),
+            Got(Err(e)) => c.get("error").and_then(Value::as_str).is_some_and(|w| w.split(':').next() == e.split(':').next()),
+        };
+        n += 1;
+        bad += usize::from(!ok);
+    }
+    eprintln!("replay_gate: {n} cases replayed, {skip} skipped (omitted typed argument)");
+    assert!(n > 0, "no cases");
+    assert_eq!(bad, 0, "{bad} of {n} cases differ");
+}
+'''
+def memcap(mb):
+    """Put this process (and so every build, test and shell it starts) in a job object: each process capped at mb, the
+    job at 2x mb, all killed with this process. The usual job-object memory-cap pattern."""
+    if os.name != "nt":
+        return lambda: 0
+    import ctypes.wintypes as wt
+
+    class Basic(ctypes.Structure):
+        _fields_ = [("a", ctypes.c_int64), ("b", ctypes.c_int64), ("LimitFlags", wt.DWORD), ("c", ctypes.c_size_t),
+                    ("d", ctypes.c_size_t), ("e", wt.DWORD), ("f", ctypes.c_size_t), ("g", wt.DWORD), ("h", wt.DWORD)]
+
+    class Ext(ctypes.Structure):
+        _fields_ = [("Basic", Basic), ("Io", ctypes.c_ulonglong * 6), ("ProcessMemoryLimit", ctypes.c_size_t),
+                    ("JobMemoryLimit", ctypes.c_size_t), ("PeakProcessMemoryUsed", ctypes.c_size_t),
+                    ("PeakJobMemoryUsed", ctypes.c_size_t)]
+    k = ctypes.WinDLL("kernel32", use_last_error=True)
+    k.CreateJobObjectW.restype = k.GetCurrentProcess.restype = wt.HANDLE
+    k.SetInformationJobObject.argtypes = [wt.HANDLE, ctypes.c_int, ctypes.c_void_p, wt.DWORD]
+    k.QueryInformationJobObject.argtypes = [wt.HANDLE, ctypes.c_int, ctypes.c_void_p, wt.DWORD, ctypes.c_void_p]
+    k.AssignProcessToJobObject.argtypes = [wt.HANDLE, wt.HANDLE]
+    job, info = k.CreateJobObjectW(None, None), Ext()
+    info.Basic.LimitFlags = 0x100 | 0x200 | 0x2000      # PROCESS_MEMORY | JOB_MEMORY | KILL_ON_JOB_CLOSE
+    info.ProcessMemoryLimit, info.JobMemoryLimit = mb << 20, 2 * mb << 20
+    if not (job and k.SetInformationJobObject(job, 9, ctypes.byref(info), ctypes.sizeof(info))
+            and k.AssignProcessToJobObject(job, k.GetCurrentProcess())):
+        sys.exit("memory cap: job object setup failed (winerror %d); refusing to run mutants uncapped" % ctypes.get_last_error())
+
+    def peak_mb():
+        k.QueryInformationJobObject(job, 9, ctypes.byref(info), ctypes.sizeof(info), None)
+        return info.PeakProcessMemoryUsed >> 20
+    return peak_mb
+
+
+peak = memcap(a.mem_mb)
+if os.name == "nt":   # idle priority: every build and test inherits it, so the PC's own services keep the CPU: gates
+    try:              # on every core once starved a below-normal background daemon until it quit
+        ctypes.windll.kernel32.SetPriorityClass(ctypes.windll.kernel32.GetCurrentProcess(), 0x40)
+    except Exception:
+        pass
+# a shell without ~/.cargo/bin on PATH (Git Bash here): Windows finds programs on THIS process's PATH, so put it there
+_cb = os.path.join(os.path.expanduser("~"), ".cargo", "bin")
+if not shutil.which("cargo") and os.path.isdir(_cb):
+    os.environ["PATH"] = _cb + os.pathsep + os.environ.get("PATH", "")
+RA = shutil.which("rust-anything") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "bin", "rust-anything.exe")
+check = a.check or '"%s" build . && "%s" diff .' % (RA, RA)
+src = os.path.abspath(a.crate)
+if a.fast and a.check:
+    sys.exit("--fast replaces the check with a generated replay test: pass --fast OR --check, not both")
+if a.fast and not os.path.exists(os.path.join(src, "src", "port.rs")):
+    sys.exit("--fast replays a rust-anything crate (src/port.rs + cases.jsonl). A fast-anything port: keep the logic in a "
+             "pure core crate with tests/replay.rs and pass --check \"cargo test -q --test replay\" (SKILL.md step 5.2)")
+root = a.work_dir or os.path.join(tempfile.gettempdir(), "rpmg-" + hashlib.sha1(os.path.normcase(src).encode()).hexdigest()[:8])
+env = {**os.environ, "CARGO_TARGET_DIR": os.path.join(root, "target")}   # kept between runs: incremental builds
+args = ["cargo", "mutants", "--list", "--json"] + sum((["--file", f] for f in a.file), [])
+mutants = json.loads(subprocess.run(args, cwd=src, capture_output=True, text=True, encoding="utf-8", check=True).stdout)
+if a.rerun:
+    import re
+    want = {m.group(1).strip() for m in re.finditer(r"(?m)^MISSED\s+(.+)$", open(a.rerun, encoding="utf-8", errors="replace").read())}
+    mutants = [m for m in mutants if m["name"] in want]
+    print("--rerun: %d of the %d MISSED mutants in %s still exist" % (len(mutants), len(want), a.rerun))
+    if not mutants:
+        sys.exit(0)
+if a.sample and a.sample < len(mutants):
+    import random
+    mutants = random.Random(1128).sample(mutants, a.sample)
+if a.max:
+    mutants = mutants[:a.max]
+# a fixed place inside the crate's target dir, cleared first: a killed run (TaskStop) never reaches `finally`
+work = os.path.join(root, "copy")
+shutil.rmtree(work, ignore_errors=True)
+copy = os.path.join(work, os.path.basename(src))
+# copyfile, not copy2: a copied file keeping its old mtime looks older than the last mutant's build in the shared target
+# dir, so cargo reused that stale mutant binary for the next baseline (seen as "baseline FAILS" after a finished run)
+shutil.copytree(src, copy, ignore=shutil.ignore_patterns("target", "mutants.out*", "node_modules", ".git"),
+                copy_function=shutil.copyfile)
+good = {f: open(os.path.join(copy, f), encoding="utf-8", newline="").read() for f in {m["file"] for m in mutants}}
+if a.fast:
+    t = replay_test(copy)
+    if t is None:
+        print("--fast: a port signature type the generator does not know; using the tool check instead")
+    else:
+        os.makedirs(os.path.join(copy, "tests"), exist_ok=True)
+        open(os.path.join(copy, "tests", "replay_gate.rs"), "w", encoding="utf-8").write(t)
+        check = "cargo test -q --no-default-features --test replay_gate"   # no python-module feature: plain rlib test
+
+
+class Done:
+    def __init__(s, rc, out):
+        s.returncode, s.stdout, s.stderr, s.timed_out = rc, out, "", rc is None
+
+
+def sh(cmd, timeout=None):
+    # a str is the operator's own --check line (it needs && and quoting, like a Makefile recipe); lists never use a shell.
+    # On a timeout the whole tree dies (taskkill /T): killing the shell alone leaves the looping test running.
+    p = subprocess.Popen(cmd, cwd=copy, env=env, shell=isinstance(cmd, str), stdout=subprocess.PIPE,
+                         stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace")
+    try:
+        out, _ = p.communicate(timeout=timeout)
+        return Done(p.returncode, out or "")
+    except subprocess.TimeoutExpired:
+        subprocess.run(["taskkill", "/T", "/F", "/PID", str(p.pid)] if os.name == "nt" else ["kill", "-9", str(p.pid)],
+                       capture_output=True)
+        p.communicate()
+        return Done(None, "")
+
+
+def apply(text, m):
+    lines = text.splitlines(keepends=True)
+    s, e = m["span"]["start"], m["span"]["end"]
+    off = lambda p: sum(len(l) for l in lines[:p["line"] - 1]) + len(lines[p["line"] - 1][:p["column"] - 1])
+    return text[:off(s)] + m["replacement"] + text[off(e):]
+
+
+tb = time.time(); base = sh(check); tb = time.time() - tb
+if base.returncode:
+    sys.exit("baseline check FAILS before any mutant, fix it first:\n" + (base.stdout + base.stderr)[-1500:])
+tb2 = time.time(); sh(check); tb2 = time.time() - tb2          # the warm time: the first run also built the dependencies
+limit = a.timeout or max(30.0, 4 * tb2)
+print("baseline check passes (%.1f s warm); %d mutants; timeout %.0f s per check; memory cap %d MB per process"
+      % (tb2, len(mutants), limit, a.mem_mb), flush=True)
+caught = missed = unviable = hung = 0; t0 = last = time.time()
+try:
+    for i, m in enumerate(mutants, 1):
+        f = os.path.join(copy, m["file"])
+        open(f, "w", encoding="utf-8", newline="").write(apply(good[m["file"]], m))
+        chk = sh(["cargo", "check", "-q"], 600)
+        if chk.returncode:
+            unviable += 1; verdict = "unviable"
+            if unviable == i == 8:   # nothing compiles: the environment, not the mutants (MAX_PATH, a lock, a toolchain)
+                open(f, "w", encoding="utf-8", newline="").write(good[m["file"]])
+                sys.exit("the first 8 mutants were all unviable: `cargo check` fails for a reason outside the mutants; "
+                         "last output:\n" + chk.stdout[-1500:])
+        else:
+            r = sh(check, limit)
+            if r.timed_out:
+                caught += 1; hung += 1; verdict = "timeout"   # a hang is a caught bug (cargo-mutants counts it so too)
+            elif r.returncode:
+                caught += 1; verdict = "caught"
+            else:
+                missed += 1; verdict = "MISSED"
+        open(f, "w", encoding="utf-8", newline="").write(good[m["file"]])
+        if verdict not in ("caught",) or a.verbose:
+            print("%-8s %s" % (verdict, m["name"]), flush=True)
+        if i % 10 == 0 or time.time() - last > 30:
+            last = time.time()
+            print("[%d/%d] caught %d (%d timeouts), missed %d, unviable %d (%.0f s)" % (
+                i, len(mutants), caught, hung, missed, unviable, time.time() - t0), flush=True)
+finally:
+    shutil.rmtree(work, ignore_errors=True)
+viable = caught + missed
+score = caught / viable if viable else 0.0
+print("%d mutants in %.0f s: %d caught (%d timeouts), %d missed, %d unviable; score %.0f%% (min %.0f%%); peak process "
+      "memory %d MB" % (len(mutants), time.time() - t0, caught, hung, missed, unviable, 100 * score, 100 * a.min, peak()))
+if missed:
+    print("every MISSED line needs an input that reaches it, or a one-line reason it is an equivalent mutant")
+sys.exit(0 if score >= a.min else 1)
