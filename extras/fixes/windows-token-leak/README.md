@@ -26,7 +26,7 @@ MSFT-64668009) but no update, release note or Insider build lists a fix yet. Rem
    `0x7FFFFFFF` into the live value, whatever the registry says. Editing the registry value alone does not help.
 5. **Proof.** Setting the live value to 0 with `SystemParametersInfo` cut leaked tokens from roughly 800-1,100 per
    minute to 100-200 per minute under the same load. After a reboot plus the fix, the paged pool stayed under 1 GB, and
-   four weeks later the token pool was about 250 MB where it had been about 6 GB before.
+   weeks later the token pool was a few hundred MB where it had been several GB before.
 
 ## The fix
 Set the live ForegroundLockTimeout to 0 after every sign-in:
