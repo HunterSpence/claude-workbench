@@ -1,0 +1,17 @@
+{
+  "name": "workbench-biz",
+  "displayName": "Workbench business skills",
+  "version": "0.5.0",
+  "description": "Nine portable skills for product managers and analysts on Claude web, desktop, CLI and ChatGPT: write, improve, de-duplicate and clean up Jira tickets, meeting to actions, status reports, test cases, spreadsheet analysis and branded decks. Instructions only: no scripts, hooks, servers or settings.",
+  "author": {
+    "name": "The claude-workbench contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "jira",
+    "product-management",
+    "productivity",
+    "portable",
+    "workbench"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+ "components": [
+  {"id": "claude-code", "pin": "2.1.354", "probe": ["claude", "--version"], "owner": "IT or you: who may change this pin"},
+  {"id": "git", "pin": "2.56.1", "probe": ["git", "--version"], "owner": "IT"},
+  {"id": "python", "pin": "3.13", "probe": ["py", "-3", "--version"], "owner": "you"}
+ ],
+ "checks": [
+  {"id": "guard-canary", "run": ["py", "-3", "C:/path/to/canary.py"], "timeout": 30, "why": "a command that must be blocked is still blocked"}
+ ],
+ "fresh": [
+  {"id": "last-backup", "path": "C:/path/to/backup.log", "max_hours": 192, "why": "weekly backup plus one day"}
+ ]
+}

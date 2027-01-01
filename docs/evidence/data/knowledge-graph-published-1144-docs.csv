@@ -1,0 +1,9 @@
+# arXiv 2607.26497 v3 table 1 (500 questions, 1144 documents, reader Qwen3.6-27B); read 2026-12-23
+system,build_tokens,tokens_per_question,score
+BM25,0,5.8K,74.7
+File-reading agent,0,226K,77.4
+Dense retrieval,embeddings only,4.9K,58.1
+HippoRAG 2,7.5M,6.5K,66.2
+LinearRAG,embeddings only,5.8K,46.2
+Microsoft GraphRAG,35.1M,10.4K,45.9
+LightRAG,34.6M,8.5K,48.0

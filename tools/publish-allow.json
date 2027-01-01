@@ -1,0 +1,112 @@
+{
+ "version": 1,
+ "allow": [
+  {
+   "glob": "settings/model-evidence.json",
+   "rules": [
+    "P4",
+    "P5"
+   ],
+   "reason": "every row cites a source; the G13 test enforces it"
+  },
+  {
+   "glob": "kb-template/_shared/digests/models-and-tokens.md",
+   "rules": [
+    "P4",
+    "P5"
+   ],
+   "reason": "public vendor and paper citations and generic measurements; every number carries an [S]/[M] marker, enforced by test_seed_pack"
+  },
+  {
+   "glob": "kb-template/_shared/digests/knowledge-layer.md",
+   "rules": [
+    "P4",
+    "P5"
+   ],
+   "reason": "public vendor and paper citations and generic measurements; every number carries an [S]/[M] marker, enforced by test_seed_pack"
+  },
+  {
+   "glob": "kb-template/_shared/digests/retrieval-eval-method.md",
+   "rules": [
+    "P4",
+    "P5"
+   ],
+   "reason": "public vendor and paper citations and generic measurements; every number carries an [S]/[M] marker, enforced by test_seed_pack"
+  },
+  {
+   "glob": "kb-template/_shared/digests/reports-and-pdfs.md",
+   "rules": [
+    "P4",
+    "P5"
+   ],
+   "reason": "public vendor and paper citations and generic measurements; every number carries an [S]/[M] marker, enforced by test_seed_pack"
+  },
+  {
+   "glob": "kb-template/_shared/digests/internal-assistant.md",
+   "rules": [
+    "P4",
+    "P5"
+   ],
+   "reason": "public vendor and paper citations and generic measurements; every number carries an [S]/[M] marker, enforced by test_seed_pack"
+  },
+  {
+   "glob": "kb-template/_shared/digests/enterprise-rag-*.md",
+   "rules": [
+    "P4",
+    "P5"
+   ],
+   "reason": "public citations stay exact; own-run [M] figures are blurred; test_seed_pack enforces markers and rejects exact own-run figures"
+  },
+  {
+   "glob": "kb-template/_shared/digests/ponytail-measurements.md",
+   "rules": [
+    "P4",
+    "P5"
+   ],
+   "reason": "public citations stay exact; own-run [M] figures are two-decimal ratios or whole percentages; test_seed_pack enforces markers and rejects exact own-run figures"
+  },
+  {
+   "glob": "kb-template/_shared/digests/workbench-explainer.md",
+   "rules": [
+    "P4",
+    "P5"
+   ],
+   "reason": "public citations stay exact; own-run [M] figures are two-decimal ratios or whole percentages; test_seed_pack enforces markers and rejects exact own-run figures"
+  },
+  {
+   "glob": "kb-template/_shared/digests/fable-5-2-routing.md",
+   "rules": [
+    "P4",
+    "P5"
+   ],
+   "reason": "public vendor and Artificial Analysis citations stay exact; own-run [M] figures are two-decimal ratios; test_seed_pack enforces markers and rejects exact own-run figures"
+  }
+ ],
+ "binaries": {
+  "kb-template/_shared/digests/workbench-explainer.pdf": {
+   "sha256": "8a9464ccf9b5b80fce976334ede992c3d1053625c4bb44cdecc70a4268d3c238",
+   "checked": "2026-12-23",
+   "how": "text extracted with pdftotext and scanned with this tool"
+  },
+  "kb-template/_shared/digests/workbench-poster.pdf": {
+   "sha256": "13ad82111241d7f259b1e96b669e1dfaa914af9ce03100b59085fba2446ea8ef",
+   "checked": "2026-12-23",
+   "how": "text extracted with pdftotext and scanned with this tool"
+  },
+  "docs/evidence/img/pdf-free-design.png": {
+   "sha256": "5f9d952de76a10404f0e266da652a0e7c16f50195d2cc4810e7fcbb6c1380a0e",
+   "checked": "2026-12-23",
+   "how": "looked at, no private content (invented sample report)"
+  },
+  "docs/evidence/img/pdf-page-parts.png": {
+   "sha256": "69cfda259891727592ee5faef30e5dc7e9a8d8354a18f2c8a04793da421dbb2a",
+   "checked": "2026-12-23",
+   "how": "looked at, no private content (invented sample report)"
+  },
+  "models/find-embedding-model.zip": {
+   "sha256": "89e377c937af56f0f7590cc73305e3bd59a4b871fe7c6b7b4d6726d4d0f75719",
+   "checked": "2026-12-23",
+   "how": "file list read: the public embedding model, its tokenizer and config; hashes are pinned in doc_index.py"
+  }
+ }
+}

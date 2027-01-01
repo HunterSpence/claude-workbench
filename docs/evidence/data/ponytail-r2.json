@@ -1,0 +1,75 @@
+{
+ "about": "Round 2, 2026-10-06. Same twelve tickets, two repetitions, 138 of 144 sessions valid. Opus 5.5 at xhigh, Sonnet 5.5 at high. The plugin was 4.10.0 at level full; plain_block is the 56-word text.",
+ "claude-opus-5-5 xhigh": {
+  "arms": {
+   "none": {
+    "sessions": 24,
+    "usd_per_ticket": 0.699,
+    "turns": 21.0,
+    "source_lines": 96.0,
+    "test_lines": 78.0,
+    "completeness_0_3": 2.92,
+    "overbuild": 0.6
+   },
+   "plain_block": {
+    "sessions": 24,
+    "usd_per_ticket": 0.33,
+    "turns": 12.5,
+    "source_lines": 68.0,
+    "test_lines": 36.0,
+    "completeness_0_3": 2.94,
+    "overbuild": 0.25
+   },
+   "plugin_with_map": {
+    "sessions": 18,
+    "usd_per_ticket": 0.282,
+    "turns": 10.5,
+    "source_lines": 36.0,
+    "test_lines": 19.0,
+    "completeness_0_3": 2.89,
+    "overbuild": 0.03
+   }
+  },
+  "cost_ratio_90ci": {
+   "plain_block / none": [0.51, 0.44, 0.58],
+   "plugin_with_map / none": [0.47, 0.37, 0.59],
+   "plugin_with_map / plain_block": [0.93, 0.81, 1.03]
+  }
+ },
+ "claude-sonnet-5-5 high": {
+  "arms": {
+   "none": {
+    "sessions": 24,
+    "usd_per_ticket": 0.149,
+    "turns": 12.8,
+    "source_lines": 81.0,
+    "test_lines": 47.0,
+    "completeness_0_3": 2.92,
+    "overbuild": 0.46
+   },
+   "plain_block": {
+    "sessions": 24,
+    "usd_per_ticket": 0.101,
+    "turns": 9.2,
+    "source_lines": 48.0,
+    "test_lines": 24.0,
+    "completeness_0_3": 2.85,
+    "overbuild": 0.19
+   },
+   "plugin_with_map": {
+    "sessions": 24,
+    "usd_per_ticket": 0.114,
+    "turns": 9.5,
+    "source_lines": 36.0,
+    "test_lines": 21.0,
+    "completeness_0_3": 2.94,
+    "overbuild": 0.1
+   }
+  },
+  "cost_ratio_90ci": {
+   "plain_block / none": [0.69, 0.59, 0.78],
+   "plugin_with_map / none": [0.77, 0.66, 0.89],
+   "plugin_with_map / plain_block": [1.13, 1.1, 1.17]
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-23",
+ "tool": "@playwright/cli 0.1.27, headless, local pages",
+ "rounds": 10,
+ "note": "ms is wall time of the whole command, process start included",
+ "pages": {
+  "form": "5 fields, 1 button",
+  "table": "200 rows, 400 clickable items",
+  "doc": "60 sections of text"
+ },
+ "result": {
+  "form": {
+   "snapshot": {
+    "chars_printed": 666,
+    "rc": 0,
+    "ms_median": 238,
+    "ms_min": 221,
+    "ms_max": 404
+   },
+   "find": {
+    "chars_printed": 224,
+    "rc": 0,
+    "ms_median": 228,
+    "ms_min": 219,
+    "ms_max": 239
+   },
+   "screenshot": {
+    "chars_printed": 204,
+    "rc": 0,
+    "pixels": [
+     1280,
+     720
+    ],
+    "ms_median": 262,
+    "ms_min": 246,
+    "ms_max": 279
+   }
+  },
+  "table": {
+   "snapshot": {
+    "chars_printed": 60704,
+    "rc": 0,
+    "ms_median": 265,
+    "ms_min": 252,
+    "ms_max": 290
+   },
+   "find": {
+    "chars_printed": 429,
+    "rc": 0,
+    "ms_median": 260,
+    "ms_min": 243,
+    "ms_max": 290
+   },
+   "screenshot": {
+    "chars_printed": 204,
+    "rc": 0,
+    "pixels": [
+     1280,
+     720
+    ],
+    "ms_median": 273,
+    "ms_min": 254,
+    "ms_max": 289
+   }
+  },
+  "doc": {
+   "snapshot": {
+    "chars_printed": 53662,
+    "rc": 0,
+    "ms_median": 244,
+    "ms_min": 223,
+    "ms_max": 268
+   },
+   "find": {
+    "chars_printed": 1874,
+    "rc": 0,
+    "ms_median": 243,
+    "ms_min": 225,
+    "ms_max": 258
+   },
+   "screenshot": {
+    "chars_printed": 204,
+    "rc": 0,
+    "pixels": [
+     1280,
+     720
+    ],
+    "ms_median": 265,
+    "ms_min": 249,
+    "ms_max": 286
+   }
+  },
+  "click": {
+   "rc": [
+    0
+   ],
+   "chars_printed": 285,
+   "ms_median": 793,
+   "ms_min": 774,
+   "ms_max": 827
+  },
+  "start_only": {
+   "ms_median": 217,
+   "ms_min": 209,
+   "ms_max": 231
+  }
+ }
+}

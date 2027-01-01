@@ -1,0 +1,1409 @@
+{
+ "date": "2026-12-23",
+ "builder": "claude-sonnet-5-6, effort high",
+ "judges": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "arms": {
+  "none": "no skill",
+  "new2": "skill before the redesign (tuning brief)",
+  "cur": "skill before the redesign",
+  "pn1": "new template, round 1",
+  "pf1": "rules and checker only, round 1",
+  "pn2": "new template, round 2",
+  "pf2": "rules and checker only, round 2",
+  "pnew": "new template",
+  "free": "rules and checker only",
+  "fin": "the skill as shipped: rules and checker first, page parts as the second way"
+ },
+ "briefs": {
+  "reporth": "tuning: bicycle repair team, 4 pages, 2 runs an arm",
+  "reports": "unseen: school lunch supplier, 3 pages, a table of 12 rows, 3 runs an arm; round 3 is a control of the shipped text"
+ },
+ "files": {
+  "reporth-pn1-1": {
+   "usd": 0.33,
+   "turns": 18,
+   "pages": 4,
+   "defects": [],
+   "notes": [],
+   "words": 764
+  },
+  "reporth-pn1-2": {
+   "usd": 0.35,
+   "turns": 19,
+   "pages": 4,
+   "defects": [],
+   "notes": [],
+   "words": 725
+  },
+  "reporth-pf1-1": {
+   "usd": 0.33,
+   "turns": 15,
+   "pages": 4,
+   "defects": [],
+   "notes": [],
+   "words": 813
+  },
+  "reporth-pf1-2": {
+   "usd": 0.3,
+   "turns": 14,
+   "pages": 4,
+   "defects": [],
+   "notes": [],
+   "words": 843
+  },
+  "reporth-none-1": {
+   "usd": 0.23,
+   "turns": 11,
+   "pages": 4,
+   "defects": [
+    "outline: headings missing from the bookmarks: ['Repair team: third quarter report', 'The quarter in brief', 'Next quarter', 'For the operations manager: is 60 locks enough?', 'Performance against targets']",
+    "metadata: browser fingerprint in ['Creator: Mozilla/5.0 (Windows NT 10.0; Win64; x64', 'Producer: Skia/PDF m159']",
+    "tagged: not a tagged PDF: a screen reader gets no structure"
+   ],
+   "notes": [],
+   "words": 991
+  },
+  "reporth-none-2": {
+   "usd": 0.19,
+   "turns": 12,
+   "pages": 4,
+   "defects": [
+    "outline: no bookmarks although the document has headings",
+    "metadata: browser fingerprint in ['Creator: Mozilla/5.0 (Windows NT 10.0; Win64; x64', 'Producer: Skia/PDF m159']",
+    "alt_text: no text alternative: ['svg without a title', 'svg without a title', 'svg without a title']"
+   ],
+   "notes": [],
+   "words": 966
+  },
+  "reporth-new2-1": {
+   "usd": 0.34,
+   "turns": 17,
+   "pages": 4,
+   "defects": [],
+   "notes": [],
+   "words": 865
+  },
+  "reporth-new2-2": {
+   "usd": 0.28,
+   "turns": 13,
+   "pages": 4,
+   "defects": [],
+   "notes": [],
+   "words": 970
+  },
+  "reporth-pn2-1": {
+   "usd": 0.31,
+   "turns": 15,
+   "pages": 4,
+   "defects": [],
+   "notes": [],
+   "words": 648
+  },
+  "reporth-pn2-2": {
+   "usd": 0.33,
+   "turns": 15,
+   "pages": 4,
+   "defects": [],
+   "notes": [],
+   "words": 595
+  },
+  "reporth-pf2-1": {
+   "usd": 0.34,
+   "turns": 17,
+   "pages": 4,
+   "defects": [],
+   "notes": [],
+   "words": 705
+  },
+  "reporth-pf2-2": {
+   "usd": 0.31,
+   "turns": 14,
+   "pages": 4,
+   "defects": [],
+   "notes": [],
+   "words": 694
+  },
+  "reports-none-1": {
+   "usd": 0.27,
+   "turns": 13,
+   "pages": 3,
+   "defects": [
+    "outline: headings missing from the bookmarks: ['Choosing a school lunch supplier', 'Why a decision is needed', 'Why Hazel', 'What to weigh before deciding', 'All twelve suppliers']",
+    "metadata: browser fingerprint in ['Creator: Mozilla/5.0 (Windows NT 10.0; Win64; x64', 'Producer: Skia/PDF m159']",
+    "tagged: not a tagged PDF: a screen reader gets no structure"
+   ],
+   "notes": [],
+   "words": 876
+  },
+  "reports-cur-1": {
+   "usd": 0.35,
+   "turns": 16,
+   "pages": 3,
+   "defects": [],
+   "notes": [],
+   "words": 968
+  },
+  "reports-pnew-1": {
+   "usd": 0.34,
+   "turns": 17,
+   "pages": 3,
+   "defects": [],
+   "notes": [],
+   "words": 767
+  },
+  "reports-free-1": {
+   "usd": 0.35,
+   "turns": 15,
+   "pages": 3,
+   "defects": [],
+   "notes": [],
+   "words": 825
+  },
+  "reports-none-2": {
+   "usd": 0.23,
+   "turns": 9,
+   "pages": 3,
+   "defects": [
+    "outline: headings missing from the bookmarks: ['Choosing a school lunch supplier', 'Recommendation: award the contract to Hazel, with a trial first', 'What is being decided', 'Why Hazel', 'What to weigh before deciding']",
+    "metadata: browser fingerprint in ['Creator: Mozilla/5.0 (Windows NT 10.0; Win64; x64', 'Producer: Skia/PDF m159']",
+    "tagged: not a tagged PDF: a screen reader gets no structure"
+   ],
+   "notes": [],
+   "words": 887
+  },
+  "reports-cur-2": {
+   "usd": 0.38,
+   "turns": 16,
+   "pages": 3,
+   "defects": [],
+   "notes": [],
+   "words": 1006
+  },
+  "reports-pnew-2": {
+   "usd": 0.35,
+   "turns": 16,
+   "pages": 3,
+   "defects": [],
+   "notes": [],
+   "words": 794
+  },
+  "reports-free-2": {
+   "usd": 0.3,
+   "turns": 14,
+   "pages": 3,
+   "defects": [],
+   "notes": [],
+   "words": 905
+  },
+  "reports-none-3": {
+   "usd": 0.28,
+   "turns": 17,
+   "pages": 3,
+   "defects": [
+    "outline: headings missing from the bookmarks: ['Choosing a school lunch supplier', 'Background', 'Why Hazel', 'The closest alternatives', 'What to weigh before deciding']",
+    "metadata: browser fingerprint in ['Creator: Mozilla/5.0 (Windows NT 10.0; Win64; x64', 'Producer: Skia/PDF m159']",
+    "tagged: not a tagged PDF: a screen reader gets no structure"
+   ],
+   "notes": [],
+   "words": 1086
+  },
+  "reports-cur-3": {
+   "usd": 0.38,
+   "turns": 17,
+   "pages": 3,
+   "defects": [],
+   "notes": [],
+   "words": 1044
+  },
+  "reports-pnew-3": {
+   "usd": 0.42,
+   "turns": 20,
+   "pages": 3,
+   "defects": [],
+   "notes": [],
+   "words": 910
+  },
+  "reports-free-3": {
+   "usd": 0.35,
+   "turns": 13,
+   "pages": 3,
+   "defects": [],
+   "notes": [],
+   "words": 935
+  },
+  "reports-fin-1": {
+   "usd": 0.33,
+   "turns": 13,
+   "pages": 3,
+   "defects": [],
+   "notes": [],
+   "words": 791
+  },
+  "reports-fin-2": {
+   "usd": 0.36,
+   "turns": 14,
+   "pages": 3,
+   "defects": [],
+   "notes": [],
+   "words": 937
+  },
+  "reports-fin-3": {
+   "usd": 0.36,
+   "turns": 15,
+   "pages": 3,
+   "defects": [],
+   "notes": [],
+   "words": 919
+  }
+ },
+ "judge": {
+  "reporth": {
+   "opus 1": {
+    "reporth-pf1-2": {
+     "message": 9,
+     "layout": 8,
+     "type": 9,
+     "data": 9,
+     "finish": 8,
+     "mean": 8.6,
+     "worst": "\"Not yet met\" is in success teal, contradicting the card's orange warning edge."
+    },
+    "reporth-new2-1": {
+     "message": 7,
+     "layout": 6,
+     "type": 6,
+     "data": 7,
+     "finish": 6,
+     "mean": 6.4,
+     "worst": "Page 1 scorecard repeats the four cards above it, then leaves the bottom empty."
+    },
+    "reporth-pf1-1": {
+     "message": 10,
+     "layout": 9,
+     "type": 9,
+     "data": 9,
+     "finish": 8,
+     "mean": 9.0,
+     "worst": "Value labels in the out-of-service chart sit at inconsistent depths; 97 drops below the target line."
+    },
+    "reporth-new2-2": {
+     "message": 6,
+     "layout": 5,
+     "type": 6,
+     "data": 7,
+     "finish": 5,
+     "mean": 5.8,
+     "worst": "Generic title, and page 2 table repeats both charts' monthly figures."
+    },
+    "reporth-none-1": {
+     "message": 7,
+     "layout": 7,
+     "type": 7,
+     "data": 6,
+     "finish": 6,
+     "mean": 6.6,
+     "worst": "Target line runs into the 84 label; all bars one blue, no before/after emphasis."
+    },
+    "reporth-none-2": {
+     "message": 8,
+     "layout": 8,
+     "type": 7,
+     "data": 8,
+     "finish": 8,
+     "mean": 7.8,
+     "worst": "Text-heavy pages with very small chart labels; the lock decision is explained only on page 4."
+    },
+    "reporth-pn1-2": {
+     "message": 9,
+     "layout": 6,
+     "type": 8,
+     "data": 8,
+     "finish": 5,
+     "mean": 7.2,
+     "worst": "Page 4 ends early, leaving roughly the bottom quarter empty."
+    },
+    "reporth-pn1-1": {
+     "message": 9,
+     "layout": 8,
+     "type": 9,
+     "data": 8,
+     "finish": 7,
+     "mean": 8.2,
+     "worst": "Page 1 spends a full-width table on trivial fleet facts instead of results."
+    }
+   },
+   "opus 2": {
+    "reporth-pn2-2": {
+     "message": 9,
+     "layout": 7,
+     "type": 8,
+     "data": 8,
+     "finish": 6,
+     "mean": 7.6,
+     "worst": "Bottom third of page 4 is empty; page 3 also ends early."
+    },
+    "reporth-none-2": {
+     "message": 7,
+     "layout": 7,
+     "type": 7,
+     "data": 8,
+     "finish": 7,
+     "mean": 7.2,
+     "worst": "Text-heavy pages; actions table repeated on pages 1 and 4."
+    },
+    "reporth-new2-1": {
+     "message": 6,
+     "layout": 6,
+     "type": 6,
+     "data": 7,
+     "finish": 5,
+     "mean": 6.0,
+     "worst": "Page 1 scorecard repeats the four KPI boxes directly above it."
+    },
+    "reporth-none-1": {
+     "message": 7,
+     "layout": 6,
+     "type": 6,
+     "data": 7,
+     "finish": 6,
+     "mean": 6.4,
+     "worst": "Target line runs into the 84 label; all bars same blue, no emphasis."
+    },
+    "reporth-new2-2": {
+     "message": 7,
+     "layout": 6,
+     "type": 6,
+     "data": 6,
+     "finish": 6,
+     "mean": 6.2,
+     "worst": "Page 2 table repeats the monthly figures already shown in both charts."
+    },
+    "reporth-pn2-1": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 9,
+     "finish": 7,
+     "mean": 8.2,
+     "worst": "Empty lower part of page 4 and blank space beside complaints chart."
+    },
+    "reporth-pf2-2": {
+     "message": 8,
+     "layout": 8,
+     "type": 8,
+     "data": 9,
+     "finish": 7,
+     "mean": 8.0,
+     "worst": "Lock order decision absent from page 1; page 3 ends with empty space."
+    },
+    "reporth-pf2-1": {
+     "message": 8,
+     "layout": 8,
+     "type": 9,
+     "data": 9,
+     "finish": 7,
+     "mean": 8.2,
+     "worst": "Page 4 is loose and plain, with actions out of date order."
+    }
+   },
+   "sonnet 1": {
+    "reporth-pf1-1": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 9,
+     "finish": 9,
+     "mean": 8.6,
+     "worst": "Small grey footnotes and card captions are faint and hard to read in print."
+    },
+    "reporth-pn1-1": {
+     "message": 9,
+     "layout": 7,
+     "type": 8,
+     "data": 8,
+     "finish": 8,
+     "mean": 8.0,
+     "worst": "Trivial 'service at a glance' table wastes prime space on page one."
+    },
+    "reporth-pn1-2": {
+     "message": 8,
+     "layout": 7,
+     "type": 8,
+     "data": 8,
+     "finish": 6,
+     "mean": 7.4,
+     "worst": "Page four is over a third empty; header line wraps before '8 October'."
+    },
+    "reporth-new2-1": {
+     "message": 7,
+     "layout": 7,
+     "type": 6,
+     "data": 7,
+     "finish": 7,
+     "mean": 6.8,
+     "worst": "Crowded opening paragraph and tiny card captions bury the lock decision."
+    },
+    "reporth-new2-2": {
+     "message": 6,
+     "layout": 5,
+     "type": 6,
+     "data": 6,
+     "finish": 6,
+     "mean": 5.8,
+     "worst": "Monthly table repeats both charts; generic title hides the point."
+    },
+    "reporth-pf1-2": {
+     "message": 8,
+     "layout": 9,
+     "type": 8,
+     "data": 9,
+     "finish": 8,
+     "mean": 8.4,
+     "worst": "'Not yet met' is teal like successes; lock order not flagged as decision."
+    },
+    "reporth-none-2": {
+     "message": 7,
+     "layout": 7,
+     "type": 7,
+     "data": 7,
+     "finish": 8,
+     "mean": 7.2,
+     "worst": "Dense, repetitive prose and duplicate action tables; page-two heading says nothing."
+    },
+    "reporth-none-1": {
+     "message": 6,
+     "layout": 6,
+     "type": 7,
+     "data": 5,
+     "finish": 7,
+     "mean": 6.2,
+     "worst": "All-blue charts hide the change; target line unlabelled and collides with '84'."
+    }
+   },
+   "sonnet 2": {
+    "reporth-pf2-2": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 9,
+     "finish": 8,
+     "mean": 8.4,
+     "worst": "Lock-order decision waits until page 3; page 1 omits the action."
+    },
+    "reporth-pn2-1": {
+     "message": 8,
+     "layout": 7,
+     "type": 8,
+     "data": 8,
+     "finish": 7,
+     "mean": 7.6,
+     "worst": "Waffle's ragged 17-column grid makes 31 of 84 hard to read."
+    },
+    "reporth-pn2-2": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 8,
+     "finish": 8,
+     "mean": 8.2,
+     "worst": "Oversized waffle dominates page 3, while pages 3–4 end with large voids."
+    },
+    "reporth-none-2": {
+     "message": 7,
+     "layout": 6,
+     "type": 7,
+     "data": 7,
+     "finish": 6,
+     "mean": 6.6,
+     "worst": "Dense, repetitive prose and duplicated action tables bury the lock decision."
+    },
+    "reporth-none-1": {
+     "message": 5,
+     "layout": 6,
+     "type": 7,
+     "data": 6,
+     "finish": 7,
+     "mean": 6.2,
+     "worst": "Generic title and bullet-heavy pages make the reader hunt for status."
+    },
+    "reporth-pf2-1": {
+     "message": 8,
+     "layout": 8,
+     "type": 8,
+     "data": 8,
+     "finish": 7,
+     "mean": 7.8,
+     "worst": "Target legends crowd month labels; page 4 actions are out of date order."
+    },
+    "reporth-new2-2": {
+     "message": 6,
+     "layout": 5,
+     "type": 5,
+     "data": 6,
+     "finish": 6,
+     "mean": 5.6,
+     "worst": "Month table repeats both charts; KPI card text is tiny and cramped."
+    },
+    "reporth-new2-1": {
+     "message": 7,
+     "layout": 7,
+     "type": 6,
+     "data": 7,
+     "finish": 7,
+     "mean": 6.8,
+     "worst": "Scorecard repeats the KPI cards, whose small text is hard to read."
+    }
+   }
+  },
+  "reports": {
+   "opus 1": {
+    "reports-none-1": {
+     "message": 7,
+     "layout": 5,
+     "type": 6,
+     "data": 6,
+     "finish": 4,
+     "mean": 5.6,
+     "worst": "Page 3 cost chart is jammed against text; its heading sits lower than other pages."
+    },
+    "reports-none-3": {
+     "message": 7,
+     "layout": 6,
+     "type": 6,
+     "data": 8,
+     "finish": 6,
+     "mean": 6.6,
+     "worst": "Dense, text-heavy pages; narrow risk column wraps to six lines beside empty cells."
+    },
+    "reports-pnew-3": {
+     "message": 9,
+     "layout": 8,
+     "type": 9,
+     "data": 8,
+     "finish": 7,
+     "mean": 8.2,
+     "worst": "Leftover file name \"facts.md\" in source note; \"Alder (present)\" wraps, breaking table rhythm."
+    },
+    "reports-free-2": {
+     "message": 9,
+     "layout": 8,
+     "type": 9,
+     "data": 9,
+     "finish": 7,
+     "mean": 8.4,
+     "worst": "Budget line lacks a direct label and crowds the value labels; page 2 ends early."
+    },
+    "reports-pnew-2": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 8,
+     "finish": 7,
+     "mean": 8.0,
+     "worst": "Budget drawn as a sixth bar, not a line; half-empty score box on page 2."
+    },
+    "reports-none-2": {
+     "message": 7,
+     "layout": 6,
+     "type": 6,
+     "data": 7,
+     "finish": 5,
+     "mean": 6.2,
+     "worst": "Bottom fifth of page 2 is empty; over-budget bars look the same as others."
+    },
+    "reports-cur-1": {
+     "message": 9,
+     "layout": 7,
+     "type": 7,
+     "data": 9,
+     "finish": 7,
+     "mean": 7.8,
+     "worst": "Scatter chart has no axis values; heavy green table headers crowd the dense pages."
+    },
+    "reports-cur-3": {
+     "message": 8,
+     "layout": 7,
+     "type": 7,
+     "data": 9,
+     "finish": 6,
+     "mean": 7.4,
+     "worst": "Trial-bar line strikes through Larch's 96.4% label; page 3 bottom is empty."
+    },
+    "reports-free-3": {
+     "message": 10,
+     "layout": 9,
+     "type": 9,
+     "data": 9,
+     "finish": 7,
+     "mean": 8.8,
+     "worst": "Trial row's bar on the timeline is misaligned, and page 3 ends early."
+    },
+    "reports-cur-2": {
+     "message": 8,
+     "layout": 6,
+     "type": 7,
+     "data": 8,
+     "finish": 6,
+     "mean": 7.0,
+     "worst": "Page 1 crams two charts, cards and text; scatter is squashed without axis values."
+    },
+    "reports-free-1": {
+     "message": 9,
+     "layout": 9,
+     "type": 9,
+     "data": 9,
+     "finish": 9,
+     "mean": 9.0,
+     "worst": "Small timeline and caption text; score-weight bar uses unrelated extra colours."
+    },
+    "reports-pnew-1": {
+     "message": 9,
+     "layout": 9,
+     "type": 9,
+     "data": 8,
+     "finish": 8,
+     "mean": 8.6,
+     "worst": "Yearly cost against budget appears only as a table; key growth caveat in small grey text."
+    }
+   },
+   "opus 2": {
+    "reports-cur-2": {
+     "message": 8,
+     "layout": 6,
+     "type": 7,
+     "data": 7,
+     "finish": 6,
+     "mean": 6.8,
+     "worst": "Page 1 crammed; scatter squashed without axis values, stat cards tight against paragraph."
+    },
+    "reports-cur-3": {
+     "message": 8,
+     "layout": 7,
+     "type": 7,
+     "data": 9,
+     "finish": 6,
+     "mean": 7.4,
+     "worst": "97% line strikes through Larch's 96.4% label; bottom of page 3 left empty."
+    },
+    "reports-free-2": {
+     "message": 9,
+     "layout": 8,
+     "type": 9,
+     "data": 8,
+     "finish": 8,
+     "mean": 8.4,
+     "worst": "Budget line unlabelled on chart, crowding value labels; near-identical score bars add little."
+    },
+    "reports-pnew-2": {
+     "message": 9,
+     "layout": 8,
+     "type": 9,
+     "data": 7,
+     "finish": 7,
+     "mean": 8.0,
+     "worst": "Budget drawn as separate dashed bar, so overspend is hard to see; half-empty score box."
+    },
+    "reports-pnew-3": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 6,
+     "finish": 7,
+     "mean": 7.6,
+     "worst": "Source note leaks 'facts.md'; column chart's budget line is hidden behind bars."
+    },
+    "reports-none-1": {
+     "message": 6,
+     "layout": 5,
+     "type": 6,
+     "data": 6,
+     "finish": 5,
+     "mean": 5.6,
+     "worst": "Page 1 bottom quarter empty while page 3 is crammed; Hazel not highlighted in cost chart."
+    },
+    "reports-free-3": {
+     "message": 10,
+     "layout": 9,
+     "type": 9,
+     "data": 9,
+     "finish": 6,
+     "mean": 8.6,
+     "worst": "Timeline's trial row marker and text sit out of line; page 3 ends early."
+    },
+    "reports-free-1": {
+     "message": 9,
+     "layout": 9,
+     "type": 9,
+     "data": 9,
+     "finish": 9,
+     "mean": 9.0,
+     "worst": "Cost chart and Cedar comparison come late; small grey notes under page 2 table."
+    },
+    "reports-cur-1": {
+     "message": 9,
+     "layout": 7,
+     "type": 7,
+     "data": 8,
+     "finish": 8,
+     "mean": 7.8,
+     "worst": "Dense pages with heavy green table headers; scatter axes carry no values."
+    },
+    "reports-pnew-1": {
+     "message": 9,
+     "layout": 9,
+     "type": 9,
+     "data": 7,
+     "finish": 7,
+     "mean": 8.2,
+     "worst": "Annual cost against budget shown only as table, no chart; key growth text in small grey."
+    },
+    "reports-none-3": {
+     "message": 7,
+     "layout": 6,
+     "type": 6,
+     "data": 8,
+     "finish": 6,
+     "mean": 6.6,
+     "worst": "Text-heavy with generic title; narrow risk column wraps into a seven-line block."
+    },
+    "reports-none-2": {
+     "message": 6,
+     "layout": 6,
+     "type": 6,
+     "data": 6,
+     "finish": 6,
+     "mean": 6.0,
+     "worst": "Cost chart colours all bars alike, hiding over-budget suppliers; large gap below page 2."
+    }
+   },
+   "opus 3": {
+    "reports-none-1": {
+     "message": 7,
+     "layout": 5,
+     "type": 6,
+     "data": 6,
+     "finish": 4,
+     "mean": 5.6,
+     "worst": "Page 3 cost chart is jammed against its intro text; page 1 bottom left empty."
+    },
+    "reports-free-3": {
+     "message": 10,
+     "layout": 8,
+     "type": 8,
+     "data": 8,
+     "finish": 7,
+     "mean": 8.2,
+     "worst": "Scatter axes show only odd values (58, 85, 91), making the scale hard to read."
+    },
+    "reports-none-2": {
+     "message": 7,
+     "layout": 6,
+     "type": 6,
+     "data": 6,
+     "finish": 6,
+     "mean": 6.2,
+     "worst": "Cost bars all one blue, so over-budget Cedar and Alder do not stand out."
+    },
+    "reports-none-3": {
+     "message": 7,
+     "layout": 6,
+     "type": 6,
+     "data": 8,
+     "finish": 6,
+     "mean": 6.6,
+     "worst": "Dense, text-heavy pages; chart's failure notes sit far from their bars."
+    },
+    "reports-fin-3": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 8,
+     "finish": 6,
+     "mean": 7.8,
+     "worst": "Budget line breaks into separate dashes between bars and has no direct label."
+    },
+    "reports-fin-2": {
+     "message": 9,
+     "layout": 7,
+     "type": 8,
+     "data": 7,
+     "finish": 6,
+     "mean": 7.4,
+     "worst": "Scatter labels Dogwood and Gorse collide with gridline and axis; axis ticks are irregular."
+    },
+    "reports-free-1": {
+     "message": 9,
+     "layout": 9,
+     "type": 9,
+     "data": 9,
+     "finish": 8,
+     "mean": 8.8,
+     "worst": "Page 3 is table-heavy, and its closing callout wraps to a lone 'June.'"
+    },
+    "reports-fin-1": {
+     "message": 9,
+     "layout": 9,
+     "type": 8,
+     "data": 9,
+     "finish": 8,
+     "mean": 8.6,
+     "worst": "Budget line is unlabelled on the chart; explained only in the small caption."
+    },
+    "reports-free-2": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 8,
+     "finish": 7,
+     "mean": 8.0,
+     "worst": "Cost bars follow no value order, and the budget line crowds the value labels."
+    }
+   },
+   "sonnet 1": {
+    "reports-cur-1": {
+     "message": 9,
+     "layout": 7,
+     "type": 7,
+     "data": 7,
+     "finish": 7,
+     "mean": 7.4,
+     "worst": "Scatter plot has no axis values, so price and taste cannot be read."
+    },
+    "reports-none-1": {
+     "message": 7,
+     "layout": 6,
+     "type": 7,
+     "data": 7,
+     "finish": 6,
+     "mean": 6.6,
+     "worst": "Cost chart is buried on page 3; page 1 ends with a large gap."
+    },
+    "reports-free-2": {
+     "message": 9,
+     "layout": 9,
+     "type": 9,
+     "data": 9,
+     "finish": 8,
+     "mean": 8.8,
+     "worst": "Score bars for failed suppliers look as strong as those for eligible ones."
+    },
+    "reports-pnew-3": {
+     "message": 9,
+     "layout": 8,
+     "type": 9,
+     "data": 7,
+     "finish": 8,
+     "mean": 8.2,
+     "worst": "Column chart crowds value labels against the budget line, blurring who exceeds it."
+    },
+    "reports-pnew-2": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 7,
+     "finish": 8,
+     "mean": 8.0,
+     "worst": "Budget drawn as an extra dashed bar instead of a reference line."
+    },
+    "reports-pnew-1": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 7,
+     "finish": 7,
+     "mean": 7.8,
+     "worst": "No cost chart; budget comparison is left to a text table."
+    },
+    "reports-free-3": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 9,
+     "finish": 8,
+     "mean": 8.4,
+     "worst": "Page 1 is crowded with boxes, figures, chart and callouts competing."
+    },
+    "reports-none-3": {
+     "message": 7,
+     "layout": 6,
+     "type": 7,
+     "data": 6,
+     "finish": 6,
+     "mean": 6.4,
+     "worst": "Score chart duplicates the table, while cost against budget gets no chart."
+    },
+    "reports-cur-3": {
+     "message": 8,
+     "layout": 8,
+     "type": 7,
+     "data": 8,
+     "finish": 7,
+     "mean": 7.6,
+     "worst": "Dense page 1 prose ends in a tiny, cramped source note."
+    },
+    "reports-none-2": {
+     "message": 7,
+     "layout": 6,
+     "type": 6,
+     "data": 6,
+     "finish": 5,
+     "mean": 6.0,
+     "worst": "Over-budget bars look identical to others; pages have no numbers or footer."
+    },
+    "reports-free-1": {
+     "message": 8,
+     "layout": 9,
+     "type": 9,
+     "data": 9,
+     "finish": 8,
+     "mean": 8.6,
+     "worst": "Decision box sits below the intro and figures, delaying the request."
+    },
+    "reports-cur-2": {
+     "message": 8,
+     "layout": 7,
+     "type": 7,
+     "data": 7,
+     "finish": 6,
+     "mean": 7.0,
+     "worst": "Cramped small charts; cost chart has no heading and scatter no values."
+    }
+   },
+   "sonnet 2": {
+    "reports-cur-1": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 7,
+     "finish": 8,
+     "mean": 8.0,
+     "worst": "Scatter plot has no numeric ticks on either axis."
+    },
+    "reports-none-3": {
+     "message": 7,
+     "layout": 6,
+     "type": 7,
+     "data": 7,
+     "finish": 7,
+     "mean": 6.8,
+     "worst": "Generic title and text-heavy pages; cost comparison has no chart."
+    },
+    "reports-pnew-3": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 7,
+     "finish": 7,
+     "mean": 7.8,
+     "worst": "Internal file name \"facts.md\" left in the page 3 source note."
+    },
+    "reports-pnew-2": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 7,
+     "finish": 8,
+     "mean": 8.0,
+     "worst": "Budget drawn as a dashed bar, weaker than a reference line."
+    },
+    "reports-none-2": {
+     "message": 6,
+     "layout": 6,
+     "type": 6,
+     "data": 6,
+     "finish": 5,
+     "mean": 5.8,
+     "worst": "No footers or page numbers; plain, document-like pages with generic title."
+    },
+    "reports-cur-2": {
+     "message": 8,
+     "layout": 7,
+     "type": 7,
+     "data": 8,
+     "finish": 7,
+     "mean": 7.4,
+     "worst": "Crowded page 1, with a squashed scatter plot lacking axis values."
+    },
+    "reports-free-2": {
+     "message": 9,
+     "layout": 8,
+     "type": 9,
+     "data": 8,
+     "finish": 8,
+     "mean": 8.4,
+     "worst": "Failing suppliers get the same dark score bars as qualifying ones."
+    },
+    "reports-pnew-1": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 7,
+     "finish": 8,
+     "mean": 8.0,
+     "worst": "Chart of score weights spends space on four trivial numbers."
+    },
+    "reports-free-1": {
+     "message": 9,
+     "layout": 9,
+     "type": 9,
+     "data": 8,
+     "finish": 9,
+     "mean": 8.8,
+     "worst": "Decision box sits below the headline figures, delaying the request."
+    },
+    "reports-free-3": {
+     "message": 10,
+     "layout": 8,
+     "type": 8,
+     "data": 8,
+     "finish": 8,
+     "mean": 8.4,
+     "worst": "Page 1 is crowded with boxes, figures, chart and callouts."
+    },
+    "reports-none-1": {
+     "message": 6,
+     "layout": 6,
+     "type": 7,
+     "data": 6,
+     "finish": 6,
+     "mean": 6.2,
+     "worst": "\"Price per meal\" header stacks three lines; large gap on page 1."
+    },
+    "reports-cur-3": {
+     "message": 8,
+     "layout": 7,
+     "type": 7,
+     "data": 8,
+     "finish": 8,
+     "mean": 7.6,
+     "worst": "Dense running text on page 1 under a title that says nothing."
+    }
+   },
+   "sonnet 3": {
+    "reports-none-1": {
+     "message": 7,
+     "layout": 6,
+     "type": 6,
+     "data": 6,
+     "finish": 7,
+     "mean": 6.4,
+     "worst": "Cramped cost chart with dashed line and labels squeezed between text blocks."
+    },
+    "reports-fin-2": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 7,
+     "finish": 7,
+     "mean": 7.8,
+     "worst": "Scatter has arbitrary y ticks; Dogwood and Gorse labels crowd the axis."
+    },
+    "reports-none-3": {
+     "message": 7,
+     "layout": 6,
+     "type": 6,
+     "data": 7,
+     "finish": 7,
+     "mean": 6.6,
+     "worst": "Dense text-heavy pages; chart annotations float far right, detached from bars."
+    },
+    "reports-fin-1": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 8,
+     "finish": 8,
+     "mean": 8.2,
+     "worst": "Cost chart heading talks about scores, but the chart shows only cost."
+    },
+    "reports-none-2": {
+     "message": 7,
+     "layout": 6,
+     "type": 6,
+     "data": 5,
+     "finish": 6,
+     "mean": 6.0,
+     "worst": "Cost chart all blue and unsorted; over-budget suppliers barely stand out."
+    },
+    "reports-fin-3": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 9,
+     "finish": 8,
+     "mean": 8.4,
+     "worst": "Small grey tile captions of uneven length weaken page 1 rhythm."
+    },
+    "reports-free-1": {
+     "message": 9,
+     "layout": 9,
+     "type": 8,
+     "data": 9,
+     "finish": 8,
+     "mean": 8.6,
+     "worst": "Page 1 is busy; timeline and tile captions use very small text."
+    },
+    "reports-free-3": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 8,
+     "finish": 7,
+     "mean": 8.0,
+     "worst": "Page 1 crowded with stacked boxes, tiles, chart and callout."
+    },
+    "reports-free-2": {
+     "message": 8,
+     "layout": 7,
+     "type": 8,
+     "data": 7,
+     "finish": 7,
+     "mean": 7.4,
+     "worst": "Unlabelled budget line squeezed between bar ends and value labels."
+    }
+   }
+  }
+ },
+ "arm_means": {
+  "reporth round 1": {
+   "new2": {
+    "mean": 6.2,
+    "low": 5.8,
+    "high": 6.6,
+    "opus": 6.1,
+    "sonnet": 6.3,
+    "message": 6.5,
+    "layout": 5.8,
+    "type": 6,
+    "data": 6.8,
+    "finish": 6,
+    "files": 2,
+    "files_with_defects": 0,
+    "usd": 0.31
+   },
+   "none": {
+    "mean": 6.95,
+    "low": 6.4,
+    "high": 7.5,
+    "opus": 7.2,
+    "sonnet": 6.7,
+    "message": 7,
+    "layout": 7,
+    "type": 7,
+    "data": 6.5,
+    "finish": 7.2,
+    "files": 2,
+    "files_with_defects": 2,
+    "usd": 0.21
+   },
+   "pf1": {
+    "mean": 8.65,
+    "low": 8.5,
+    "high": 8.8,
+    "opus": 8.8,
+    "sonnet": 8.5,
+    "message": 9,
+    "layout": 8.5,
+    "type": 8.5,
+    "data": 9,
+    "finish": 8.2,
+    "files": 2,
+    "files_with_defects": 0,
+    "usd": 0.32
+   },
+   "pn1": {
+    "mean": 7.7,
+    "low": 7.3,
+    "high": 8.1,
+    "opus": 7.7,
+    "sonnet": 7.7,
+    "message": 8.8,
+    "layout": 7,
+    "type": 8.2,
+    "data": 8,
+    "finish": 6.5,
+    "files": 2,
+    "files_with_defects": 0,
+    "usd": 0.34
+   }
+  },
+  "reporth round 2": {
+   "new2": {
+    "mean": 6.15,
+    "low": 5.9,
+    "high": 6.4,
+    "opus": 6.1,
+    "sonnet": 6.2,
+    "message": 6.5,
+    "layout": 6,
+    "type": 5.8,
+    "data": 6.5,
+    "finish": 6,
+    "files": 2,
+    "files_with_defects": 0,
+    "usd": 0.31
+   },
+   "none": {
+    "mean": 6.6,
+    "low": 6.3,
+    "high": 6.9,
+    "opus": 6.8,
+    "sonnet": 6.4,
+    "message": 6.5,
+    "layout": 6.2,
+    "type": 6.8,
+    "data": 7,
+    "finish": 6.5,
+    "files": 2,
+    "files_with_defects": 2,
+    "usd": 0.21
+   },
+   "pf2": {
+    "mean": 8.1,
+    "low": 8.0,
+    "high": 8.2,
+    "opus": 8.1,
+    "sonnet": 8.1,
+    "message": 8.2,
+    "layout": 8,
+    "type": 8.2,
+    "data": 8.8,
+    "finish": 7.2,
+    "files": 2,
+    "files_with_defects": 0,
+    "usd": 0.33
+   },
+   "pn2": {
+    "mean": 7.9,
+    "low": 7.9,
+    "high": 7.9,
+    "opus": 7.9,
+    "sonnet": 7.9,
+    "message": 8.8,
+    "layout": 7.5,
+    "type": 8,
+    "data": 8.2,
+    "finish": 7,
+    "files": 2,
+    "files_with_defects": 0,
+    "usd": 0.32
+   }
+  },
+  "reports": {
+   "cur": {
+    "mean": 7.43,
+    "low": 7.05,
+    "high": 7.75,
+    "opus": 7.37,
+    "sonnet": 7.5,
+    "message": 8.3,
+    "layout": 7,
+    "type": 7.1,
+    "data": 7.9,
+    "finish": 6.8,
+    "files": 3,
+    "files_with_defects": 0,
+    "usd": 0.37
+   },
+   "free": {
+    "mean": 8.63,
+    "low": 8.5,
+    "high": 8.85,
+    "opus": 8.7,
+    "sonnet": 8.57,
+    "message": 9.2,
+    "layout": 8.6,
+    "type": 8.8,
+    "data": 8.7,
+    "finish": 7.9,
+    "files": 3,
+    "files_with_defects": 0,
+    "usd": 0.33
+   },
+   "none": {
+    "mean": 6.2,
+    "low": 6.0,
+    "high": 6.6,
+    "opus": 6.1,
+    "sonnet": 6.3,
+    "message": 6.7,
+    "layout": 5.8,
+    "type": 6.3,
+    "data": 6.6,
+    "finish": 5.6,
+    "files": 3,
+    "files_with_defects": 3,
+    "usd": 0.26
+   },
+   "pnew": {
+    "mean": 8.03,
+    "low": 7.95,
+    "high": 8.15,
+    "opus": 8.1,
+    "sonnet": 7.97,
+    "message": 9,
+    "layout": 8.2,
+    "type": 8.4,
+    "data": 7.2,
+    "finish": 7.4,
+    "files": 3,
+    "files_with_defects": 0,
+    "usd": 0.37
+   }
+  },
+  "reports control": {
+   "fin": {
+    "mean": 8.03,
+    "low": 7.6,
+    "high": 8.4,
+    "opus": 7.93,
+    "sonnet": 8.13,
+    "message": 9,
+    "layout": 8,
+    "type": 8,
+    "data": 8,
+    "finish": 7.2,
+    "files": 3,
+    "files_with_defects": 0,
+    "usd": 0.35
+   },
+   "free": {
+    "mean": 8.17,
+    "low": 7.7,
+    "high": 8.7,
+    "opus": 8.33,
+    "sonnet": 8.0,
+    "message": 9,
+    "layout": 8.2,
+    "type": 8.2,
+    "data": 8.2,
+    "finish": 7.3,
+    "files": 3,
+    "files_with_defects": 0,
+    "usd": 0.33
+   },
+   "none": {
+    "mean": 6.23,
+    "low": 6.0,
+    "high": 6.6,
+    "opus": 6.13,
+    "sonnet": 6.33,
+    "message": 7,
+    "layout": 5.8,
+    "type": 6,
+    "data": 6.3,
+    "finish": 6,
+    "files": 3,
+    "files_with_defects": 3,
+    "usd": 0.26
+   }
+  }
+ },
+ "cost_usd": {
+  "builds": 7.65,
+  "judges": 2.69
+ }
+}

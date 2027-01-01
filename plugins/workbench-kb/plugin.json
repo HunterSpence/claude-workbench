@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "workbench-kb",
+  "version": "0.5.0",
+  "description": "A Markdown knowledge base with SQLite full-text search, an append-only journal, a lock-protected active-context writer, size caps, and a save skill that never pushes anywhere unless you configure a remote and ask for it.",
+  "author": {
+    "name": "The claude-workbench contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "knowledge-base",
+    "memory",
+    "search",
+    "workbench"
+  ],
+  "extensions": {
+    "com.openai": {
+      "hooks": {},
+      "interface": {
+        "displayName": "Workbench knowledge base",
+        "category": "Productivity"
+      }
+    }
+  }
+}

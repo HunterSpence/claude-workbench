@@ -1,0 +1,47 @@
+# Tool routing (use these without being asked)
+
+MCP tool schemas are deferred at startup: search with ToolSearch before you **ever claim a
+configured tool is unavailable**. A server that "failed to connect" is a connection failure, not a
+missing capability: say so and let the user fix it; never silently route around it.
+
+## By task
+- **Web research:** one fact: WebSearch inline; a lookup across several sources: the `searcher`
+  agent; long-form or comparison research: the `researcher` agent or the `research` skill. A 403 is not "unreadable": say which fetcher failed. A
+  captcha needs the user. WebSearch is one per-session budget shared with
+  every subagent: plan research fan-outs around it.
+- **Work documents:** `find` searches one local index over synced work libraries, captured pages
+  and the kit's how-tos; cite the originals.
+- **Which knowledge tool** (guide 54): `find` for documents, `kb_search` for curated notes, `ctx` for past
+  sessions, the code graph for symbols, WebSearch for the outside.
+- **Office output:** `office-pptx`, `office-xlsx` and `office-docx` build files, `pdf-report` a report PDF; `office-render`
+  renders them so you check the result first, and scrubs hidden content from a copy. Editing inside
+  Office: the Claude for Microsoft 365 add-ins.
+- **GitHub:** the `gh` CLI against your enterprise host (`--hostname`, or `GH_HOST`); the `github`
+  skill covers the details.
+- **Framework or SDK docs:** the vendor's site through WebFetch, or a docs MCP. Claude models, pricing, limits and evals: the bundled `claude-api` skill, never memory.
+- **Code graph:** `rules/code-graph.md`. **Browser:** `rules/browser.md`.
+- **Reports** meant for someone else: an Artifact link when your Claude offers Artifacts, else a
+  Markdown file in the workspace, with its path.
+- **Review:** the bundled `/code-review`, `/security-review` for the branch's security diff,
+  `/simplify` for cleanup.
+- **How-to guides:** search them with `find` (its root `howto`); read on demand, never always-loaded.
+
+## Skills (use them when the task fits, unasked; invoke as `/workbench-core:<name>`)
+`cascade` (fix, build, refactor, migrate) · `ratchet` (fix and re-audit until clean) · `handoff` · `spawn` ·
+`research` · `setup-audit` · `build-github-repo` · `github` · `repo-review` (read-only review of a foreign repo) ·
+`repo-fix` · `skill-scan` · `find` · `office-*` · `ui-build` · `/workbench-kb:save` · `humanizer` (prose a person will
+read) · `grilling` (stress-test a plan) · `playwright-cli` · `kit-update` ("check the new stuff and go"). Not installed? Say so and do the task without it.
+- User-invoked only (the model cannot start them: suggest, never start): `setup`, `vdi-drive`, `laptop-audit`, `cleanup`
+  (suggest `setup` for onboarding while USER.md holds placeholders), `/workbench-capture:capture`, `/workbench-capture:ingest`, and
+  the authoring and admin skills `mcp-heal`, `plugin-factory`, `plugin-review`, `web-packager`,
+  `mcp-builder` (also REST to MCP), `app-navigator` and `brand-spec`.
+
+## MCP servers
+- Keep one golden config as the single source of truth (`{{WORKBENCH_HOME}}/kit/mcp/README.md`)
+  and change it rather than hand-editing `~/.claude.json`. A managed MCP list wins over it.
+
+## What a subagent inherits
+Subagents load your CLAUDE.md, its imports and the project CLAUDE.md, **except `searcher`** (its
+rules are in its own file) and the built-in `Explore` and `Plan` agents, which load none of it. The
+profiles turn those two off; where they are on, never give them work that touches servers, money or
+policy.

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "workbench-core",
+  "version": "0.5.0",
+  "description": "Agent personas, workflow skills, and stdlib-only hooks: session start, statusline, read-flood check, journal checkpoints, credential check.",
+  "author": {
+    "name": "The claude-workbench contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "hooks",
+    "skills",
+    "agents",
+    "workbench"
+  ],
+  "extensions": {
+    "com.openai": {
+      "hooks": {},
+      "interface": {
+        "displayName": "Workbench core",
+        "category": "Productivity"
+      }
+    }
+  }
+}

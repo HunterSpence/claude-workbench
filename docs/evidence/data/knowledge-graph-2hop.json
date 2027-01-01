@@ -1,0 +1,65 @@
+{
+ "what": "questions whose every needed note is visible (first 10 hits plus a block of 3 more; A1 and A0pp: 5 more)",
+ "links": 4734,
+ "notes": 1307,
+ "arms": {
+  "A0": "first 10 hits only",
+  "A0p": "next 3 hits (control, same space)",
+  "A0pp": "next 5 hits",
+  "A1": "link neighbours of the first 3 hits by number of links",
+  "A2": "hits 11 to 100 that are link neighbours of the first 3",
+  "A3": "A2 plus notes sharing a rare id",
+  "A4": "second keyword search with words of the first hits, no graph",
+  "A5": "A2 on a shuffled graph (control)"
+ },
+ "dev_18": {
+  "A0": 9,
+  "A0p": 10,
+  "A0pp": 10,
+  "A1": 9,
+  "A2": 10,
+  "A3": 10,
+  "A4": 10,
+  "A5": 9
+ },
+ "confirm_23": {
+  "A0": 10,
+  "A0p": 13,
+  "A0pp": 15,
+  "A1": 11,
+  "A2": 15,
+  "A3": 15,
+  "A4": 14,
+  "A5": 11
+ },
+ "confirm_rows_showing_a_retired_note": {
+  "A0": 0,
+  "A0p": 3,
+  "A0pp": 5,
+  "A1": 11,
+  "A2": 2,
+  "A3": 1,
+  "A4": 4,
+  "A5": 1
+ },
+ "mark": "A2 or A3 at least 3 above A0p",
+ "decision": "reject",
+ "title_and_id_links_2026_12_22": {
+  "missed_notes": [
+   56,
+   58
+  ],
+  "recovered_by_title_and_rare_id_links": [
+   18,
+   22
+  ],
+  "recovered_by_printing_hits_11_to_20": [
+   17,
+   20
+  ],
+  "forms": [
+   "as typed",
+   "in natural language"
+  ]
+ }
+}

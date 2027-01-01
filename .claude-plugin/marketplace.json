@@ -1,0 +1,36 @@
+{
+  "name": "workbench",
+  "description": "claude-workbench: a portable Claude Code setup. Install from a local, pinned copy of a tagged release.",
+  "owner": {
+    "name": "The claude-workbench contributors"
+  },
+  "metadata": {
+    "version": "0.5.0"
+  },
+  "plugins": [
+    {
+      "name": "workbench-core",
+      "source": "./plugins/workbench-core",
+      "description": "Personas, workflow skills and session hooks.",
+      "category": "productivity"
+    },
+    {
+      "name": "workbench-kb",
+      "source": "./plugins/workbench-kb",
+      "description": "Markdown knowledge base, full-text search and the save skill.",
+      "category": "productivity"
+    },
+    {
+      "name": "workbench-biz",
+      "source": "./plugins/workbench-biz",
+      "description": "Nine portable work skills for Claude web, desktop and CLI, four of them for Jira tickets.",
+      "category": "productivity"
+    },
+    {
+      "name": "workbench-capture",
+      "source": "./plugins/workbench-capture",
+      "description": "Opt-in, read-only capture of intranet pages and shared files, and experimental mail and meeting ingest.",
+      "category": "productivity"
+    }
+  ]
+}

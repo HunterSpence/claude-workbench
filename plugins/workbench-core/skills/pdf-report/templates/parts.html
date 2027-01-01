@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Water meters, half-year report</title>
+<!-- parts.html: every page part of report.css once, with invented content. Copy the parts you need into your own file, not the page.
+     Build: build_pdf.py parts.html --out parts.pdf --style report -->
+<style>
+@page { @bottom-left { content: "Water meters, half-year report · Source: meter database"; } }
+/* brand tokens go here, for example: :root { --color-accent: #0a6b5e; --font-body: Calibri, Arial, sans-serif; } */
+</style>
+</head>
+<body>
+<main>
+<header class="title">
+<p class="kicker">Town water service · January to June · for the service board, 4 July</p>
+<h1>Leaks are found twice as fast; replacing old meters is behind plan</h1>
+<p class="lead">Crews now find a leak in <strong>4 days</strong>, inside the target. Only <strong>310 of 500</strong> old meters are replaced, because one fitter post is empty.</p>
+</header>
+
+<div class="facts">
+<div><span>Median days to find a leak, June</span><b>4</b><p><strong>Met.</strong> Target 5. January: 9.</p></div>
+<div class="miss"><span>Old meters replaced, January to June</span><b>310</b><p><strong>Not met.</strong> Target 500.</p></div>
+</div>
+
+<div class="decide">
+<h2>To decide on 4 July</h2>
+<p><strong>Hire one fitter for six months (cost 21,000).</strong> With the present crew the plan ends in February instead of November.</p>
+</div>
+
+<h2>Finding leaks</h2>
+<figure>
+<h3>Median days to find a leak, by month</h3>
+<div class="cols" style="--max:10; --target:5">
+<div style="--v:9"><i><b>9</b></i><span>January</span></div>
+<div style="--v:9.5"><i><b>9.5</b></i><span>February</span></div>
+<div style="--v:8"><i><b>8</b></i><span>March</span></div>
+<div class="mark" style="--v:6"><small>Night readings start, 1 April</small><i><b>6</b></i><span>April</span></div>
+<div class="mark" style="--v:5"><i><b>5</b></i><span>May</span></div>
+<div class="mark" style="--v:4"><i><b>4</b></i><span>June</span></div>
+<em>Target: 5</em>
+</div>
+<figcaption>Dark columns: months with night readings. June is the first month under the target.</figcaption>
+</figure>
+
+<div class="two">
+<figure>
+<h3>Leaks found, by place</h3>
+<div class="bars" style="--max:48">
+<div class="mark" style="--v:48"><span>House pipe</span><i></i><b>48</b></div>
+<div style="--v:21"><span>Street main</span><i></i><b>21</b></div>
+<div style="--v:9"><span>Garden tap</span><i></i><b>9</b></div>
+</div>
+</figure>
+<div class="panel">
+<h3>What the crews say</h3>
+<ul><li>Night readings work without extra shifts.</li><li>House owners answer within a week.</li></ul>
+</div>
+</div>
+
+<h2>Replacing old meters</h2>
+<table>
+<thead><tr><th>District</th><th class="num">Planned</th><th class="num">Replaced</th><th class="num">Still to do</th><th class="bar">Share done</th></tr></thead>
+<tbody>
+<tr><td>Old town</td><td class="num">180</td><td class="num">165</td><td class="num">15</td><td class="bar"><i style="--v:92"></i>92%</td></tr>
+<tr class="pick"><td>Harbour</td><td class="num">220</td><td class="num">60</td><td class="num">160</td><td class="bar"><i style="--v:27"></i>27%</td></tr>
+<tr><td>Hillside</td><td class="num">100</td><td class="num">85</td><td class="num">15</td><td class="bar"><i style="--v:85"></i>85%</td></tr>
+<tr class="total"><td>Total</td><td class="num">500</td><td class="num">310</td><td class="num">190</td><td class="bar"><i style="--v:62"></i>62%</td></tr>
+</tbody>
+</table>
+
+<h2>Next steps</h2>
+<table class="plan">
+<thead><tr><th>When</th><th>What</th><th>Who</th></tr></thead>
+<tbody>
+<tr><td>4 July</td><td>Decide on the fitter post</td><td>Service board</td></tr>
+<tr><td>1 August</td><td>Start with the Harbour district</td><td>Crew lead</td></tr>
+</tbody>
+</table>
+
+<p class="sources">Source of all figures: meter database and crew log, January to June. Invented sample data.</p>
+</main>
+</body>
+</html>

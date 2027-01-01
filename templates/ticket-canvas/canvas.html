@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<title>Ticket canvas</title>
+<style>
+  body { font: 14px/1.45 var(--font-sans, system-ui, sans-serif); margin: 0; padding: 12px; }
+  h1 { font-size: 16px; margin: 0 0 4px; }
+  article { border: 1px solid color-mix(in srgb, currentColor 25%, transparent); border-radius: 8px; padding: 10px 12px; margin: 10px 0; }
+  h2 { font-size: 14px; margin: 0; overflow-wrap: anywhere; }
+  dt { font-weight: 600; margin-top: 8px; }
+  dd { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+  del, ins { display: block; text-decoration: none; padding: 2px 6px; border-left: 3px solid; }
+  del { border-color: #c0392b; } ins { border-color: #1e8449; }
+  button { font: inherit; padding: 8px 14px; border-radius: 8px; border: 1px solid currentColor; cursor: pointer; }
+  button:disabled { opacity: .5; cursor: default; }
+</style>
+<h1 id="title">Waiting for a preview</h1>
+<p id="note"></p>
+<main id="tickets"></main>
+<button id="write" disabled>Write tickets</button>
+<p id="status" role="status"></p>
+<script>
+// A plain MCP App: JSON-RPC over postMessage, no library and nothing loaded from another host. Every value from a ticket
+// goes in as textContent, because ticket text can hold anything.
+const $ = (id) => document.getElementById(id);
+const el = (tag, text) => Object.assign(document.createElement(tag), { textContent: text ?? "" });
+const waiting = new Map();
+let nextId = 1, preview = null, token = null, key = null;
+
+const post = (message) => parent.postMessage({ jsonrpc: "2.0", ...message }, "*");
+const request = (method, params) => new Promise((ok, fail) => {
+  const id = nextId++;
+  waiting.set(id, { ok, fail });
+  post({ id, method, params });
+});
+
+function show(result) {
+  const data = result.structuredContent;
+  if (result.isError || !data?.preview_id) {
+    $("title").textContent = "No preview";
+    $("note").textContent = result.content?.find((c) => c.type === "text")?.text ?? "";
+    return;
+  }
+  preview = data;
+  token = result._meta?.["ticket-canvas/confirm"] ?? null;
+  key = "canvas-" + preview.preview_id;             // one preview, one key: a double click or a retry cannot write twice
+  $("title").textContent = `${preview.tickets.length} ticket(s) for ${preview.project}`;
+  $("note").textContent = token ? "Nothing is written yet. Read every ticket, then write them."
+                                : "This app cannot confirm for you here. Answer the question in the chat instead.";
+  $("tickets").replaceChildren(...preview.tickets.map(card));
+  $("write").disabled = !token;
+  $("status").textContent = "";
+  size();
+}
+
+function card(ticket) {
+  const box = el("article"), list = el("dl");
+  box.dataset.ref = ticket.ref;
+  box.append(el("h2", ticket.key ? `${ticket.ref}: change ${ticket.key}` : `${ticket.ref}: new ${ticket.issue_type}`), list);
+  for (const c of ticket.changes) {
+    const value = el("dd");
+    if (ticket.key) {
+      const before = el("del"), after = el("ins");
+      before.append(el("strong", "Before: "), c.before || "(empty)");
+      after.append(el("strong", "After: "), c.after || "(empty)");
+      value.append(before, after);
+    } else value.textContent = c.after;
+    list.append(el("dt", c.field), value);
+  }
+  for (const w of ticket.warnings) box.append(el("p", "Check: " + w));
+  if (!ticket.changes.length) box.append(el("p", "No change"));
+  return box;
+}
+
+$("write").onclick = async () => {
+  $("write").disabled = true;
+  $("status").textContent = "Writing...";
+  try {
+    const result = await request("tools/call", { name: "commit_batch",
+      arguments: { preview_id: preview.preview_id, idempotency_key: key, confirm_token: token } });
+    const done = result.structuredContent?.tickets;
+    if (result.isError || !done) throw new Error(result.content?.[0]?.text ?? "no answer");
+    for (const t of done) {
+      const line = el("p", [t.status, t.key, t.message].filter(Boolean).join(" · "));
+      [...$("tickets").children].find((a) => a.dataset.ref === t.ref)?.append(line);
+    }
+    const written = done.filter((t) => ["created", "changed", "unchanged"].includes(t.status)).length;
+    $("note").textContent = "";
+    $("status").textContent = `${written} of ${done.length} written.` + (written < done.length ? " Read the lines on the other tickets." : "");
+  } catch (e) {
+    $("status").textContent = "Not confirmed as written: " + e.message;
+    $("write").disabled = false;                    // the same key makes a second click safe
+  }
+  size();
+};
+
+const size = () => post({ method: "ui/notifications/size-changed", params: { height: document.documentElement.scrollHeight } });
+
+addEventListener("message", (event) => {
+  if (event.source !== parent || event.data?.jsonrpc !== "2.0") return;
+  const { id, method, params, result, error } = event.data;
+  if (method === "ui/notifications/tool-result") show(params);
+  else if (method === "ping") post({ id, result: {} });
+  else if (method === "ui/resource-teardown") post({ id, result: {} });
+  else if (method === undefined && waiting.has(id)) {
+    const { ok, fail } = waiting.get(id);
+    waiting.delete(id);
+    error ? fail(new Error(error.message)) : ok(result);
+  }
+});
+
+request("ui/initialize", { protocolVersion: "2026-01-26", appInfo: { name: "ticket-canvas", version: "1.0.0" }, appCapabilities: {} })
+  .then(() => post({ method: "ui/notifications/initialized" }));
+</script>
+</html>

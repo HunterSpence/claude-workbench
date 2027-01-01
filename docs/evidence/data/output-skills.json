@@ -1,0 +1,1731 @@
+{
+ "date": "2026-12-23",
+ "builder": "claude-sonnet-5-6, effort high",
+ "judge": "claude-opus-5-6, effort high, blind, two shuffles",
+ "runs_per_cell": 2,
+ "arms": {
+  "old": "old skill",
+  "new": "new skill, first version",
+  "new2": "new skill, final version",
+  "none": "no skill"
+ },
+ "briefs": {
+  "deck, report, page": "brief 1: evening opening of libraries",
+  "deckh, reporth, pageh": "brief 2, written after the last change to the skills: bicycle repair team"
+ },
+ "text_fit": {
+  "boxes": 120,
+  "both_overflow": 53,
+  "both_fit": 67,
+  "missed": 0,
+  "false_alarm": 0,
+  "median_height_error": 0.0,
+  "worst_height_error": 0.187
+ },
+ "office_designs": {
+  "designs": 43,
+  "old": {
+   "decks": 43,
+   "decks_with_defect": 43,
+   "defects": {
+    "overlap": 129,
+    "overflow": 56,
+    "off_slide": 57
+   },
+   "decks_per_rule": {
+    "overlap": 43,
+    "overflow": 32,
+    "off_slide": 23
+   }
+  },
+  "new_first_try": {
+   "decks_with_defect": 28,
+   "defects": {
+    "contrast": 46,
+    "off_slide": 39,
+    "overflow": 21,
+    "overlap": 10,
+    "font": 1
+   }
+  },
+  "new_after_fixes": {
+   "decks": 43,
+   "decks_with_defect": 1,
+   "defects": {
+    "overlap": 1
+   },
+   "decks_per_rule": {
+    "overlap": 1
+   }
+  },
+  "powerpoint_measured": {
+   "text_shapes": 420,
+   "over": 2
+  }
+ },
+ "web_seeded_faults": {
+  "faults": 9,
+  "old_found": 3,
+  "new_found": 9
+ },
+ "runs": {
+  "deck-none-1": {
+   "cost_usd": 0.36,
+   "turns": 15,
+   "seconds_to_nearest_5": 105,
+   "slides": 8,
+   "layouts": 5,
+   "words": 786,
+   "native_charts": 3,
+   "tables": 4,
+   "anthropic_validate": "pass",
+   "ours": {
+    "DEFECT:alt_text": 4
+   },
+   "powerpoint_overflow": 0
+  },
+  "deck-old-1": {
+   "cost_usd": 0.51,
+   "turns": 25,
+   "seconds_to_nearest_5": 130,
+   "slides": 8,
+   "layouts": 6,
+   "words": 544,
+   "native_charts": 2,
+   "tables": 1,
+   "anthropic_validate": "pass",
+   "ours": {
+    "DEFECT:alt_text": 3,
+    "WARN:hard_colour": 1
+   },
+   "powerpoint_overflow": 0
+  },
+  "page-old-1": {
+   "cost_usd": 0.37,
+   "turns": 26,
+   "seconds_to_nearest_5": 135,
+   "main": [],
+   "empty": [],
+   "loading": [],
+   "error": []
+  },
+  "report-old-1": {
+   "cost_usd": 0.27,
+   "turns": 11,
+   "seconds_to_nearest_5": 70,
+   "words": 1000,
+   "pages": 5,
+   "defects": []
+  },
+  "deck-new-1": {
+   "cost_usd": 0.4,
+   "turns": 25,
+   "seconds_to_nearest_5": 90,
+   "slides": 8,
+   "layouts": 5,
+   "words": 630,
+   "native_charts": 2,
+   "tables": 3,
+   "anthropic_validate": "pass",
+   "ours": {},
+   "powerpoint_overflow": 0
+  },
+  "page-none-1": {
+   "cost_usd": 0.22,
+   "turns": 9,
+   "seconds_to_nearest_5": 70,
+   "main": [],
+   "empty": [],
+   "loading": [],
+   "error": []
+  },
+  "deck-new-2": {
+   "cost_usd": 0.5,
+   "turns": 26,
+   "seconds_to_nearest_5": 105,
+   "slides": 8,
+   "layouts": 5,
+   "words": 617,
+   "native_charts": 2,
+   "tables": 4,
+   "anthropic_validate": "pass",
+   "ours": {},
+   "powerpoint_overflow": 0
+  },
+  "deck-none-2": {
+   "cost_usd": 0.36,
+   "turns": 14,
+   "seconds_to_nearest_5": 95,
+   "slides": 8,
+   "layouts": 6,
+   "words": 712,
+   "native_charts": 2,
+   "tables": 2,
+   "anthropic_validate": "pass",
+   "ours": {
+    "DEFECT:alt_text": 2,
+    "DEFECT:overlap": 1
+   },
+   "powerpoint_overflow": 0
+  },
+  "deck-old-2": {
+   "cost_usd": 0.4,
+   "turns": 20,
+   "seconds_to_nearest_5": 90,
+   "slides": 8,
+   "layouts": 7,
+   "words": 614,
+   "native_charts": 2,
+   "tables": 2,
+   "anthropic_validate": "pass",
+   "ours": {
+    "DEFECT:alt_text": 2
+   },
+   "powerpoint_overflow": 0
+  },
+  "page-new-1": {
+   "cost_usd": 0.4,
+   "turns": 27,
+   "seconds_to_nearest_5": 115,
+   "main": [],
+   "empty": [],
+   "loading": [],
+   "error": []
+  },
+  "page-new-2": {
+   "cost_usd": 0.36,
+   "turns": 20,
+   "seconds_to_nearest_5": 120,
+   "main": [],
+   "empty": [],
+   "loading": [],
+   "error": []
+  },
+  "page-none-2": {
+   "cost_usd": 0.29,
+   "turns": 15,
+   "seconds_to_nearest_5": 105,
+   "main": [],
+   "empty": [],
+   "loading": [],
+   "error": []
+  },
+  "page-old-2": {
+   "cost_usd": 0.35,
+   "turns": 20,
+   "seconds_to_nearest_5": 100,
+   "main": [],
+   "empty": [],
+   "loading": [],
+   "error": []
+  },
+  "report-new-1": {
+   "cost_usd": 0.32,
+   "turns": 13,
+   "seconds_to_nearest_5": 85,
+   "words": 1020,
+   "pages": 5,
+   "defects": []
+  },
+  "report-new-2": {
+   "cost_usd": 0.35,
+   "turns": 14,
+   "seconds_to_nearest_5": 95,
+   "words": 1102,
+   "pages": 5,
+   "defects": []
+  },
+  "report-none-1": {
+   "cost_usd": 0.25,
+   "turns": 8,
+   "seconds_to_nearest_5": 80,
+   "words": 1092,
+   "pages": 5,
+   "defects": [
+    "outline: no bookmarks although the document has headings",
+    "metadata: browser fingerprint in ['Creator: Mozilla/5.0 (Windows NT 10.0; Win64; x64', 'Producer: Skia/PDF m159']"
+   ]
+  },
+  "report-none-2": {
+   "cost_usd": 0.32,
+   "turns": 17,
+   "seconds_to_nearest_5": 105,
+   "words": 1156,
+   "pages": 5,
+   "defects": [
+    "outline: no bookmarks although the document has headings",
+    "metadata: browser fingerprint in ['Creator: Mozilla/5.0 (Windows NT 10.0; Win64; x64', 'Producer: Skia/PDF m159']"
+   ]
+  },
+  "report-old-2": {
+   "cost_usd": 0.33,
+   "turns": 15,
+   "seconds_to_nearest_5": 85,
+   "words": 971,
+   "pages": 5,
+   "defects": []
+  },
+  "deck-new2-1": {
+   "cost_usd": 0.49,
+   "turns": 28,
+   "seconds_to_nearest_5": 105,
+   "slides": 8,
+   "layouts": 5,
+   "words": 681,
+   "native_charts": 2,
+   "tables": 4,
+   "anthropic_validate": "pass",
+   "ours": {},
+   "powerpoint_overflow": 0
+  },
+  "deck-new2-2": {
+   "cost_usd": 0.57,
+   "turns": 34,
+   "seconds_to_nearest_5": 125,
+   "slides": 8,
+   "layouts": 5,
+   "words": 687,
+   "native_charts": 2,
+   "tables": 4,
+   "anthropic_validate": "pass",
+   "ours": {},
+   "powerpoint_overflow": 0
+  },
+  "report-new2-1": {
+   "cost_usd": 0.42,
+   "turns": 17,
+   "seconds_to_nearest_5": 125,
+   "words": 1313,
+   "pages": 5,
+   "defects": []
+  },
+  "report-new2-2": {
+   "cost_usd": 0.36,
+   "turns": 16,
+   "seconds_to_nearest_5": 100,
+   "words": 1242,
+   "pages": 5,
+   "defects": []
+  },
+  "deckh-new2-1": {
+   "cost_usd": 0.39,
+   "turns": 24,
+   "seconds_to_nearest_5": 90,
+   "slides": 6,
+   "layouts": 3,
+   "words": 364,
+   "native_charts": 2,
+   "tables": 3,
+   "anthropic_validate": "pass",
+   "ours": {},
+   "powerpoint_overflow": 0
+  },
+  "deckh-none-1": {
+   "cost_usd": 0.22,
+   "turns": 11,
+   "seconds_to_nearest_5": 70,
+   "slides": 6,
+   "layouts": 4,
+   "words": 352,
+   "native_charts": 2,
+   "tables": 3,
+   "anthropic_validate": "pass",
+   "ours": {
+    "DEFECT:alt_text": 5,
+    "WARN:topic_title": 1
+   },
+   "powerpoint_overflow": 0
+  },
+  "deckh-old-1": {
+   "cost_usd": 0.37,
+   "turns": 21,
+   "seconds_to_nearest_5": 85,
+   "slides": 6,
+   "layouts": 4,
+   "words": 347,
+   "native_charts": 2,
+   "tables": 2,
+   "anthropic_validate": "pass",
+   "ours": {
+    "DEFECT:alt_text": 4,
+    "WARN:topic_title": 1
+   },
+   "powerpoint_overflow": 0
+  },
+  "pageh-new2-1": {
+   "cost_usd": 0.45,
+   "turns": 20,
+   "seconds_to_nearest_5": 160,
+   "main": [],
+   "empty": [],
+   "loading": [],
+   "error": []
+  },
+  "pageh-none-1": {
+   "cost_usd": 0.23,
+   "turns": 10,
+   "seconds_to_nearest_5": 85,
+   "main": [],
+   "empty": [],
+   "loading": [],
+   "error": []
+  },
+  "pageh-old-1": {
+   "cost_usd": 0.46,
+   "turns": 29,
+   "seconds_to_nearest_5": 135,
+   "main": [],
+   "empty": [],
+   "loading": [],
+   "error": []
+  },
+  "reporth-new2-1": {
+   "cost_usd": 0.34,
+   "turns": 17,
+   "seconds_to_nearest_5": 80,
+   "words": 865,
+   "pages": 4,
+   "defects": []
+  },
+  "reporth-none-1": {
+   "cost_usd": 0.23,
+   "turns": 11,
+   "seconds_to_nearest_5": 70,
+   "words": 991,
+   "pages": 4,
+   "defects": [
+    "outline: headings missing from the bookmarks: ['Repair team: third quarter report', 'The quarter in brief', 'Next quarter', 'For the operations manager: is 60 locks enough?', 'Performance against targets']",
+    "metadata: browser fingerprint in ['Creator: Mozilla/5.0 (Windows NT 10.0; Win64; x64', 'Producer: Skia/PDF m159']",
+    "tagged: not a tagged PDF: a screen reader gets no structure"
+   ]
+  },
+  "reporth-old-1": {
+   "cost_usd": 0.31,
+   "turns": 17,
+   "seconds_to_nearest_5": 80,
+   "words": 850,
+   "pages": 4,
+   "defects": []
+  },
+  "deckh-new2-2": {
+   "cost_usd": 0.37,
+   "turns": 23,
+   "seconds_to_nearest_5": 75,
+   "slides": 6,
+   "layouts": 4,
+   "words": 375,
+   "native_charts": 4,
+   "tables": 3,
+   "anthropic_validate": "pass",
+   "ours": {
+    "WARN:topic_title": 1
+   },
+   "powerpoint_overflow": 0
+  },
+  "deckh-none-2": {
+   "cost_usd": 0.33,
+   "turns": 17,
+   "seconds_to_nearest_5": 90,
+   "slides": 6,
+   "layouts": 3,
+   "words": 326,
+   "native_charts": 2,
+   "tables": 3,
+   "anthropic_validate": "pass",
+   "ours": {
+    "DEFECT:alt_text": 5,
+    "WARN:empty_half": 1,
+    "WARN:topic_title": 1
+   },
+   "powerpoint_overflow": 0
+  },
+  "deckh-old-2": {
+   "cost_usd": 0.36,
+   "turns": 19,
+   "seconds_to_nearest_5": 80,
+   "slides": 6,
+   "layouts": 3,
+   "words": 277,
+   "native_charts": 2,
+   "tables": 3,
+   "anthropic_validate": "pass",
+   "ours": {
+    "DEFECT:alt_text": 5,
+    "WARN:topic_title": 1,
+    "WARN:no_source": 1
+   },
+   "powerpoint_overflow": 0
+  },
+  "pageh-new2-2": {
+   "cost_usd": 0.5,
+   "turns": 33,
+   "seconds_to_nearest_5": 135,
+   "main": [],
+   "empty": [],
+   "loading": [],
+   "error": []
+  },
+  "pageh-none-2": {
+   "cost_usd": 0.28,
+   "turns": 13,
+   "seconds_to_nearest_5": 100,
+   "main": [],
+   "empty": [],
+   "loading": [],
+   "error": []
+  },
+  "pageh-old-2": {
+   "cost_usd": 0.45,
+   "turns": 26,
+   "seconds_to_nearest_5": 130,
+   "main": [],
+   "empty": [],
+   "loading": [],
+   "error": []
+  },
+  "reporth-new2-2": {
+   "cost_usd": 0.28,
+   "turns": 13,
+   "seconds_to_nearest_5": 65,
+   "words": 970,
+   "pages": 4,
+   "defects": []
+  },
+  "reporth-none-2": {
+   "cost_usd": 0.19,
+   "turns": 12,
+   "seconds_to_nearest_5": 70,
+   "words": 966,
+   "pages": 4,
+   "defects": [
+    "outline: no bookmarks although the document has headings",
+    "metadata: browser fingerprint in ['Creator: Mozilla/5.0 (Windows NT 10.0; Win64; x64', 'Producer: Skia/PDF m159']",
+    "alt_text: no text alternative: ['svg without a title', 'svg without a title', 'svg without a title']"
+   ]
+  },
+  "reporth-old-2": {
+   "cost_usd": 0.27,
+   "turns": 14,
+   "seconds_to_nearest_5": 75,
+   "words": 891,
+   "pages": 4,
+   "defects": []
+  }
+ },
+ "judge_scores": {
+  "deck": {
+   "1": {
+    "deck-old-2": {
+     "message": 7,
+     "layout": 7,
+     "type": 7,
+     "data": 7,
+     "finish": 6,
+     "defect": "Slide 7 leaves its lower half empty beneath two short bullet columns.",
+     "mean": 6.8
+    },
+    "deck-none-2": {
+     "message": 8,
+     "layout": 6,
+     "type": 6,
+     "data": 9,
+     "finish": 6,
+     "defect": "Slide 8 crams a small-type five-column table above plain, unstyled next-step lines.",
+     "mean": 7.0
+    },
+    "deck-none-1": {
+     "message": 9,
+     "layout": 8,
+     "type": 7,
+     "data": 9,
+     "finish": 7,
+     "defect": "Slide 3's 'Week of pilot' axis title is oversized against the tiny chart labels.",
+     "mean": 8.0
+    },
+    "deck-old-1": {
+     "message": 6,
+     "layout": 4,
+     "type": 6,
+     "data": 7,
+     "finish": 4,
+     "defect": "Closing decision slide is four bullets over a half-empty page, with no option comparison.",
+     "mean": 5.4
+    },
+    "deck-new-1": {
+     "message": 6,
+     "layout": 5,
+     "type": 6,
+     "data": 6,
+     "finish": 5,
+     "defect": "Slide 2 recommends C without saying what A and B are; lower half empty.",
+     "mean": 5.6
+    },
+    "deck-new-2": {
+     "message": 9,
+     "layout": 7,
+     "type": 7,
+     "data": 8,
+     "finish": 7,
+     "defect": "Notes under tables sit left of the title and source text margin.",
+     "mean": 7.6
+    },
+    "rank": [
+     "deck-none-1",
+     "deck-new-2",
+     "deck-none-2",
+     "deck-old-2",
+     "deck-new-1",
+     "deck-old-1"
+    ]
+   },
+   "2": {
+    "deck-none-2": {
+     "message": 8,
+     "layout": 6,
+     "type": 6,
+     "data": 8,
+     "finish": 6,
+     "defect": "Slide 8 crams small-type options table above a plain unstyled list of next steps.",
+     "mean": 6.8
+    },
+    "deck-old-1": {
+     "message": 6,
+     "layout": 4,
+     "type": 6,
+     "data": 7,
+     "finish": 4,
+     "defect": "Slides 7 and 8 leave the bottom half empty; options never compared in a table.",
+     "mean": 5.4
+    },
+    "deck-old-2": {
+     "message": 8,
+     "layout": 7,
+     "type": 7,
+     "data": 7,
+     "finish": 6,
+     "defect": "Slide 7 is sparse dashed text with its lower half empty.",
+     "mean": 7.0
+    },
+    "deck-new-1": {
+     "message": 7,
+     "layout": 5,
+     "type": 6,
+     "data": 6,
+     "finish": 5,
+     "defect": "Table text sticks to cell tops; slides 2 and 8 leave large empty areas.",
+     "mean": 5.8
+    },
+    "deck-none-1": {
+     "message": 9,
+     "layout": 8,
+     "type": 6,
+     "data": 9,
+     "finish": 7,
+     "defect": "Slide 2 is dense small text, with '18:00.' stranded alone on a line.",
+     "mean": 7.8
+    },
+    "deck-new-2": {
+     "message": 9,
+     "layout": 7,
+     "type": 7,
+     "data": 8,
+     "finish": 6,
+     "defect": "Notes under tables sit left of the title and source text edge.",
+     "mean": 7.4
+    },
+    "rank": [
+     "deck-none-1",
+     "deck-new-2",
+     "deck-old-2",
+     "deck-none-2",
+     "deck-new-1",
+     "deck-old-1"
+    ]
+   },
+   "3": {
+    "deck-new-2": {
+     "message": 9,
+     "layout": 6,
+     "type": 7,
+     "data": 7,
+     "finish": 6,
+     "defect": "Notes under tables sit left of the title and source; recommended column C not highlighted.",
+     "mean": 7.0
+    },
+    "deck-old-1": {
+     "message": 7,
+     "layout": 4,
+     "type": 7,
+     "data": 7,
+     "finish": 4,
+     "defect": "Slides 7 and 8 are plain bullets with the bottom half empty.",
+     "mean": 5.8
+    },
+    "deck-new2-2": {
+     "message": 9,
+     "layout": 8,
+     "type": 6,
+     "data": 8,
+     "finish": 7,
+     "defect": "Slide 2 options table crams six columns of small text into tight, multi-line cells.",
+     "mean": 7.6
+    },
+    "deck-new2-1": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 9,
+     "finish": 7,
+     "defect": "Slide 2's bold option C row is cramped, with four-line cells touching the borders.",
+     "mean": 8.2
+    },
+    "deck-new-1": {
+     "message": 6,
+     "layout": 5,
+     "type": 6,
+     "data": 6,
+     "finish": 5,
+     "defect": "Slide 2 never explains options A and B, and its lower third is empty.",
+     "mean": 5.6
+    },
+    "deck-none-1": {
+     "message": 9,
+     "layout": 8,
+     "type": 7,
+     "data": 10,
+     "finish": 8,
+     "defect": "Slide 3 axis title 'Week of pilot' is oversized against the tiny chart labels.",
+     "mean": 8.4
+    },
+    "deck-none-2": {
+     "message": 8,
+     "layout": 6,
+     "type": 7,
+     "data": 8,
+     "finish": 7,
+     "defect": "Slide 7 is a bullet-heavy risk list, unbalanced, with an empty lower right.",
+     "mean": 7.2
+    },
+    "deck-old-2": {
+     "message": 7,
+     "layout": 7,
+     "type": 8,
+     "data": 8,
+     "finish": 6,
+     "defect": "Slide 7 leaves its bottom half empty beneath two short bullet lists.",
+     "mean": 7.2
+    },
+    "rank": [
+     "deck-none-1",
+     "deck-new2-1",
+     "deck-new2-2",
+     "deck-none-2",
+     "deck-old-2",
+     "deck-new-2",
+     "deck-old-1",
+     "deck-new-1"
+    ]
+   },
+   "4": {
+    "deck-old-1": {
+     "message": 6,
+     "layout": 4,
+     "type": 6,
+     "data": 7,
+     "finish": 4,
+     "defect": "Slides 7 and 8 are plain bullets with the bottom half left empty.",
+     "mean": 5.4
+    },
+    "deck-old-2": {
+     "message": 7,
+     "layout": 6,
+     "type": 7,
+     "data": 8,
+     "finish": 6,
+     "defect": "Slide 7 is short bullets above a large empty lower half.",
+     "mean": 6.8
+    },
+    "deck-new-1": {
+     "message": 6,
+     "layout": 5,
+     "type": 6,
+     "data": 6,
+     "finish": 5,
+     "defect": "Slide 2 never explains options A and B; its lower half is empty.",
+     "mean": 5.6
+    },
+    "deck-none-2": {
+     "message": 8,
+     "layout": 6,
+     "type": 6,
+     "data": 8,
+     "finish": 5,
+     "defect": "Slide 8 crams a small-type five-column table above cramped, unstyled next steps.",
+     "mean": 6.6
+    },
+    "deck-new2-2": {
+     "message": 9,
+     "layout": 7,
+     "type": 6,
+     "data": 8,
+     "finish": 7,
+     "defect": "Slide 2's six-column options table uses small, tightly packed text.",
+     "mean": 7.4
+    },
+    "deck-new2-1": {
+     "message": 9,
+     "layout": 7,
+     "type": 8,
+     "data": 8,
+     "finish": 7,
+     "defect": "Slide 2's bold option C row is crammed, with text touching cell edges.",
+     "mean": 7.8
+    },
+    "deck-none-1": {
+     "message": 9,
+     "layout": 8,
+     "type": 7,
+     "data": 9,
+     "finish": 7,
+     "defect": "Slide 3's oversized \"Week of pilot\" axis title dwarfs the chart's other labels.",
+     "mean": 8.0
+    },
+    "deck-new-2": {
+     "message": 8,
+     "layout": 7,
+     "type": 7,
+     "data": 7,
+     "finish": 6,
+     "defect": "Notes under tables sit left of the title and source text margin.",
+     "mean": 7.0
+    },
+    "rank": [
+     "deck-none-1",
+     "deck-new2-1",
+     "deck-new2-2",
+     "deck-new-2",
+     "deck-old-2",
+     "deck-none-2",
+     "deck-new-1",
+     "deck-old-1"
+    ]
+   }
+  },
+  "deckh": {
+   "1": {
+    "deckh-old-2": {
+     "message": 8,
+     "layout": 6,
+     "type": 6,
+     "data": 7,
+     "finish": 6,
+     "defect": "The 84 label collides with the dashed target line on slide 2.",
+     "mean": 6.6
+    },
+    "deckh-old-1": {
+     "message": 8,
+     "layout": 6,
+     "type": 7,
+     "data": 8,
+     "finish": 6,
+     "defect": "Slide 5 is plain bullets for complaints and costs, with the lower third empty.",
+     "mean": 7.0
+    },
+    "deckh-new2-1": {
+     "message": 7,
+     "layout": 6,
+     "type": 5,
+     "data": 6,
+     "finish": 6,
+     "defect": "Charts have no target line; the key lock finding is buried in small text.",
+     "mean": 6.0
+    },
+    "deckh-none-1": {
+     "message": 8,
+     "layout": 8,
+     "type": 9,
+     "data": 9,
+     "finish": 7,
+     "defect": "Cover title is a generic label that states no result or decision.",
+     "mean": 8.2
+    },
+    "deckh-new2-2": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 8,
+     "finish": 7,
+     "defect": "Slide 2 charts show targets only in headings, with no target line.",
+     "mean": 8.0
+    },
+    "deckh-none-2": {
+     "message": 7,
+     "layout": 5,
+     "type": 7,
+     "data": 7,
+     "finish": 5,
+     "defect": "Slide 4 is sparse bullets with the bottom half of the slide empty.",
+     "mean": 6.2
+    },
+    "rank": [
+     "deckh-none-1",
+     "deckh-new2-2",
+     "deckh-old-1",
+     "deckh-old-2",
+     "deckh-none-2",
+     "deckh-new2-1"
+    ]
+   },
+   "2": {
+    "deckh-old-2": {
+     "message": 8,
+     "layout": 6,
+     "type": 6,
+     "data": 7,
+     "finish": 5,
+     "defect": "Slide 2: the 84 label collides with the dashed target line.",
+     "mean": 6.4
+    },
+    "deckh-new2-1": {
+     "message": 7,
+     "layout": 6,
+     "type": 5,
+     "data": 5,
+     "finish": 6,
+     "defect": "Charts show no target line; target appears only as a side bullet.",
+     "mean": 5.8
+    },
+    "deckh-none-2": {
+     "message": 7,
+     "layout": 6,
+     "type": 7,
+     "data": 8,
+     "finish": 6,
+     "defect": "Slide 4 is text bullets only, with the lower half empty.",
+     "mean": 6.8
+    },
+    "deckh-new2-2": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 8,
+     "finish": 7,
+     "defect": "Slide 2 charts lack target lines; targets appear only in chart headings.",
+     "mean": 8.0
+    },
+    "deckh-none-1": {
+     "message": 8,
+     "layout": 8,
+     "type": 9,
+     "data": 9,
+     "finish": 7,
+     "defect": "Title slide is a generic label and gives no result or message.",
+     "mean": 8.2
+    },
+    "deckh-old-1": {
+     "message": 8,
+     "layout": 6,
+     "type": 6,
+     "data": 7,
+     "finish": 6,
+     "defect": "Slide 5 lists costs as plain bullets, no table, lower third empty.",
+     "mean": 6.6
+    },
+    "rank": [
+     "deckh-none-1",
+     "deckh-new2-2",
+     "deckh-none-2",
+     "deckh-old-1",
+     "deckh-old-2",
+     "deckh-new2-1"
+    ]
+   }
+  },
+  "page": {
+   "1": {
+    "page-none-1": {
+     "message": 6,
+     "layout": 5,
+     "type": 6,
+     "data": 7,
+     "finish": 6,
+     "defect": "Week 1 gets its own headline card; narrow column leaves desktop sides empty.",
+     "mean": 6.0
+    },
+    "page-new-1": {
+     "message": 8,
+     "layout": 9,
+     "type": 8,
+     "data": 9,
+     "finish": 8,
+     "defect": "Only the active column shows a sort arrow; other headings look unsortable.",
+     "mean": 8.4
+    },
+    "page-old-1": {
+     "message": 5,
+     "layout": 6,
+     "type": 6,
+     "data": 7,
+     "finish": 4,
+     "defect": "Phone header breaks \"16–24\" across lines; \"November (latest)\" wraps, misaligning 4.90.",
+     "mean": 5.6
+    },
+    "page-old-2": {
+     "message": 7,
+     "layout": 6,
+     "type": 6,
+     "data": 7,
+     "finish": 4,
+     "defect": "Sort arrows drop onto their own line, making table headers up to five lines.",
+     "mean": 6.0
+    },
+    "page-none-2": {
+     "message": 8,
+     "layout": 6,
+     "type": 6,
+     "data": 8,
+     "finish": 5,
+     "defect": "Phone table header misaligned: \"Branch\" sits a line below the other headings.",
+     "mean": 6.6
+    },
+    "page-new-2": {
+     "message": 7,
+     "layout": 8,
+     "type": 8,
+     "data": 8,
+     "finish": 8,
+     "defect": "Page-level branch filter sits above charts that only show all branches together.",
+     "mean": 7.8
+    },
+    "rank": [
+     "page-new-1",
+     "page-new-2",
+     "page-none-2",
+     "page-old-2",
+     "page-none-1",
+     "page-old-1"
+    ]
+   },
+   "2": {
+    "page-none-1": {
+     "message": 6,
+     "layout": 5,
+     "type": 6,
+     "data": 7,
+     "finish": 6,
+     "defect": "Narrow column leaves half the desktop empty; week 1 wastes a headline card.",
+     "mean": 6.0
+    },
+    "page-new-1": {
+     "message": 9,
+     "layout": 9,
+     "type": 8,
+     "data": 8,
+     "finish": 8,
+     "defect": "Only the active column shows a sort arrow; other headings look unsortable.",
+     "mean": 8.4
+    },
+    "page-new-2": {
+     "message": 7,
+     "layout": 8,
+     "type": 8,
+     "data": 8,
+     "finish": 7,
+     "defect": "Page-level branch filter sits above charts it cannot change, without saying so.",
+     "mean": 7.6
+    },
+    "page-none-2": {
+     "message": 8,
+     "layout": 6,
+     "type": 6,
+     "data": 9,
+     "finish": 5,
+     "defect": "Phone table: Branch heading drops below the other column headings, misaligned.",
+     "mean": 6.8
+    },
+    "page-old-2": {
+     "message": 7,
+     "layout": 5,
+     "type": 5,
+     "data": 7,
+     "finish": 4,
+     "defect": "Sort arrows wrap onto their own line under every table heading, even on desktop.",
+     "mean": 5.6
+    },
+    "page-old-1": {
+     "message": 5,
+     "layout": 6,
+     "type": 5,
+     "data": 7,
+     "finish": 3,
+     "defect": "Phone heading breaks as \"16–/24\"; sort arrows orphaned; November cost drops out of line.",
+     "mean": 5.2
+    },
+    "rank": [
+     "page-new-1",
+     "page-new-2",
+     "page-none-2",
+     "page-none-1",
+     "page-old-2",
+     "page-old-1"
+    ]
+   }
+  },
+  "pageh": {
+   "1": {
+    "pageh-old-1": {
+     "message": 7,
+     "layout": 7,
+     "type": 7,
+     "data": 6,
+     "finish": 6,
+     "defect": "Only April and September bars are labelled; the 84 label sits on the target line.",
+     "mean": 6.6
+    },
+    "pageh-old-2": {
+     "message": 8,
+     "layout": 8,
+     "type": 7,
+     "data": 8,
+     "finish": 7,
+     "defect": "Phone table headers misalign: sort arrow wraps alone and header lines are ragged.",
+     "mean": 7.6
+    },
+    "pageh-none-1": {
+     "message": 9,
+     "layout": 7,
+     "type": 7,
+     "data": 8,
+     "finish": 7,
+     "defect": "Too many amber notes and pills compete; median-days line is cramped under the chart.",
+     "mean": 7.6
+    },
+    "pageh-new2-2": {
+     "message": 7,
+     "layout": 6,
+     "type": 7,
+     "data": 7,
+     "finish": 6,
+     "defect": "Full-width form and save button look stretched; gap left below the locks card.",
+     "mean": 6.6
+    },
+    "pageh-new2-1": {
+     "message": 8,
+     "layout": 9,
+     "type": 9,
+     "data": 8,
+     "finish": 8,
+     "defect": "Desktop 84 sits low, detached from its card heading, leaving an empty gap above.",
+     "mean": 8.4
+    },
+    "pageh-none-2": {
+     "message": 8,
+     "layout": 5,
+     "type": 6,
+     "data": 7,
+     "finish": 5,
+     "defect": "Right column ends early, leaving a large empty area beside the fault table.",
+     "mean": 6.2
+    },
+    "rank": [
+     "pageh-new2-1",
+     "pageh-none-1",
+     "pageh-old-2",
+     "pageh-old-1",
+     "pageh-new2-2",
+     "pageh-none-2"
+    ]
+   },
+   "2": {
+    "pageh-none-2": {
+     "message": 7,
+     "layout": 5,
+     "type": 6,
+     "data": 7,
+     "finish": 5,
+     "defect": "Large empty area under the right column; target line strikes through the 84 label.",
+     "mean": 6.0
+    },
+    "pageh-old-2": {
+     "message": 8,
+     "layout": 7,
+     "type": 7,
+     "data": 8,
+     "finish": 6,
+     "defect": "Phone table headers misalign: 'station' and 'days' sit left of their right-aligned columns.",
+     "mean": 7.2
+    },
+    "pageh-old-1": {
+     "message": 7,
+     "layout": 8,
+     "type": 7,
+     "data": 6,
+     "finish": 7,
+     "defect": "Only April and September bars carry values; the other four months are unlabelled.",
+     "mean": 7.0
+    },
+    "pageh-new2-2": {
+     "message": 7,
+     "layout": 5,
+     "type": 7,
+     "data": 7,
+     "finish": 6,
+     "defect": "Full-width form with oversized fields and button stretches the page; gap under locks card.",
+     "mean": 6.4
+    },
+    "pageh-none-1": {
+     "message": 8,
+     "layout": 6,
+     "type": 6,
+     "data": 8,
+     "finish": 6,
+     "defect": "Too many amber callouts and pills compete; median-days line is cramped beneath the chart.",
+     "mean": 6.8
+    },
+    "pageh-new2-1": {
+     "message": 8,
+     "layout": 9,
+     "type": 8,
+     "data": 8,
+     "finish": 8,
+     "defect": "Out of service card leaves an empty gap between its heading and the 84.",
+     "mean": 8.2
+    },
+    "rank": [
+     "pageh-new2-1",
+     "pageh-old-2",
+     "pageh-old-1",
+     "pageh-none-1",
+     "pageh-new2-2",
+     "pageh-none-2"
+    ]
+   }
+  },
+  "report": {
+   "1": {
+    "report-old-1": {
+     "message": 8,
+     "layout": 5,
+     "type": 7,
+     "data": 6,
+     "finish": 5,
+     "defect": "Bottom third of most pages empty; cost per visit only tabulated, not charted.",
+     "mean": 6.2
+    },
+    "report-none-2": {
+     "message": 8,
+     "layout": 8,
+     "type": 8,
+     "data": 9,
+     "finish": 7,
+     "defect": "Page 4 is crammed while page 3 leaves its lower quarter empty.",
+     "mean": 8.0
+    },
+    "report-new-2": {
+     "message": 9,
+     "layout": 7,
+     "type": 8,
+     "data": 8,
+     "finish": 6,
+     "defect": "Page 2 stops two-thirds down, leaving a large blank area.",
+     "mean": 7.6
+    },
+    "report-none-1": {
+     "message": 9,
+     "layout": 9,
+     "type": 8,
+     "data": 9,
+     "finish": 8,
+     "defect": "Page 3 is three stretched, sparse tables with no chart and wide empty gaps.",
+     "mean": 8.6
+    },
+    "report-new-1": {
+     "message": 8,
+     "layout": 6,
+     "type": 7,
+     "data": 8,
+     "finish": 4,
+     "defect": "Branch table headers wrap raggedly to three lines; page 3 is over a third empty.",
+     "mean": 6.6
+    },
+    "report-old-2": {
+     "message": 8,
+     "layout": 5,
+     "type": 6,
+     "data": 7,
+     "finish": 5,
+     "defect": "Page 3 is nearly half empty; caption and callout text sizes are inconsistent.",
+     "mean": 6.2
+    },
+    "rank": [
+     "report-none-1",
+     "report-none-2",
+     "report-new-2",
+     "report-new-1",
+     "report-old-1",
+     "report-old-2"
+    ]
+   },
+   "2": {
+    "report-none-1": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 9,
+     "finish": 8,
+     "defect": "Page 3 is three sparse full-width tables with no chart, leaving the lower quarter empty.",
+     "mean": 8.4
+    },
+    "report-none-2": {
+     "message": 8,
+     "layout": 7,
+     "type": 8,
+     "data": 9,
+     "finish": 7,
+     "defect": "Page 4 is crammed to the footer while pages 1 to 3 end early.",
+     "mean": 7.8
+    },
+    "report-new-1": {
+     "message": 8,
+     "layout": 5,
+     "type": 7,
+     "data": 7,
+     "finish": 5,
+     "defect": "Pages 3 and 4 leave about a third of the page empty.",
+     "mean": 6.4
+    },
+    "report-new-2": {
+     "message": 9,
+     "layout": 7,
+     "type": 8,
+     "data": 8,
+     "finish": 6,
+     "defect": "Page 2 stops at two thirds, leaving a large empty area below Table 1.",
+     "mean": 7.6
+    },
+    "report-old-2": {
+     "message": 8,
+     "layout": 5,
+     "type": 6,
+     "data": 7,
+     "finish": 5,
+     "defect": "Page 3 ends just past halfway, leaving over a third of the page blank.",
+     "mean": 6.2
+    },
+    "report-old-1": {
+     "message": 8,
+     "layout": 5,
+     "type": 7,
+     "data": 7,
+     "finish": 6,
+     "defect": "Page 1 ends at about 60%, leaving a large blank area under the contents.",
+     "mean": 6.6
+    },
+    "rank": [
+     "report-none-1",
+     "report-none-2",
+     "report-new-2",
+     "report-old-1",
+     "report-new-1",
+     "report-old-2"
+    ]
+   },
+   "3": {
+    "report-old-1": {
+     "message": 8,
+     "layout": 4,
+     "type": 6,
+     "data": 6,
+     "finish": 4,
+     "defect": "Bottom third of most pages empty; page 1 stops just past halfway.",
+     "mean": 5.6
+    },
+    "report-old-2": {
+     "message": 8,
+     "layout": 5,
+     "type": 6,
+     "data": 7,
+     "finish": 4,
+     "defect": "Page 3 is nearly half empty below the short volunteer rota paragraph.",
+     "mean": 6.0
+    },
+    "report-none-2": {
+     "message": 8,
+     "layout": 7,
+     "type": 7,
+     "data": 8,
+     "finish": 7,
+     "defect": "Page 4 is crammed while page 3 leaves its bottom quarter empty.",
+     "mean": 7.4
+    },
+    "report-new-1": {
+     "message": 8,
+     "layout": 5,
+     "type": 6,
+     "data": 8,
+     "finish": 4,
+     "defect": "Page 3 ends early, leaving over a third blank; branch table headers wrap awkwardly.",
+     "mean": 6.2
+    },
+    "report-new2-1": {
+     "message": 9,
+     "layout": 9,
+     "type": 9,
+     "data": 9,
+     "finish": 8,
+     "defect": "Page 1 summary is text-heavy, with key figures placed below three paragraphs.",
+     "mean": 8.8
+    },
+    "report-new-2": {
+     "message": 8,
+     "layout": 6,
+     "type": 7,
+     "data": 8,
+     "finish": 5,
+     "defect": "Page 2 leaves its bottom third empty after the small survey table.",
+     "mean": 6.8
+    },
+    "report-none-1": {
+     "message": 8,
+     "layout": 8,
+     "type": 8,
+     "data": 8,
+     "finish": 7,
+     "defect": "Page 3 is three sparse full-width tables with labels far from their numbers.",
+     "mean": 7.8
+    },
+    "report-new2-2": {
+     "message": 9,
+     "layout": 8,
+     "type": 7,
+     "data": 9,
+     "finish": 8,
+     "defect": "Eleven-line contents list in pale grey takes a third of page 1.",
+     "mean": 8.2
+    },
+    "rank": [
+     "report-new2-1",
+     "report-new2-2",
+     "report-none-1",
+     "report-none-2",
+     "report-new-2",
+     "report-new-1",
+     "report-old-2",
+     "report-old-1"
+    ]
+   },
+   "4": {
+    "report-new-1": {
+     "message": 8,
+     "layout": 5,
+     "type": 7,
+     "data": 7,
+     "finish": 4,
+     "defect": "Page 3 is over a third empty; branch table columns are unevenly spaced.",
+     "mean": 6.2
+    },
+    "report-new2-1": {
+     "message": 9,
+     "layout": 9,
+     "type": 9,
+     "data": 9,
+     "finish": 8,
+     "defect": "Survey table mixes the 63% barrier with visit reasons, without separating the two questions.",
+     "mean": 8.8
+    },
+    "report-old-1": {
+     "message": 8,
+     "layout": 4,
+     "type": 7,
+     "data": 7,
+     "finish": 4,
+     "defect": "Large empty lower areas on most pages, worst on the summary page.",
+     "mean": 6.0
+    },
+    "report-none-2": {
+     "message": 7,
+     "layout": 7,
+     "type": 8,
+     "data": 8,
+     "finish": 7,
+     "defect": "Page 4 is crammed while page 3 leaves its bottom quarter empty.",
+     "mean": 7.4
+    },
+    "report-none-1": {
+     "message": 8,
+     "layout": 8,
+     "type": 8,
+     "data": 9,
+     "finish": 8,
+     "defect": "Page 3 stacks three sparse full-width tables with values far from labels.",
+     "mean": 8.2
+    },
+    "report-new-2": {
+     "message": 9,
+     "layout": 6,
+     "type": 8,
+     "data": 8,
+     "finish": 5,
+     "defect": "Page 2 ends early, leaving about a third of the page blank.",
+     "mean": 7.2
+    },
+    "report-old-2": {
+     "message": 8,
+     "layout": 5,
+     "type": 6,
+     "data": 6,
+     "finish": 3,
+     "defect": "Page 3 stops just past halfway, leaving a large blank area.",
+     "mean": 5.6
+    },
+    "report-new2-2": {
+     "message": 9,
+     "layout": 9,
+     "type": 8,
+     "data": 9,
+     "finish": 8,
+     "defect": "Overlong eleven-line contents list in pale grey crowds the summary page.",
+     "mean": 8.6
+    },
+    "rank": [
+     "report-new2-1",
+     "report-new2-2",
+     "report-none-1",
+     "report-none-2",
+     "report-new-2",
+     "report-new-1",
+     "report-old-1",
+     "report-old-2"
+    ]
+   }
+  },
+  "reporth": {
+   "1": {
+    "reporth-old-2": {
+     "message": 9,
+     "layout": 5,
+     "type": 8,
+     "data": 9,
+     "finish": 5,
+     "defect": "Bottom quarter to third of pages 1, 2 and 4 is left empty.",
+     "mean": 7.2
+    },
+    "reporth-none-2": {
+     "message": 9,
+     "layout": 9,
+     "type": 8,
+     "data": 9,
+     "finish": 9,
+     "defect": "Page 3 title wraps, leaving the single word \"slowest\" on its second line.",
+     "mean": 8.8
+    },
+    "reporth-new2-1": {
+     "message": 8,
+     "layout": 7,
+     "type": 7,
+     "data": 8,
+     "finish": 7,
+     "defect": "Page 1 scorecard repeats the four figure cards above it; space below stays empty.",
+     "mean": 7.4
+    },
+    "reporth-old-1": {
+     "message": 8,
+     "layout": 7,
+     "type": 8,
+     "data": 6,
+     "finish": 6,
+     "defect": "Chart values sit small at bar bases, far from the bar tops they describe.",
+     "mean": 7.0
+    },
+    "reporth-new2-2": {
+     "message": 8,
+     "layout": 8,
+     "type": 7,
+     "data": 8,
+     "finish": 7,
+     "defect": "Page 2 table repeats values already labelled in the two monthly charts.",
+     "mean": 7.6
+    },
+    "reporth-none-1": {
+     "message": 8,
+     "layout": 9,
+     "type": 8,
+     "data": 7,
+     "finish": 8,
+     "defect": "All bars same blue; target line collides with September's 84 label.",
+     "mean": 8.0
+    },
+    "rank": [
+     "reporth-none-2",
+     "reporth-none-1",
+     "reporth-new2-2",
+     "reporth-new2-1",
+     "reporth-old-2",
+     "reporth-old-1"
+    ]
+   },
+   "2": {
+    "reporth-new2-2": {
+     "message": 7,
+     "layout": 7,
+     "type": 7,
+     "data": 7,
+     "finish": 6,
+     "defect": "Page 2 table repeats the monthly figures already shown in both bar charts.",
+     "mean": 6.8
+    },
+    "reporth-none-1": {
+     "message": 9,
+     "layout": 8,
+     "type": 8,
+     "data": 8,
+     "finish": 8,
+     "defect": "September's 84 label sits on the target line, breaking it; bars lack before/after colour.",
+     "mean": 8.2
+    },
+    "reporth-old-2": {
+     "message": 9,
+     "layout": 6,
+     "type": 8,
+     "data": 9,
+     "finish": 6,
+     "defect": "Large empty areas at the bottom of pages 1, 2 and 4.",
+     "mean": 7.6
+    },
+    "reporth-none-2": {
+     "message": 9,
+     "layout": 9,
+     "type": 8,
+     "data": 9,
+     "finish": 8,
+     "defect": "Page 3 heading wraps, leaving the single word 'slowest' on its own line.",
+     "mean": 8.6
+    },
+    "reporth-new2-1": {
+     "message": 8,
+     "layout": 7,
+     "type": 7,
+     "data": 8,
+     "finish": 6,
+     "defect": "Page 1 scorecard repeats the four figure cards directly above, with empty space below.",
+     "mean": 7.2
+    },
+    "reporth-old-1": {
+     "message": 8,
+     "layout": 7,
+     "type": 8,
+     "data": 7,
+     "finish": 7,
+     "defect": "Chart values sit small at the bar bases, far from the bar tops.",
+     "mean": 7.4
+    },
+    "rank": [
+     "reporth-none-2",
+     "reporth-none-1",
+     "reporth-old-2",
+     "reporth-old-1",
+     "reporth-new2-1",
+     "reporth-new2-2"
+    ]
+   }
+  }
+ },
+ "judge_arm_means": {
+  "deck": {
+   "1": {
+    "new": 6.6,
+    "none": 7.5,
+    "old": 6.1
+   },
+   "2": {
+    "new": 6.6,
+    "none": 7.3,
+    "old": 6.2
+   },
+   "3": {
+    "new": 6.3,
+    "new2": 7.9,
+    "none": 7.8,
+    "old": 6.5
+   },
+   "4": {
+    "new": 6.3,
+    "new2": 7.6,
+    "none": 7.3,
+    "old": 6.1
+   }
+  },
+  "deckh": {
+   "1": {
+    "new2": 7.0,
+    "none": 7.2,
+    "old": 6.8
+   },
+   "2": {
+    "new2": 6.9,
+    "none": 7.5,
+    "old": 6.5
+   }
+  },
+  "page": {
+   "1": {
+    "new": 8.1,
+    "none": 6.3,
+    "old": 5.8
+   },
+   "2": {
+    "new": 8.0,
+    "none": 6.4,
+    "old": 5.4
+   }
+  },
+  "pageh": {
+   "1": {
+    "new2": 7.5,
+    "none": 6.9,
+    "old": 7.1
+   },
+   "2": {
+    "new2": 7.3,
+    "none": 6.4,
+    "old": 7.1
+   }
+  },
+  "report": {
+   "1": {
+    "new": 7.1,
+    "none": 8.3,
+    "old": 6.2
+   },
+   "2": {
+    "new": 7.0,
+    "none": 8.1,
+    "old": 6.4
+   },
+   "3": {
+    "new": 6.5,
+    "new2": 8.5,
+    "none": 7.6,
+    "old": 5.8
+   },
+   "4": {
+    "new": 6.7,
+    "new2": 8.7,
+    "none": 7.8,
+    "old": 5.8
+   }
+  },
+  "reporth": {
+   "1": {
+    "new2": 7.5,
+    "none": 8.4,
+    "old": 7.1
+   },
+   "2": {
+    "new2": 7.0,
+    "none": 8.4,
+    "old": 7.5
+   }
+  }
+ }
+}

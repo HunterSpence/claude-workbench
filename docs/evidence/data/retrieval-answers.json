@@ -1,0 +1,288 @@
+{
+ "what": "end-to-end answers; reader Sonnet 5.6 high, one question per session, grader Opus 5.6 high, blind to the arm. Counts only.",
+ "fresh_questions_2026_12_22": {
+  "made": {
+   "multi": 130,
+   "single": 32,
+   "second_language": 23,
+   "unanswerable": 21
+  },
+  "store": {
+   "notes": 1541,
+   "megabytes": 27.9,
+   "chunks": 39286
+  },
+  "today_dev_multi": {
+   "right": 58,
+   "n": 65,
+   "share": 0.892,
+   "interval95": [
+    0.79,
+    0.95
+   ],
+   "partial": 6,
+   "stale": 1,
+   "usd": 0.16,
+   "seconds": 31,
+   "calls": 12.2
+  },
+  "today_sealed": {
+   "multi": {
+    "right": 26,
+    "n": 30,
+    "share": 0.867,
+    "interval95": [
+     0.7,
+     0.95
+    ],
+    "usd": 0.143,
+    "seconds": 28,
+    "calls": 12.1
+   },
+   "single": {
+    "right": 19,
+    "n": 19,
+    "share": 1.0,
+    "interval95": [
+     0.83,
+     1.0
+    ],
+    "usd": 0.071,
+    "seconds": 17,
+    "calls": 6.1
+   },
+   "second_language": {
+    "right": 10,
+    "n": 11,
+    "share": 0.909,
+    "interval95": [
+     0.62,
+     0.98
+    ],
+    "usd": 0.098,
+    "seconds": 20,
+    "calls": 7.1
+   },
+   "unanswerable": {
+    "right": 10,
+    "n": 11,
+    "share": 0.909,
+    "interval95": [
+     0.62,
+     0.98
+    ],
+    "usd": 0.091,
+    "seconds": 21,
+    "calls": 8.2
+   }
+  },
+  "planted_controls": {
+   "right_or_not": "30/30",
+   "exact_class": "26/30"
+  },
+  "kill_tests_same_33_dev_questions": {
+   "today": {
+    "right": 29,
+    "n": 33,
+    "share": 0.879,
+    "interval95": [
+     0.73,
+     0.95
+    ]
+   },
+   "wide_output": {
+    "right": 27,
+    "n": 33,
+    "share": 0.818,
+    "interval95": [
+     0.66,
+     0.91
+    ],
+    "won": 0,
+    "lost": 2,
+    "cost_pct": -3,
+    "cost_interval": [
+     -10,
+     4
+    ]
+   },
+   "topic_pages": {
+    "right": 28,
+    "n": 33,
+    "share": 0.848,
+    "interval95": [
+     0.69,
+     0.93
+    ],
+    "won": 0,
+    "lost": 1,
+    "cost_pct": 4,
+    "cost_interval": [
+     -2,
+     11
+    ]
+   },
+   "split_store": {
+    "right": 28,
+    "n": 33,
+    "share": 0.848,
+    "interval95": [
+     0.69,
+     0.93
+    ],
+    "won": 1,
+    "lost": 2,
+    "cost_pct": 3,
+    "cost_interval": [
+     -5,
+     11
+    ]
+   },
+   "printed_procedure": {
+    "right": 28,
+    "n": 33,
+    "share": 0.848,
+    "interval95": [
+     0.69,
+     0.93
+    ],
+    "won": 0,
+    "lost": 1,
+    "cost_pct": 7,
+    "cost_interval": [
+     0,
+     14
+    ],
+    "cost_note": "cost over 36 pairs"
+   }
+  },
+  "replay_of_the_readers_own_searches": {
+   "questions": 95,
+   "searches": 271,
+   "needed_notes": 223,
+   "surfaced_by_any_tool": 217,
+   "opened": 167,
+   "found": {
+    "today": 0.933,
+    "embeddings_weight_1": 0.924,
+    "embeddings_weight_3": 0.933,
+    "ready_made_hybrid": 0.951
+   },
+   "hybrid_vs_today": {
+    "better": 7,
+    "worse": 3,
+    "p": 0.344
+   }
+  },
+  "harness_fault": {
+   "search_calls": 353,
+   "returned_an_error": 90,
+   "note": "compound shell commands were refused; same rule for every arm"
+  },
+  "spend_usd": 66.55
+ },
+ "october_questions_reread_2026_12_22": {
+  "questions": 70,
+  "october_answers_todays_grader": {
+   "right": 35,
+   "n": 70,
+   "share": 0.5,
+   "interval95": [
+    0.39,
+    0.61
+   ],
+   "stale": 8
+  },
+  "new_reader_october_rules": {
+   "right": 58,
+   "n": 70,
+   "share": 0.829,
+   "interval95": [
+    0.72,
+    0.9
+   ],
+   "stale": 1,
+   "won": 27,
+   "lost": 4,
+   "p": "<0.0001"
+  },
+  "plus_grep_and_read": {
+   "right": 62,
+   "n": 70,
+   "share": 0.886,
+   "interval95": [
+    0.79,
+    0.94
+   ],
+   "stale": 2,
+   "won": 5,
+   "lost": 1,
+   "p": 0.22
+  },
+  "prompt_names_only_the_search": {
+   "right": 58,
+   "n": 70,
+   "share": 0.829,
+   "interval95": [
+    0.72,
+    0.9
+   ],
+   "stale": 2,
+   "won": 5,
+   "lost": 5,
+   "p": 1.0
+  },
+  "single_note": {
+   "right": 27,
+   "n": 30,
+   "share": 0.9,
+   "interval95": [
+    0.74,
+    0.97
+   ]
+  },
+  "unanswerable_abstained": {
+   "right": 19,
+   "n": 20,
+   "share": 0.95,
+   "interval95": [
+    0.76,
+    0.99
+   ]
+  },
+  "needed_notes": {
+   "needed": 145,
+   "surfaced": 140,
+   "opened": 126
+  },
+  "wrong_answers_with_every_needed_note_open": "6 of 8",
+  "planted_controls": "46/48"
+ },
+ "october_2026_first_blind_run": {
+  "reader": "Sonnet 5.5 high, at most 3 searches, no grep",
+  "round1": {
+   "right": {
+    "right": 108,
+    "n": 152,
+    "share": 0.711,
+    "interval95": [
+     0.63,
+     0.78
+    ]
+   },
+   "one_note_share": 0.807,
+   "two_or_more_notes_share": 0.465,
+   "invented_on_unanswerable": "0/37",
+   "stale": "15/145",
+   "flips_on_reread": "13/92"
+  },
+  "round2_contradiction_sweep": {
+   "stale_before": "15/156",
+   "stale_after": "11/156",
+   "right_before": 118,
+   "right_after": 115,
+   "mark": "drop of more than 6.3",
+   "passed": false
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-23",
+ "pages": 20,
+ "facts": 200,
+ "facts_found_by_find": 199,
+ "text_kept_mean": 1.0,
+ "text_kept_min": 1.0,
+ "tokens_whole_page": {
+  "median": 5725.5,
+  "min": 2025.5,
+  "max": 49797.5
+ },
+ "tokens_default_output": {
+  "median": 2057.5,
+  "min": 2025.5,
+  "max": 2084.2
+ },
+ "tokens_find_one_fact": {
+  "median": 220.0,
+  "min": 179.2,
+  "max": 2413.0
+ },
+ "ms_whole_page_with_process_start": {
+  "median": 9.8,
+  "min": 8.7,
+  "max": 25.8
+ },
+ "ms_find_with_process_start": {
+  "median": 10.2,
+  "min": 7.5,
+  "max": 37.8
+ }
+}

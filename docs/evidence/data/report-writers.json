@@ -1,0 +1,262 @@
+{
+ "about": "The same frozen findings to every writer; two blind judges from two model families per report. Scores 0-10.",
+ "tasks": {
+  "w1": "which hosting plan to take",
+  "w2": "long memo on a public rule",
+  "w3": "which model API to pick for three jobs"
+ },
+ "rows": [
+  {
+   "task": "w1",
+   "model": "claude-opus-5-5",
+   "effort": "high",
+   "scores": {
+    "fable": 4.5,
+    "opus": 4.5
+   },
+   "confirmed_errors": {
+    "fable": 4,
+    "opus": 2
+   },
+   "usd": 1.083,
+   "turns": 20,
+   "tool_calls": 29,
+   "seconds": 371,
+   "output_tokens": 14749
+  },
+  {
+   "task": "w1",
+   "model": "claude-opus-5-6",
+   "effort": "high",
+   "scores": {
+    "fable": 8.3,
+    "opus": 8.2
+   },
+   "confirmed_errors": {
+    "fable": 1,
+    "opus": 1
+   },
+   "usd": 1.767,
+   "turns": 15,
+   "tool_calls": 38,
+   "seconds": 334,
+   "output_tokens": 25588
+  },
+  {
+   "task": "w1",
+   "model": "claude-opus-5-6",
+   "effort": "low",
+   "scores": {
+    "fable": 8.9,
+    "opus": 8.8
+   },
+   "confirmed_errors": {
+    "fable": 0,
+    "opus": 0
+   },
+   "usd": 1.268,
+   "turns": 12,
+   "tool_calls": 31,
+   "seconds": 309,
+   "output_tokens": 17067
+  },
+  {
+   "task": "w1",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "scores": {
+    "fable": 7.5,
+    "opus": 7.3
+   },
+   "confirmed_errors": {
+    "fable": 3,
+    "opus": 1
+   },
+   "usd": 1.288,
+   "turns": 12,
+   "tool_calls": 44,
+   "seconds": 369,
+   "output_tokens": 19387
+  },
+  {
+   "task": "w1",
+   "model": "claude-opus-5-6",
+   "effort": "xhigh",
+   "scores": {
+    "fable": 9.2,
+    "opus": 8.9
+   },
+   "confirmed_errors": {
+    "fable": 0,
+    "opus": 0
+   },
+   "usd": 1.877,
+   "turns": 16,
+   "tool_calls": 51,
+   "seconds": 660,
+   "output_tokens": 31138
+  },
+  {
+   "task": "w2",
+   "model": "claude-opus-5-5",
+   "effort": "xhigh",
+   "scores": {
+    "opus": 8.2,
+    "sonnet": 8.2
+   },
+   "confirmed_errors": {
+    "opus": 1,
+    "sonnet": 2
+   },
+   "usd": 3.088,
+   "turns": 57,
+   "tool_calls": 60,
+   "seconds": 509,
+   "output_tokens": 48696
+  },
+  {
+   "task": "w2",
+   "model": "claude-opus-5-6",
+   "effort": "high",
+   "scores": {
+    "opus": 8.7,
+    "sonnet": 8.9
+   },
+   "confirmed_errors": {
+    "opus": 0,
+    "sonnet": 0
+   },
+   "usd": 1.633,
+   "turns": 15,
+   "tool_calls": 37,
+   "seconds": 198,
+   "output_tokens": 18323
+  },
+  {
+   "task": "w2",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "scores": {
+    "opus": 8.3,
+    "sonnet": 8.4
+   },
+   "confirmed_errors": {
+    "opus": 0,
+    "sonnet": 0
+   },
+   "usd": 1.362,
+   "turns": 13,
+   "tool_calls": 32,
+   "seconds": 163,
+   "output_tokens": 13312
+  },
+  {
+   "task": "w2",
+   "model": "claude-opus-5-6",
+   "effort": "xhigh",
+   "scores": {
+    "opus": 9.0,
+    "sonnet": 9.0
+   },
+   "confirmed_errors": {
+    "opus": 0,
+    "sonnet": 0
+   },
+   "usd": 2.139,
+   "turns": 21,
+   "tool_calls": 51,
+   "seconds": 306,
+   "output_tokens": 25332
+  },
+  {
+   "task": "w3",
+   "model": "claude-opus-5-5",
+   "effort": "high",
+   "scores": {
+    "fable": 7.1,
+    "opus": 6.4
+   },
+   "confirmed_errors": {
+    "fable": 2,
+    "opus": 3
+   },
+   "usd": 1.21,
+   "turns": 16,
+   "tool_calls": 30,
+   "seconds": 229,
+   "output_tokens": 15781
+  },
+  {
+   "task": "w3",
+   "model": "claude-opus-5-6",
+   "effort": "high",
+   "scores": {
+    "fable": 9.2,
+    "opus": 8.8
+   },
+   "confirmed_errors": {
+    "fable": 0,
+    "opus": 0
+   },
+   "usd": 2.097,
+   "turns": 15,
+   "tool_calls": 32,
+   "seconds": 202,
+   "output_tokens": 23105
+  },
+  {
+   "task": "w3",
+   "model": "claude-opus-5-6",
+   "effort": "low",
+   "scores": {
+    "fable": 8.7,
+    "opus": 8.4
+   },
+   "confirmed_errors": {
+    "fable": 0,
+    "opus": 0
+   },
+   "usd": 1.308,
+   "turns": 10,
+   "tool_calls": 23,
+   "seconds": 184,
+   "output_tokens": 16292
+  },
+  {
+   "task": "w3",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "scores": {
+    "fable": 8.8,
+    "opus": 8.5
+   },
+   "confirmed_errors": {
+    "fable": 1,
+    "opus": 1
+   },
+   "usd": 1.474,
+   "turns": 10,
+   "tool_calls": 22,
+   "seconds": 214,
+   "output_tokens": 19003
+  },
+  {
+   "task": "w3",
+   "model": "claude-opus-5-6",
+   "effort": "xhigh",
+   "scores": {
+    "fable": 8.5,
+    "opus": 8.3
+   },
+   "confirmed_errors": {
+    "fable": 0,
+    "opus": 0
+   },
+   "usd": 2.821,
+   "turns": 20,
+   "tool_calls": 44,
+   "seconds": 302,
+   "output_tokens": 34337
+  }
+ ]
+}

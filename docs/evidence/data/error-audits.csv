@@ -1,0 +1,11 @@
+date,window_days,tool_errors,api_errors,hook_errors,clusters,note
+2026-09-29,19,1443,,,169,"first audit; one total, not split"
+2026-10-01,4,499,36,1,,
+2026-10-04,4,437,18,4,,
+2026-10-19,21,2819,156,506,,most hook errors were time-outs on overloaded days
+2026-10-25,6,651,17,3,,
+2026-11-01,51,4595,175,509,94,overlaps the audits before it
+2026-11-21,62,5488,220,514,99,overlaps; 1302 errors since 2026-11-01
+2026-12-18,91,3535,,,,"overlaps; tool, server and scheduled-task failures; some October raw data was gone"
+2026-12-22,1,102,,,,"one day, 37 sessions"
+2026-12-26,7,1433,,,,"main sessions and subagents; 335 tracebacks, 297 page reader, 226 empty look-ups, 167 refusals, 111 wanted test failures"

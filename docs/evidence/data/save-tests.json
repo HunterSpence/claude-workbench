@@ -1,0 +1,208 @@
+{
+ "what": "session saves, 2026-12-22; counts and scores only",
+ "wall_clock": {
+  "saves": 29,
+  "median_s": 72,
+  "round_trips_median": 8,
+  "output_tokens_median": 6662,
+  "share_pct": {
+   "model": 65.9,
+   "write via shell": 14.2,
+   "--post": 11.8,
+   "read via shell": 2.1,
+   "--pre": 0.4,
+   "--ac-write": 0.4
+  }
+ },
+ "post_wait_s": {
+  "before": [
+   8.6,
+   9.2
+  ],
+  "background": [
+   0.27,
+   0.3
+  ],
+  "runs": 5
+ },
+ "baseline_recall": {
+  "sessions": 20,
+  "questions": 171,
+  "right": 122,
+  "partly": 42,
+  "not_found": 3,
+  "wrong": 3,
+  "stale": 1
+ },
+ "lasting_statements": {
+  "n": 486,
+  "in_no_store": 17,
+  "causes": {
+   "saved but left out": 10,
+   "no save followed": 4,
+   "journal entry expired after 7 days": 3
+  },
+  "kept_weaker": "23/135",
+  "listed_word_for_word_by_the_script": "449/451"
+ },
+ "writers_4_sessions_34_questions": {
+  "session itself": {
+   "right_pct": 71,
+   "interval95": [
+    65,
+    76
+   ],
+   "score": 79,
+   "wrong_lines": 12,
+   "lines": 99,
+   "seconds": null,
+   "usd": null
+  },
+  "Opus 5.6 xhigh": {
+   "right_pct": 62,
+   "interval95": [
+    42,
+    81
+   ],
+   "score": 79,
+   "wrong_lines": 0,
+   "lines": 89,
+   "seconds": 249,
+   "usd": 0.94
+  },
+  "Opus 5.6 high": {
+   "right_pct": 68,
+   "interval95": [
+    47,
+    88
+   ],
+   "score": 82,
+   "wrong_lines": 0,
+   "lines": 85,
+   "seconds": 152,
+   "usd": 0.67
+  },
+  "Opus 5.6 medium": {
+   "right_pct": 56,
+   "interval95": [
+    35,
+    76
+   ],
+   "score": 72,
+   "wrong_lines": 0,
+   "lines": 80,
+   "seconds": 118,
+   "usd": 0.59
+  },
+  "Opus 5.6 low": {
+   "right_pct": 62,
+   "interval95": [
+    52,
+    79
+   ],
+   "score": 79,
+   "wrong_lines": 1,
+   "lines": 77,
+   "seconds": 97,
+   "usd": 0.51
+  },
+  "Sonnet 5.6 high": {
+   "right_pct": 53,
+   "interval95": [
+    42,
+    63
+   ],
+   "score": 74,
+   "wrong_lines": 0,
+   "lines": 84,
+   "seconds": 141,
+   "usd": 0.45
+  },
+  "Sonnet 5.6 medium": {
+   "right_pct": 56,
+   "interval95": [
+    47,
+    69
+   ],
+   "score": 74,
+   "wrong_lines": 0,
+   "lines": 64,
+   "seconds": 82,
+   "usd": 0.28
+  },
+  "Haiku 5.5 high": {
+   "right_pct": 38,
+   "interval95": [
+    28,
+    47
+   ],
+   "score": 57,
+   "wrong_lines": 2,
+   "lines": 82,
+   "seconds": 362,
+   "usd": 0.07
+  },
+  "planted_errors_caught": "31/32"
+ },
+ "writers_20_unseen_sessions_173_questions": {
+  "session itself": {
+   "right_pct": 66,
+   "interval95": [
+    59,
+    74
+   ],
+   "score": 80,
+   "wrong_lines": 21,
+   "lines": 369,
+   "seconds": null,
+   "usd": null
+  },
+  "Opus 5.6 low": {
+   "right_pct": 66,
+   "interval95": [
+    60,
+    73
+   ],
+   "score": 80,
+   "wrong_lines": 3,
+   "lines": 540,
+   "seconds": 120,
+   "usd": 0.63
+  },
+  "Sonnet 5.6 medium": {
+   "right_pct": 53,
+   "interval95": [
+    47,
+    60
+   ],
+   "score": 70,
+   "wrong_lines": 4,
+   "lines": 378,
+   "seconds": 100,
+   "usd": 0.32
+  },
+  "planted_errors_caught": "159/160"
+ },
+ "union_207_questions_pct": {
+  "session itself": 67,
+  "plus Opus 5.6 low": 87,
+  "plus Sonnet 5.6 medium": 81,
+  "two outside writers without the session": 70
+ },
+ "gap_list_9_unseen_sessions_45_questions": {
+  "without": 29,
+  "with": 30,
+  "won": 2,
+  "lost": 1,
+  "p_one_sided": 0.5,
+  "lines_listed": 85,
+  "lines_taken": 36,
+  "wrong_among_taken": 0,
+  "usd_per_list": [
+   0.17,
+   0.3
+  ],
+  "planted_errors_caught": "47/47",
+  "passed": false
+ }
+}

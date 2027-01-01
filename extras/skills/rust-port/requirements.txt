@@ -1,0 +1,8 @@
+# Python packages the rust-port tools import; everything else they use is the standard library. Install into the
+# Python that runs the ORIGINAL code: python -m pip install -r requirements.txt (the versions the tools were tested with).
+# tools/equiv.py --coverage (gate 3: the original's lines and branch directions no input reached). Without it equiv.py
+# stops with ModuleNotFoundError after the comparison, and selftest.py fails its coverage checks.
+coverage==7.13.0
+# tools/sample_calls.py: whole-token examples of every regex the original compiles (hypothesis from_regex). Without it
+# the sampler prints a note and builds a weaker case set: selftest.py then misses its planted bug.
+hypothesis==6.170.23

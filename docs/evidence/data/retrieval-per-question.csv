@@ -1,0 +1,1801 @@
+question,kind,half,notes_needed,arm,form,ranks_of_needed_notes_in_top20,seconds
+q018,several_notes,dev,2,a,as_keywords,1 2,0.1
+q018,several_notes,dev,2,a,as_spoken,,0.16
+q018,several_notes,dev,2,b,as_keywords,1 2,1.46
+q018,several_notes,dev,2,b,as_spoken,,1.94
+q018,several_notes,dev,2,b1,as_keywords,1 2,1.49
+q018,several_notes,dev,2,b1,as_spoken,,1.72
+q018,several_notes,dev,2,b2,as_keywords,1 2,1.59
+q018,several_notes,dev,2,b2,as_spoken,,1.76
+q018,several_notes,dev,2,c1,as_keywords,1 2,0.13
+q018,several_notes,dev,2,c1,as_spoken,,4.03
+q018,several_notes,dev,2,c2,as_keywords,1 2,0.14
+q018,several_notes,dev,2,c2,as_spoken,,0.23
+q018,several_notes,dev,2,c3,as_keywords,1 2,0.12
+q018,several_notes,dev,2,c3,as_spoken,,0.18
+q018,several_notes,dev,2,f,as_keywords,1 2,1.85
+q018,several_notes,dev,2,f,as_spoken,,4.83
+q018,several_notes,dev,2,q,as_keywords,1 2,0.19
+q018,several_notes,dev,2,q,as_spoken,8,1.53
+q018,several_notes,dev,2,qc,as_keywords,1 2,0.11
+q018,several_notes,dev,2,qc,as_spoken,7,4.31
+q019,several_notes,dev,2,a,as_keywords,6 7,0.09
+q019,several_notes,dev,2,a,as_spoken,1,0.13
+q019,several_notes,dev,2,b,as_keywords,1 9,1.45
+q019,several_notes,dev,2,b,as_spoken,1,1.52
+q019,several_notes,dev,2,b1,as_keywords,5 8,1.75
+q019,several_notes,dev,2,b1,as_spoken,1,1.59
+q019,several_notes,dev,2,b2,as_keywords,1 8,1.65
+q019,several_notes,dev,2,b2,as_spoken,1,1.74
+q019,several_notes,dev,2,c1,as_keywords,4 6,0.12
+q019,several_notes,dev,2,c1,as_spoken,1,0.16
+q019,several_notes,dev,2,c2,as_keywords,4 7,0.13
+q019,several_notes,dev,2,c2,as_spoken,1,0.19
+q019,several_notes,dev,2,c3,as_keywords,4 7,0.11
+q019,several_notes,dev,2,c3,as_spoken,1,0.17
+q019,several_notes,dev,2,f,as_keywords,2 10,1.68
+q019,several_notes,dev,2,f,as_spoken,10,1.84
+q019,several_notes,dev,2,q,as_keywords,6 7,0.19
+q019,several_notes,dev,2,q,as_spoken,1,1.08
+q019,several_notes,dev,2,qc,as_keywords,4 7,0.1
+q019,several_notes,dev,2,qc,as_spoken,1,0.61
+q020,one_note,dev,1,a,as_keywords,,0.1
+q020,one_note,dev,1,a,as_spoken,,0.22
+q020,one_note,dev,1,b,as_keywords,,1.63
+q020,one_note,dev,1,b,as_spoken,,2.12
+q020,one_note,dev,1,b1,as_keywords,,1.93
+q020,one_note,dev,1,b1,as_spoken,,2.26
+q020,one_note,dev,1,b2,as_keywords,,1.83
+q020,one_note,dev,1,b2,as_spoken,,2.23
+q020,one_note,dev,1,c1,as_keywords,,0.15
+q020,one_note,dev,1,c1,as_spoken,,0.27
+q020,one_note,dev,1,c2,as_keywords,,0.17
+q020,one_note,dev,1,c2,as_spoken,,0.24
+q020,one_note,dev,1,c3,as_keywords,,0.13
+q020,one_note,dev,1,c3,as_spoken,,0.23
+q020,one_note,dev,1,f,as_keywords,,1.67
+q020,one_note,dev,1,f,as_spoken,,2.02
+q020,one_note,dev,1,q,as_keywords,,0.11
+q020,one_note,dev,1,q,as_spoken,9,1.11
+q020,one_note,dev,1,qc,as_keywords,,0.15
+q020,one_note,dev,1,qc,as_spoken,9,0.68
+q021,several_notes,dev,2,a,as_keywords,5 16,0.16
+q021,several_notes,dev,2,a,as_spoken,,0.12
+q021,several_notes,dev,2,b,as_keywords,1 15,1.03
+q021,several_notes,dev,2,b,as_spoken,,1.67
+q021,several_notes,dev,2,b1,as_keywords,8 10,1.06
+q021,several_notes,dev,2,b1,as_spoken,,1.72
+q021,several_notes,dev,2,b2,as_keywords,5 11,0.95
+q021,several_notes,dev,2,b2,as_spoken,,1.66
+q021,several_notes,dev,2,c1,as_keywords,4 7,0.18
+q021,several_notes,dev,2,c1,as_spoken,,0.16
+q021,several_notes,dev,2,c2,as_keywords,3 6,0.21
+q021,several_notes,dev,2,c2,as_spoken,,0.2
+q021,several_notes,dev,2,c3,as_keywords,3 6,0.11
+q021,several_notes,dev,2,c3,as_spoken,,0.17
+q021,several_notes,dev,2,f,as_keywords,1 4,1.66
+q021,several_notes,dev,2,f,as_spoken,,1.78
+q021,several_notes,dev,2,q,as_keywords,5 16,0.21
+q021,several_notes,dev,2,q,as_spoken,12,0.63
+q021,several_notes,dev,2,qc,as_keywords,3 6,0.18
+q021,several_notes,dev,2,qc,as_spoken,15,0.64
+q022,several_notes,dev,4,a,as_keywords,1 2 5 17,0.11
+q022,several_notes,dev,4,a,as_spoken,1 10,0.17
+q022,several_notes,dev,4,b,as_keywords,1 11 16,1.41
+q022,several_notes,dev,4,b,as_spoken,13 15,1.57
+q022,several_notes,dev,4,b1,as_keywords,1 8 13 17,1.44
+q022,several_notes,dev,4,b1,as_spoken,9 12,1.66
+q022,several_notes,dev,4,b2,as_keywords,1 9 14 16,1.32
+q022,several_notes,dev,4,b2,as_spoken,11 14 16,1.44
+q022,several_notes,dev,4,c1,as_keywords,1 2 5 11,0.15
+q022,several_notes,dev,4,c1,as_spoken,1 12,0.24
+q022,several_notes,dev,4,c2,as_keywords,1 2 5 10,0.16
+q022,several_notes,dev,4,c2,as_spoken,1 16 18,0.25
+q022,several_notes,dev,4,c3,as_keywords,1 2 5 9,0.15
+q022,several_notes,dev,4,c3,as_spoken,1 15 17,0.22
+q022,several_notes,dev,4,f,as_keywords,1 2 3 12,1.57
+q022,several_notes,dev,4,f,as_spoken,1 15 18 20,1.83
+q022,several_notes,dev,4,q,as_keywords,1 2 5 17,0.2
+q022,several_notes,dev,4,q,as_spoken,1 12,0.83
+q022,several_notes,dev,4,qc,as_keywords,1 2 5 10,0.14
+q022,several_notes,dev,4,qc,as_spoken,1 12,0.71
+q023,other_language,dev,1,a,as_keywords,1,0.11
+q023,other_language,dev,1,a,as_spoken,8,0.13
+q023,other_language,dev,1,b,as_keywords,1,0.94
+q023,other_language,dev,1,b,as_spoken,2,1.78
+q023,other_language,dev,1,b1,as_keywords,1,1.19
+q023,other_language,dev,1,b1,as_spoken,3,2.32
+q023,other_language,dev,1,b2,as_keywords,1,0.83
+q023,other_language,dev,1,b2,as_spoken,2,1.73
+q023,other_language,dev,1,c1,as_keywords,1,0.14
+q023,other_language,dev,1,c1,as_spoken,10,0.19
+q023,other_language,dev,1,c2,as_keywords,1,0.14
+q023,other_language,dev,1,c2,as_spoken,10,0.2
+q023,other_language,dev,1,c3,as_keywords,1,0.15
+q023,other_language,dev,1,c3,as_spoken,10,0.16
+q023,other_language,dev,1,f,as_keywords,1,1.68
+q023,other_language,dev,1,f,as_spoken,2,2.39
+q023,other_language,dev,1,q,as_keywords,1,0.1
+q023,other_language,dev,1,q,as_spoken,3,0.78
+q023,other_language,dev,1,qc,as_keywords,1,0.13
+q023,other_language,dev,1,qc,as_spoken,6,0.49
+q034,several_notes,dev,2,a,as_keywords,2,0.13
+q034,several_notes,dev,2,a,as_spoken,13,0.23
+q034,several_notes,dev,2,b,as_keywords,3 13,1.79
+q034,several_notes,dev,2,b,as_spoken,7,1.93
+q034,several_notes,dev,2,b1,as_keywords,3 19,1.81
+q034,several_notes,dev,2,b1,as_spoken,11,2.32
+q034,several_notes,dev,2,b2,as_keywords,3 18,1.53
+q034,several_notes,dev,2,b2,as_spoken,7,1.72
+q034,several_notes,dev,2,c1,as_keywords,2,0.18
+q034,several_notes,dev,2,c1,as_spoken,8,0.33
+q034,several_notes,dev,2,c2,as_keywords,2,0.15
+q034,several_notes,dev,2,c2,as_spoken,5,0.34
+q034,several_notes,dev,2,c3,as_keywords,2,0.13
+q034,several_notes,dev,2,c3,as_spoken,5,0.29
+q034,several_notes,dev,2,f,as_keywords,1,1.68
+q034,several_notes,dev,2,f,as_spoken,8,3.33
+q034,several_notes,dev,2,q,as_keywords,2,0.24
+q034,several_notes,dev,2,q,as_spoken,6 13,1.01
+q034,several_notes,dev,2,qc,as_keywords,2,0.12
+q034,several_notes,dev,2,qc,as_spoken,6 14,0.71
+q035,several_notes,dev,4,a,as_keywords,1,0.11
+q035,several_notes,dev,4,a,as_spoken,4,0.19
+q035,several_notes,dev,4,b,as_keywords,2,1.7
+q035,several_notes,dev,4,b,as_spoken,7,2.06
+q035,several_notes,dev,4,b1,as_keywords,1,1.63
+q035,several_notes,dev,4,b1,as_spoken,4,1.98
+q035,several_notes,dev,4,b2,as_keywords,2,1.49
+q035,several_notes,dev,4,b2,as_spoken,4,1.78
+q035,several_notes,dev,4,c1,as_keywords,1,0.14
+q035,several_notes,dev,4,c1,as_spoken,6,0.24
+q035,several_notes,dev,4,c2,as_keywords,1,0.15
+q035,several_notes,dev,4,c2,as_spoken,6,0.28
+q035,several_notes,dev,4,c3,as_keywords,1,0.14
+q035,several_notes,dev,4,c3,as_spoken,6,0.26
+q035,several_notes,dev,4,f,as_keywords,1 3,1.58
+q035,several_notes,dev,4,f,as_spoken,3 5 14,3.01
+q035,several_notes,dev,4,q,as_keywords,1,0.1
+q035,several_notes,dev,4,q,as_spoken,3,0.89
+q035,several_notes,dev,4,qc,as_keywords,1,0.15
+q035,several_notes,dev,4,qc,as_spoken,3,0.56
+q040,several_notes,dev,3,a,as_keywords,1 2 12,0.09
+q040,several_notes,dev,3,a,as_spoken,1 7,0.16
+q040,several_notes,dev,3,b,as_keywords,1 2 16,1.41
+q040,several_notes,dev,3,b,as_spoken,2 6,1.89
+q040,several_notes,dev,3,b1,as_keywords,1 2 15,1.53
+q040,several_notes,dev,3,b1,as_spoken,1 4,1.78
+q040,several_notes,dev,3,b2,as_keywords,1 2 15,1.23
+q040,several_notes,dev,3,b2,as_spoken,1 4,1.63
+q040,several_notes,dev,3,c1,as_keywords,1 2 12,0.12
+q040,several_notes,dev,3,c1,as_spoken,1 3,0.23
+q040,several_notes,dev,3,c2,as_keywords,1 2 14,0.12
+q040,several_notes,dev,3,c2,as_spoken,1 3,0.21
+q040,several_notes,dev,3,c3,as_keywords,1 2 17,0.09
+q040,several_notes,dev,3,c3,as_spoken,1 3,0.16
+q040,several_notes,dev,3,f,as_keywords,1 2 15,1.77
+q040,several_notes,dev,3,f,as_spoken,1 11,1.84
+q040,several_notes,dev,3,q,as_keywords,1 2 12,0.1
+q040,several_notes,dev,3,q,as_spoken,1 8,0.5
+q040,several_notes,dev,3,qc,as_keywords,1 2 14,0.1
+q040,several_notes,dev,3,qc,as_spoken,1 8,0.5
+q041,several_notes,dev,2,a,as_keywords,1,0.13
+q041,several_notes,dev,2,a,as_spoken,2,0.17
+q041,several_notes,dev,2,b,as_keywords,1,1.67
+q041,several_notes,dev,2,b,as_spoken,4,2.0
+q041,several_notes,dev,2,b1,as_keywords,1,1.64
+q041,several_notes,dev,2,b1,as_spoken,2,2.24
+q041,several_notes,dev,2,b2,as_keywords,1,1.39
+q041,several_notes,dev,2,b2,as_spoken,2,1.72
+q041,several_notes,dev,2,c1,as_keywords,1,0.15
+q041,several_notes,dev,2,c1,as_spoken,2,0.22
+q041,several_notes,dev,2,c2,as_keywords,1 9,0.14
+q041,several_notes,dev,2,c2,as_spoken,2,0.24
+q041,several_notes,dev,2,c3,as_keywords,1 7,0.15
+q041,several_notes,dev,2,c3,as_spoken,2 15,0.23
+q041,several_notes,dev,2,f,as_keywords,1 2,1.75
+q041,several_notes,dev,2,f,as_spoken,3 19,3.48
+q041,several_notes,dev,2,q,as_keywords,1,0.13
+q041,several_notes,dev,2,q,as_spoken,2 19,0.48
+q041,several_notes,dev,2,qc,as_keywords,1 9,0.17
+q041,several_notes,dev,2,qc,as_spoken,2 9,0.57
+q043,several_notes,dev,3,a,as_keywords,2 5 12,0.11
+q043,several_notes,dev,3,a,as_spoken,,0.22
+q043,several_notes,dev,3,b,as_keywords,2 3 10,1.63
+q043,several_notes,dev,3,b,as_spoken,,1.98
+q043,several_notes,dev,3,b1,as_keywords,2 4 5,1.66
+q043,several_notes,dev,3,b1,as_spoken,,2.08
+q043,several_notes,dev,3,b2,as_keywords,2 3 6,1.51
+q043,several_notes,dev,3,b2,as_spoken,,1.88
+q043,several_notes,dev,3,c1,as_keywords,2 7 8,0.15
+q043,several_notes,dev,3,c1,as_spoken,,0.26
+q043,several_notes,dev,3,c2,as_keywords,2 7 12,0.17
+q043,several_notes,dev,3,c2,as_spoken,,0.31
+q043,several_notes,dev,3,c3,as_keywords,2 7 14,0.16
+q043,several_notes,dev,3,c3,as_spoken,,0.22
+q043,several_notes,dev,3,f,as_keywords,6 8 12,1.73
+q043,several_notes,dev,3,f,as_spoken,,1.81
+q043,several_notes,dev,3,q,as_keywords,2 5 12,0.12
+q043,several_notes,dev,3,q,as_spoken,,0.57
+q043,several_notes,dev,3,qc,as_keywords,2 7 12,0.13
+q043,several_notes,dev,3,qc,as_spoken,,0.71
+q044,one_note,dev,1,a,as_keywords,1,0.07
+q044,one_note,dev,1,a,as_spoken,,0.06
+q044,one_note,dev,1,b,as_keywords,1,1.37
+q044,one_note,dev,1,b,as_spoken,,1.56
+q044,one_note,dev,1,b1,as_keywords,1,1.77
+q044,one_note,dev,1,b1,as_spoken,,1.85
+q044,one_note,dev,1,b2,as_keywords,1,1.41
+q044,one_note,dev,1,b2,as_spoken,,1.46
+q044,one_note,dev,1,c1,as_keywords,1,0.1
+q044,one_note,dev,1,c1,as_spoken,,0.09
+q044,one_note,dev,1,c2,as_keywords,1,0.07
+q044,one_note,dev,1,c2,as_spoken,,0.09
+q044,one_note,dev,1,c3,as_keywords,1,0.1
+q044,one_note,dev,1,c3,as_spoken,,0.08
+q044,one_note,dev,1,f,as_keywords,1,1.61
+q044,one_note,dev,1,f,as_spoken,5,1.79
+q044,one_note,dev,1,q,as_keywords,1,0.1
+q044,one_note,dev,1,q,as_spoken,5,0.38
+q044,one_note,dev,1,qc,as_keywords,1,0.07
+q044,one_note,dev,1,qc,as_spoken,5,0.37
+q047,several_notes,dev,3,a,as_keywords,1 2 3,0.1
+q047,several_notes,dev,3,a,as_spoken,1 2,0.19
+q047,several_notes,dev,3,b,as_keywords,1 4 6,1.55
+q047,several_notes,dev,3,b,as_spoken,3 4,1.77
+q047,several_notes,dev,3,b1,as_keywords,1 2 4,1.63
+q047,several_notes,dev,3,b1,as_spoken,1 3,2.16
+q047,several_notes,dev,3,b2,as_keywords,1 3 5,1.53
+q047,several_notes,dev,3,b2,as_spoken,2 3,1.7
+q047,several_notes,dev,3,c1,as_keywords,1 2 3,0.12
+q047,several_notes,dev,3,c1,as_spoken,1 2,0.24
+q047,several_notes,dev,3,c2,as_keywords,1 2 3,0.16
+q047,several_notes,dev,3,c2,as_spoken,1 2,0.24
+q047,several_notes,dev,3,c3,as_keywords,1 2 3,0.14
+q047,several_notes,dev,3,c3,as_spoken,1 2,0.22
+q047,several_notes,dev,3,f,as_keywords,2 3 4,1.67
+q047,several_notes,dev,3,f,as_spoken,1 2 8,2.18
+q047,several_notes,dev,3,q,as_keywords,1 2 3,0.13
+q047,several_notes,dev,3,q,as_spoken,1 2,0.65
+q047,several_notes,dev,3,qc,as_keywords,1 2 3,0.12
+q047,several_notes,dev,3,qc,as_spoken,1 2,0.64
+q048,several_notes,dev,2,a,as_keywords,1 3,0.16
+q048,several_notes,dev,2,a,as_spoken,1,0.2
+q048,several_notes,dev,2,b,as_keywords,1 4,1.74
+q048,several_notes,dev,2,b,as_spoken,3,1.99
+q048,several_notes,dev,2,b1,as_keywords,1 2,1.67
+q048,several_notes,dev,2,b1,as_spoken,1,1.98
+q048,several_notes,dev,2,b2,as_keywords,1 2,1.58
+q048,several_notes,dev,2,b2,as_spoken,1,1.85
+q048,several_notes,dev,2,c1,as_keywords,1 4,0.18
+q048,several_notes,dev,2,c1,as_spoken,1,0.28
+q048,several_notes,dev,2,c2,as_keywords,1 4,0.18
+q048,several_notes,dev,2,c2,as_spoken,1,0.26
+q048,several_notes,dev,2,c3,as_keywords,1 6,0.14
+q048,several_notes,dev,2,c3,as_spoken,1,0.31
+q048,several_notes,dev,2,f,as_keywords,1 4,1.65
+q048,several_notes,dev,2,f,as_spoken,2 15,2.11
+q048,several_notes,dev,2,q,as_keywords,1 3,0.13
+q048,several_notes,dev,2,q,as_spoken,1,0.54
+q048,several_notes,dev,2,qc,as_keywords,1 4,0.16
+q048,several_notes,dev,2,qc,as_spoken,1,0.64
+q053,several_notes,dev,2,a,as_keywords,1 3,0.14
+q053,several_notes,dev,2,a,as_spoken,1,0.16
+q053,several_notes,dev,2,b,as_keywords,4 5,1.88
+q053,several_notes,dev,2,b,as_spoken,1,1.8
+q053,several_notes,dev,2,b1,as_keywords,1 2,1.71
+q053,several_notes,dev,2,b1,as_spoken,1,1.63
+q053,several_notes,dev,2,b2,as_keywords,2 3,1.56
+q053,several_notes,dev,2,b2,as_spoken,1,1.62
+q053,several_notes,dev,2,c1,as_keywords,1 3,0.18
+q053,several_notes,dev,2,c1,as_spoken,1,0.22
+q053,several_notes,dev,2,c2,as_keywords,1 3,0.16
+q053,several_notes,dev,2,c2,as_spoken,1,0.27
+q053,several_notes,dev,2,c3,as_keywords,1 3,0.12
+q053,several_notes,dev,2,c3,as_spoken,1,0.22
+q053,several_notes,dev,2,f,as_keywords,1 4,1.62
+q053,several_notes,dev,2,f,as_spoken,1,2.96
+q053,several_notes,dev,2,q,as_keywords,1 3,0.16
+q053,several_notes,dev,2,q,as_spoken,1 14,0.6
+q053,several_notes,dev,2,qc,as_keywords,1 3,0.15
+q053,several_notes,dev,2,qc,as_spoken,1 12,0.63
+q054,several_notes,dev,2,a,as_keywords,1 2,0.12
+q054,several_notes,dev,2,a,as_spoken,1 11,0.21
+q054,several_notes,dev,2,b,as_keywords,1 2,1.84
+q054,several_notes,dev,2,b,as_spoken,2 9,1.96
+q054,several_notes,dev,2,b1,as_keywords,1 2,1.84
+q054,several_notes,dev,2,b1,as_spoken,3 5,1.82
+q054,several_notes,dev,2,b2,as_keywords,1 2,1.66
+q054,several_notes,dev,2,b2,as_spoken,2 6,1.6
+q054,several_notes,dev,2,c1,as_keywords,1 2,0.16
+q054,several_notes,dev,2,c1,as_spoken,1 5,0.29
+q054,several_notes,dev,2,c2,as_keywords,1 2,0.17
+q054,several_notes,dev,2,c2,as_spoken,1 5,0.26
+q054,several_notes,dev,2,c3,as_keywords,1 2,0.15
+q054,several_notes,dev,2,c3,as_spoken,1 5,0.26
+q054,several_notes,dev,2,f,as_keywords,1 3,1.88
+q054,several_notes,dev,2,f,as_spoken,1 3,2.09
+q054,several_notes,dev,2,q,as_keywords,1 2,0.14
+q054,several_notes,dev,2,q,as_spoken,1 5,0.59
+q054,several_notes,dev,2,qc,as_keywords,1 2,0.17
+q054,several_notes,dev,2,qc,as_spoken,1 3,0.66
+q055,several_notes,dev,2,a,as_keywords,1 3,0.11
+q055,several_notes,dev,2,a,as_spoken,1 2,0.24
+q055,several_notes,dev,2,b,as_keywords,2 11,1.66
+q055,several_notes,dev,2,b,as_spoken,1 7,1.85
+q055,several_notes,dev,2,b1,as_keywords,1 4,1.54
+q055,several_notes,dev,2,b1,as_spoken,1 3,1.81
+q055,several_notes,dev,2,b2,as_keywords,1 7,1.39
+q055,several_notes,dev,2,b2,as_spoken,1 5,1.52
+q055,several_notes,dev,2,c1,as_keywords,1 3,0.2
+q055,several_notes,dev,2,c1,as_spoken,1 2,0.28
+q055,several_notes,dev,2,c2,as_keywords,1 3,0.18
+q055,several_notes,dev,2,c2,as_spoken,1 2,0.32
+q055,several_notes,dev,2,c3,as_keywords,1 3,0.2
+q055,several_notes,dev,2,c3,as_spoken,1 2,0.25
+q055,several_notes,dev,2,f,as_keywords,6 8,1.99
+q055,several_notes,dev,2,f,as_spoken,13,2.21
+q055,several_notes,dev,2,q,as_keywords,1 3,0.15
+q055,several_notes,dev,2,q,as_spoken,1 2,0.6
+q055,several_notes,dev,2,qc,as_keywords,1 3,0.18
+q055,several_notes,dev,2,qc,as_spoken,1 2,0.7
+q056,several_notes,dev,2,a,as_keywords,1 2,0.1
+q056,several_notes,dev,2,a,as_spoken,1 2,0.15
+q056,several_notes,dev,2,b,as_keywords,1 3,1.57
+q056,several_notes,dev,2,b,as_spoken,1 2,1.76
+q056,several_notes,dev,2,b1,as_keywords,1 2,1.56
+q056,several_notes,dev,2,b1,as_spoken,1 2,1.7
+q056,several_notes,dev,2,b2,as_keywords,1 3,1.45
+q056,several_notes,dev,2,b2,as_spoken,1 2,1.61
+q056,several_notes,dev,2,c1,as_keywords,1 2,0.17
+q056,several_notes,dev,2,c1,as_spoken,1 2,0.2
+q056,several_notes,dev,2,c2,as_keywords,1 2,0.17
+q056,several_notes,dev,2,c2,as_spoken,1 2,0.2
+q056,several_notes,dev,2,c3,as_keywords,1 2,0.15
+q056,several_notes,dev,2,c3,as_spoken,1 2,0.15
+q056,several_notes,dev,2,f,as_keywords,2 4,1.67
+q056,several_notes,dev,2,f,as_spoken,1 10,2.1
+q056,several_notes,dev,2,q,as_keywords,1 2,0.12
+q056,several_notes,dev,2,q,as_spoken,1 2,0.56
+q056,several_notes,dev,2,qc,as_keywords,1 2,0.14
+q056,several_notes,dev,2,qc,as_spoken,1 2,0.58
+q057,one_note,dev,1,a,as_keywords,1,0.14
+q057,one_note,dev,1,a,as_spoken,1,0.13
+q057,one_note,dev,1,b,as_keywords,1,1.55
+q057,one_note,dev,1,b,as_spoken,1,1.88
+q057,one_note,dev,1,b1,as_keywords,1,1.64
+q057,one_note,dev,1,b1,as_spoken,1,1.98
+q057,one_note,dev,1,b2,as_keywords,1,1.57
+q057,one_note,dev,1,b2,as_spoken,1,1.86
+q057,one_note,dev,1,c1,as_keywords,1,0.17
+q057,one_note,dev,1,c1,as_spoken,1,0.19
+q057,one_note,dev,1,c2,as_keywords,1,0.16
+q057,one_note,dev,1,c2,as_spoken,1,0.2
+q057,one_note,dev,1,c3,as_keywords,1,0.13
+q057,one_note,dev,1,c3,as_spoken,1,0.17
+q057,one_note,dev,1,f,as_keywords,2,1.71
+q057,one_note,dev,1,f,as_spoken,1,2.03
+q057,one_note,dev,1,q,as_keywords,1,0.14
+q057,one_note,dev,1,q,as_spoken,1,0.57
+q057,one_note,dev,1,qc,as_keywords,1,0.16
+q057,one_note,dev,1,qc,as_spoken,1,0.62
+q058,other_language,dev,1,a,as_keywords,1,0.09
+q058,other_language,dev,1,a,as_spoken,,0.14
+q058,other_language,dev,1,b,as_keywords,1,1.5
+q058,other_language,dev,1,b,as_spoken,17,2.13
+q058,other_language,dev,1,b1,as_keywords,1,1.49
+q058,other_language,dev,1,b1,as_spoken,19,2.42
+q058,other_language,dev,1,b2,as_keywords,1,1.45
+q058,other_language,dev,1,b2,as_spoken,19,2.11
+q058,other_language,dev,1,c1,as_keywords,1,0.14
+q058,other_language,dev,1,c1,as_spoken,,0.22
+q058,other_language,dev,1,c2,as_keywords,1,0.11
+q058,other_language,dev,1,c2,as_spoken,12,0.18
+q058,other_language,dev,1,c3,as_keywords,1,0.12
+q058,other_language,dev,1,c3,as_spoken,5,0.17
+q058,other_language,dev,1,f,as_keywords,2,1.59
+q058,other_language,dev,1,f,as_spoken,16,1.68
+q058,other_language,dev,1,q,as_keywords,1,0.09
+q058,other_language,dev,1,q,as_spoken,6,0.51
+q058,other_language,dev,1,qc,as_keywords,1,0.13
+q058,other_language,dev,1,qc,as_spoken,4,0.54
+q059,several_notes,dev,2,a,as_keywords,11 14,0.09
+q059,several_notes,dev,2,a,as_spoken,4,0.12
+q059,several_notes,dev,2,b,as_keywords,9 10,1.23
+q059,several_notes,dev,2,b,as_spoken,2,1.32
+q059,several_notes,dev,2,b1,as_keywords,11 12,1.21
+q059,several_notes,dev,2,b1,as_spoken,2,1.33
+q059,several_notes,dev,2,b2,as_keywords,9 12,1.23
+q059,several_notes,dev,2,b2,as_spoken,2,1.4
+q059,several_notes,dev,2,c1,as_keywords,5 14,0.14
+q059,several_notes,dev,2,c1,as_spoken,3,0.18
+q059,several_notes,dev,2,c2,as_keywords,4 15,0.11
+q059,several_notes,dev,2,c2,as_spoken,3,0.15
+q059,several_notes,dev,2,c3,as_keywords,3 15,0.16
+q059,several_notes,dev,2,c3,as_spoken,3,0.16
+q059,several_notes,dev,2,f,as_keywords,2 7,1.49
+q059,several_notes,dev,2,f,as_spoken,4,1.66
+q059,several_notes,dev,2,q,as_keywords,11 14,0.09
+q059,several_notes,dev,2,q,as_spoken,3,0.4
+q059,several_notes,dev,2,qc,as_keywords,4 15,0.1
+q059,several_notes,dev,2,qc,as_spoken,3,0.48
+q060,several_notes,dev,2,a,as_keywords,1 5,0.08
+q060,several_notes,dev,2,a,as_spoken,7,0.17
+q060,several_notes,dev,2,b,as_keywords,3 4,1.59
+q060,several_notes,dev,2,b,as_spoken,6,1.71
+q060,several_notes,dev,2,b1,as_keywords,1 5,1.67
+q060,several_notes,dev,2,b1,as_spoken,7,1.69
+q060,several_notes,dev,2,b2,as_keywords,2 5,1.71
+q060,several_notes,dev,2,b2,as_spoken,7,1.8
+q060,several_notes,dev,2,c1,as_keywords,1 8,0.13
+q060,several_notes,dev,2,c1,as_spoken,6,0.22
+q060,several_notes,dev,2,c2,as_keywords,1 8,0.13
+q060,several_notes,dev,2,c2,as_spoken,7,0.25
+q060,several_notes,dev,2,c3,as_keywords,1 9,0.13
+q060,several_notes,dev,2,c3,as_spoken,7 11,0.24
+q060,several_notes,dev,2,f,as_keywords,2 5,1.52
+q060,several_notes,dev,2,f,as_spoken,2,1.82
+q060,several_notes,dev,2,q,as_keywords,1 5,0.11
+q060,several_notes,dev,2,q,as_spoken,6 7,0.51
+q060,several_notes,dev,2,qc,as_keywords,1 8,0.12
+q060,several_notes,dev,2,qc,as_spoken,6 7,0.62
+q062,several_notes,dev,2,a,as_keywords,1 7,0.17
+q062,several_notes,dev,2,a,as_spoken,1,0.23
+q062,several_notes,dev,2,b,as_keywords,1 12,1.81
+q062,several_notes,dev,2,b,as_spoken,4,2.09
+q062,several_notes,dev,2,b1,as_keywords,1 11,1.84
+q062,several_notes,dev,2,b1,as_spoken,1,2.12
+q062,several_notes,dev,2,b2,as_keywords,1 12,1.64
+q062,several_notes,dev,2,b2,as_spoken,1,1.84
+q062,several_notes,dev,2,c1,as_keywords,1 10,0.2
+q062,several_notes,dev,2,c1,as_spoken,1,0.34
+q062,several_notes,dev,2,c2,as_keywords,1 11,0.22
+q062,several_notes,dev,2,c2,as_spoken,1,0.32
+q062,several_notes,dev,2,c3,as_keywords,1 11,0.2
+q062,several_notes,dev,2,c3,as_spoken,1,0.3
+q062,several_notes,dev,2,f,as_keywords,1,1.77
+q062,several_notes,dev,2,f,as_spoken,2,2.43
+q062,several_notes,dev,2,q,as_keywords,1 7,0.16
+q062,several_notes,dev,2,q,as_spoken,1,0.63
+q062,several_notes,dev,2,qc,as_keywords,1 11,0.17
+q062,several_notes,dev,2,qc,as_spoken,1,0.72
+q063,several_notes,dev,3,a,as_keywords,1 2 4,0.15
+q063,several_notes,dev,3,a,as_spoken,2 3 11,0.13
+q063,several_notes,dev,3,b,as_keywords,1 13 14,1.54
+q063,several_notes,dev,3,b,as_spoken,1 6 9,1.71
+q063,several_notes,dev,3,b1,as_keywords,1 6 10,1.54
+q063,several_notes,dev,3,b1,as_spoken,1 5 7,1.7
+q063,several_notes,dev,3,b2,as_keywords,1 10 11,1.37
+q063,several_notes,dev,3,b2,as_spoken,1 6 7,1.52
+q063,several_notes,dev,3,c1,as_keywords,1 2 4,0.2
+q063,several_notes,dev,3,c1,as_spoken,2 3 7,0.21
+q063,several_notes,dev,3,c2,as_keywords,1 2 4,0.2
+q063,several_notes,dev,3,c2,as_spoken,2 3 7,0.24
+q063,several_notes,dev,3,c3,as_keywords,1 2 4,0.19
+q063,several_notes,dev,3,c3,as_spoken,2 3 7,0.22
+q063,several_notes,dev,3,f,as_keywords,1 2 5,1.7
+q063,several_notes,dev,3,f,as_spoken,1 3 15,1.79
+q063,several_notes,dev,3,q,as_keywords,1 2 4,0.17
+q063,several_notes,dev,3,q,as_spoken,2 3 4,0.48
+q063,several_notes,dev,3,qc,as_keywords,1 2 4,0.19
+q063,several_notes,dev,3,qc,as_spoken,2 3 4,0.59
+q064,one_note,dev,1,a,as_keywords,,0.12
+q064,one_note,dev,1,a,as_spoken,,0.06
+q064,one_note,dev,1,b,as_keywords,9,1.62
+q064,one_note,dev,1,b,as_spoken,1,1.5
+q064,one_note,dev,1,b1,as_keywords,14,1.73
+q064,one_note,dev,1,b1,as_spoken,8,1.63
+q064,one_note,dev,1,b2,as_keywords,11,1.82
+q064,one_note,dev,1,b2,as_spoken,5,1.49
+q064,one_note,dev,1,c1,as_keywords,,0.19
+q064,one_note,dev,1,c1,as_spoken,,0.12
+q064,one_note,dev,1,c2,as_keywords,15,0.15
+q064,one_note,dev,1,c2,as_spoken,11,0.12
+q064,one_note,dev,1,c3,as_keywords,12,0.12
+q064,one_note,dev,1,c3,as_spoken,10,0.1
+q064,one_note,dev,1,f,as_keywords,14,1.64
+q064,one_note,dev,1,f,as_spoken,,1.52
+q064,one_note,dev,1,q,as_keywords,,0.12
+q064,one_note,dev,1,q,as_spoken,18,0.34
+q064,one_note,dev,1,qc,as_keywords,15,0.14
+q064,one_note,dev,1,qc,as_spoken,13,0.41
+q065,other_language,dev,1,a,as_keywords,4,0.12
+q065,other_language,dev,1,a,as_spoken,,0.1
+q065,other_language,dev,1,b,as_keywords,1,1.34
+q065,other_language,dev,1,b,as_spoken,,1.68
+q065,other_language,dev,1,b1,as_keywords,1,1.37
+q065,other_language,dev,1,b1,as_spoken,,1.81
+q065,other_language,dev,1,b2,as_keywords,1,1.22
+q065,other_language,dev,1,b2,as_spoken,,1.81
+q065,other_language,dev,1,c1,as_keywords,4,0.16
+q065,other_language,dev,1,c1,as_spoken,,0.18
+q065,other_language,dev,1,c2,as_keywords,4,0.16
+q065,other_language,dev,1,c2,as_spoken,,0.17
+q065,other_language,dev,1,c3,as_keywords,4,0.17
+q065,other_language,dev,1,c3,as_spoken,20,0.15
+q065,other_language,dev,1,f,as_keywords,14,1.53
+q065,other_language,dev,1,f,as_spoken,17,1.82
+q065,other_language,dev,1,q,as_keywords,4,0.12
+q065,other_language,dev,1,q,as_spoken,8,0.41
+q065,other_language,dev,1,qc,as_keywords,4,0.13
+q065,other_language,dev,1,qc,as_spoken,6,0.52
+q066,several_notes,dev,2,a,as_keywords,1 4,0.12
+q066,several_notes,dev,2,a,as_spoken,2 4,0.2
+q066,several_notes,dev,2,b,as_keywords,4 5,1.76
+q066,several_notes,dev,2,b,as_spoken,2 4,2.09
+q066,several_notes,dev,2,b1,as_keywords,3 5,1.61
+q066,several_notes,dev,2,b1,as_spoken,2 4,2.08
+q066,several_notes,dev,2,b2,as_keywords,3 5,1.5
+q066,several_notes,dev,2,b2,as_spoken,1 4,1.75
+q066,several_notes,dev,2,c1,as_keywords,1 4,0.16
+q066,several_notes,dev,2,c1,as_spoken,2 3,0.27
+q066,several_notes,dev,2,c2,as_keywords,1 5,0.16
+q066,several_notes,dev,2,c2,as_spoken,2 3,0.25
+q066,several_notes,dev,2,c3,as_keywords,1 5,0.14
+q066,several_notes,dev,2,c3,as_spoken,2 3,0.27
+q066,several_notes,dev,2,f,as_keywords,1 4,1.7
+q066,several_notes,dev,2,f,as_spoken,2,2.02
+q066,several_notes,dev,2,q,as_keywords,1 4,0.12
+q066,several_notes,dev,2,q,as_spoken,2 3,0.52
+q066,several_notes,dev,2,qc,as_keywords,1 5,0.13
+q066,several_notes,dev,2,qc,as_spoken,2 3,0.64
+q067,several_notes,dev,2,a,as_keywords,1 2,0.12
+q067,several_notes,dev,2,a,as_spoken,1 4,0.15
+q067,several_notes,dev,2,b,as_keywords,1 5,1.63
+q067,several_notes,dev,2,b,as_spoken,1 2,2.06
+q067,several_notes,dev,2,b1,as_keywords,1 2,2.0
+q067,several_notes,dev,2,b1,as_spoken,1 2,1.94
+q067,several_notes,dev,2,b2,as_keywords,1 2,1.66
+q067,several_notes,dev,2,b2,as_spoken,1 2,1.88
+q067,several_notes,dev,2,c1,as_keywords,1 2,0.15
+q067,several_notes,dev,2,c1,as_spoken,1 4,0.23
+q067,several_notes,dev,2,c2,as_keywords,1 2,0.17
+q067,several_notes,dev,2,c2,as_spoken,1 4,0.23
+q067,several_notes,dev,2,c3,as_keywords,1 2,0.16
+q067,several_notes,dev,2,c3,as_spoken,1 4,0.21
+q067,several_notes,dev,2,f,as_keywords,1 2,1.62
+q067,several_notes,dev,2,f,as_spoken,1 3,2.1
+q067,several_notes,dev,2,q,as_keywords,1 2,0.12
+q067,several_notes,dev,2,q,as_spoken,1 3,0.4
+q067,several_notes,dev,2,qc,as_keywords,1 2,0.14
+q067,several_notes,dev,2,qc,as_spoken,1 3,0.51
+q078,several_notes,dev,2,a,as_keywords,1 11,0.17
+q078,several_notes,dev,2,a,as_spoken,8,0.16
+q078,several_notes,dev,2,b,as_keywords,6 19,0.98
+q078,several_notes,dev,2,b,as_spoken,3,1.73
+q078,several_notes,dev,2,b1,as_keywords,2 18,1.03
+q078,several_notes,dev,2,b1,as_spoken,4,1.94
+q078,several_notes,dev,2,b2,as_keywords,2 18,1.02
+q078,several_notes,dev,2,b2,as_spoken,2,1.84
+q078,several_notes,dev,2,c1,as_keywords,1 7,0.2
+q078,several_notes,dev,2,c1,as_spoken,4,0.23
+q078,several_notes,dev,2,c2,as_keywords,1 5,0.2
+q078,several_notes,dev,2,c2,as_spoken,4,0.24
+q078,several_notes,dev,2,c3,as_keywords,1 5,0.19
+q078,several_notes,dev,2,c3,as_spoken,4,0.21
+q078,several_notes,dev,2,f,as_keywords,1 9,1.66
+q078,several_notes,dev,2,f,as_spoken,15,2.71
+q078,several_notes,dev,2,q,as_keywords,1 11,0.14
+q078,several_notes,dev,2,q,as_spoken,3,0.53
+q078,several_notes,dev,2,qc,as_keywords,1 5,0.19
+q078,several_notes,dev,2,qc,as_spoken,3,0.63
+q079,several_notes,dev,3,a,as_keywords,1 12 16,0.11
+q079,several_notes,dev,3,a,as_spoken,,0.18
+q079,several_notes,dev,3,b,as_keywords,2 11 16,1.72
+q079,several_notes,dev,3,b,as_spoken,,1.71
+q079,several_notes,dev,3,b1,as_keywords,1 10 19,1.95
+q079,several_notes,dev,3,b1,as_spoken,,1.93
+q079,several_notes,dev,3,b2,as_keywords,1 11 18,1.75
+q079,several_notes,dev,3,b2,as_spoken,,1.79
+q079,several_notes,dev,3,c1,as_keywords,1 10 19,0.15
+q079,several_notes,dev,3,c1,as_spoken,,0.23
+q079,several_notes,dev,3,c2,as_keywords,1 10 19,0.15
+q079,several_notes,dev,3,c2,as_spoken,,0.27
+q079,several_notes,dev,3,c3,as_keywords,1 10,0.15
+q079,several_notes,dev,3,c3,as_spoken,,0.24
+q079,several_notes,dev,3,f,as_keywords,1 5 8,1.45
+q079,several_notes,dev,3,f,as_spoken,,2.55
+q079,several_notes,dev,3,q,as_keywords,1 12 16,0.11
+q079,several_notes,dev,3,q,as_spoken,7,0.52
+q079,several_notes,dev,3,qc,as_keywords,1 10 19,0.14
+q079,several_notes,dev,3,qc,as_spoken,10 14,0.76
+q085,several_notes,dev,2,a,as_keywords,3 9,0.16
+q085,several_notes,dev,2,a,as_spoken,9 10,0.18
+q085,several_notes,dev,2,b,as_keywords,2 5,1.45
+q085,several_notes,dev,2,b,as_spoken,1 15,1.88
+q085,several_notes,dev,2,b1,as_keywords,1 5,1.7
+q085,several_notes,dev,2,b1,as_spoken,4 12,2.24
+q085,several_notes,dev,2,b2,as_keywords,1 5,1.36
+q085,several_notes,dev,2,b2,as_spoken,4 12,1.94
+q085,several_notes,dev,2,c1,as_keywords,3 11,0.21
+q085,several_notes,dev,2,c1,as_spoken,7 12,0.33
+q085,several_notes,dev,2,c2,as_keywords,3 14,0.22
+q085,several_notes,dev,2,c2,as_spoken,6 14,0.29
+q085,several_notes,dev,2,c3,as_keywords,3 15,0.22
+q085,several_notes,dev,2,c3,as_spoken,5 14,0.28
+q085,several_notes,dev,2,f,as_keywords,2 13,1.56
+q085,several_notes,dev,2,f,as_spoken,9 13,2.75
+q085,several_notes,dev,2,q,as_keywords,3 9,0.2
+q085,several_notes,dev,2,q,as_spoken,12 13,0.45
+q085,several_notes,dev,2,qc,as_keywords,3 14,0.21
+q085,several_notes,dev,2,qc,as_spoken,11 13,0.67
+q086,several_notes,dev,2,a,as_keywords,5 7,0.09
+q086,several_notes,dev,2,a,as_spoken,3,0.24
+q086,several_notes,dev,2,b,as_keywords,1 6,1.03
+q086,several_notes,dev,2,b,as_spoken,2,1.94
+q086,several_notes,dev,2,b1,as_keywords,2 4,1.19
+q086,several_notes,dev,2,b1,as_spoken,2,2.3
+q086,several_notes,dev,2,b2,as_keywords,2 5,0.98
+q086,several_notes,dev,2,b2,as_spoken,1,1.95
+q086,several_notes,dev,2,c1,as_keywords,4 8,0.15
+q086,several_notes,dev,2,c1,as_spoken,3,0.32
+q086,several_notes,dev,2,c2,as_keywords,4 7,0.15
+q086,several_notes,dev,2,c2,as_spoken,3,0.28
+q086,several_notes,dev,2,c3,as_keywords,4 7,0.13
+q086,several_notes,dev,2,c3,as_spoken,3 17,0.28
+q086,several_notes,dev,2,f,as_keywords,1 2,1.63
+q086,several_notes,dev,2,f,as_spoken,11,3.07
+q086,several_notes,dev,2,q,as_keywords,5 7,0.1
+q086,several_notes,dev,2,q,as_spoken,3,0.52
+q086,several_notes,dev,2,qc,as_keywords,4 7,0.13
+q086,several_notes,dev,2,qc,as_spoken,3,0.63
+q092,several_notes,dev,2,a,as_keywords,1 3,0.06
+q092,several_notes,dev,2,a,as_spoken,4 13,0.15
+q092,several_notes,dev,2,b,as_keywords,1 2,1.2
+q092,several_notes,dev,2,b,as_spoken,2 9,1.58
+q092,several_notes,dev,2,b1,as_keywords,1 2,1.24
+q092,several_notes,dev,2,b1,as_spoken,1 9,1.74
+q092,several_notes,dev,2,b2,as_keywords,1 2,1.16
+q092,several_notes,dev,2,b2,as_spoken,1 8,1.68
+q092,several_notes,dev,2,c1,as_keywords,1 3,0.1
+q092,several_notes,dev,2,c1,as_spoken,4 9,0.23
+q092,several_notes,dev,2,c2,as_keywords,1 3,0.09
+q092,several_notes,dev,2,c2,as_spoken,4 9,0.23
+q092,several_notes,dev,2,c3,as_keywords,1 3,0.08
+q092,several_notes,dev,2,c3,as_spoken,4 9,0.22
+q092,several_notes,dev,2,f,as_keywords,2 3,1.57
+q092,several_notes,dev,2,f,as_spoken,1 14,2.11
+q092,several_notes,dev,2,q,as_keywords,1 3,0.07
+q092,several_notes,dev,2,q,as_spoken,3 9,0.4
+q092,several_notes,dev,2,qc,as_keywords,1 3,0.11
+q092,several_notes,dev,2,qc,as_spoken,3 7,0.51
+q093,several_notes,dev,2,a,as_keywords,1 7,0.09
+q093,several_notes,dev,2,a,as_spoken,11 17,0.17
+q093,several_notes,dev,2,b,as_keywords,1 13,1.51
+q093,several_notes,dev,2,b,as_spoken,2 8,1.92
+q093,several_notes,dev,2,b1,as_keywords,1 10,1.47
+q093,several_notes,dev,2,b1,as_spoken,4 12,2.04
+q093,several_notes,dev,2,b2,as_keywords,1 10,1.41
+q093,several_notes,dev,2,b2,as_spoken,2 10,1.82
+q093,several_notes,dev,2,c1,as_keywords,1 8,0.14
+q093,several_notes,dev,2,c1,as_spoken,6 9,0.32
+q093,several_notes,dev,2,c2,as_keywords,1 8,0.12
+q093,several_notes,dev,2,c2,as_spoken,6 8,0.27
+q093,several_notes,dev,2,c3,as_keywords,1 8,0.12
+q093,several_notes,dev,2,c3,as_spoken,6 8,0.24
+q093,several_notes,dev,2,f,as_keywords,6 10,1.6
+q093,several_notes,dev,2,f,as_spoken,9 11,2.81
+q093,several_notes,dev,2,q,as_keywords,1 7,0.1
+q093,several_notes,dev,2,q,as_spoken,3 5,0.46
+q093,several_notes,dev,2,qc,as_keywords,1 8,0.11
+q093,several_notes,dev,2,qc,as_spoken,3 6,0.56
+q094,one_note,dev,1,a,as_keywords,2,0.09
+q094,one_note,dev,1,a,as_spoken,3,0.14
+q094,one_note,dev,1,b,as_keywords,3,1.57
+q094,one_note,dev,1,b,as_spoken,9,1.84
+q094,one_note,dev,1,b1,as_keywords,2,1.62
+q094,one_note,dev,1,b1,as_spoken,3,1.96
+q094,one_note,dev,1,b2,as_keywords,2,1.53
+q094,one_note,dev,1,b2,as_spoken,5,1.68
+q094,one_note,dev,1,c1,as_keywords,2,0.14
+q094,one_note,dev,1,c1,as_spoken,3,0.22
+q094,one_note,dev,1,c2,as_keywords,2,0.12
+q094,one_note,dev,1,c2,as_spoken,3,0.2
+q094,one_note,dev,1,c3,as_keywords,2,0.13
+q094,one_note,dev,1,c3,as_spoken,3,0.2
+q094,one_note,dev,1,f,as_keywords,5,1.68
+q094,one_note,dev,1,f,as_spoken,7,1.78
+q094,one_note,dev,1,q,as_keywords,2,0.09
+q094,one_note,dev,1,q,as_spoken,5,0.43
+q094,one_note,dev,1,qc,as_keywords,2,0.11
+q094,one_note,dev,1,qc,as_spoken,3,0.48
+q096,several_notes,dev,2,a,as_keywords,3,0.16
+q096,several_notes,dev,2,a,as_spoken,,0.2
+q096,several_notes,dev,2,b,as_keywords,12,1.68
+q096,several_notes,dev,2,b,as_spoken,,1.89
+q096,several_notes,dev,2,b1,as_keywords,5,1.89
+q096,several_notes,dev,2,b1,as_spoken,,2.2
+q096,several_notes,dev,2,b2,as_keywords,8,1.6
+q096,several_notes,dev,2,b2,as_spoken,,1.93
+q096,several_notes,dev,2,c1,as_keywords,3,0.2
+q096,several_notes,dev,2,c1,as_spoken,,0.32
+q096,several_notes,dev,2,c2,as_keywords,3 16,0.18
+q096,several_notes,dev,2,c2,as_spoken,,0.29
+q096,several_notes,dev,2,c3,as_keywords,3 9,0.16
+q096,several_notes,dev,2,c3,as_spoken,14,0.28
+q096,several_notes,dev,2,f,as_keywords,1 5,1.59
+q096,several_notes,dev,2,f,as_spoken,,2.41
+q096,several_notes,dev,2,q,as_keywords,3,0.15
+q096,several_notes,dev,2,q,as_spoken,7,0.65
+q096,several_notes,dev,2,qc,as_keywords,3 16,0.14
+q096,several_notes,dev,2,qc,as_spoken,6,0.73
+q097,several_notes,dev,3,a,as_keywords,1 7,0.1
+q097,several_notes,dev,3,a,as_spoken,4 13,0.25
+q097,several_notes,dev,3,b,as_keywords,14 16,1.98
+q097,several_notes,dev,3,b,as_spoken,6,1.99
+q097,several_notes,dev,3,b1,as_keywords,5 7,2.34
+q097,several_notes,dev,3,b1,as_spoken,2 20,2.12
+q097,several_notes,dev,3,b2,as_keywords,10 12,1.87
+q097,several_notes,dev,3,b2,as_spoken,2 20,2.0
+q097,several_notes,dev,3,c1,as_keywords,1 11,0.19
+q097,several_notes,dev,3,c1,as_spoken,3 5,0.35
+q097,several_notes,dev,3,c2,as_keywords,1 12,0.17
+q097,several_notes,dev,3,c2,as_spoken,3 4,0.32
+q097,several_notes,dev,3,c3,as_keywords,1 12 18,0.17
+q097,several_notes,dev,3,c3,as_spoken,3 4,0.33
+q097,several_notes,dev,3,f,as_keywords,3 6,1.72
+q097,several_notes,dev,3,f,as_spoken,2 3,2.84
+q097,several_notes,dev,3,q,as_keywords,1 7,0.12
+q097,several_notes,dev,3,q,as_spoken,3 4,0.61
+q097,several_notes,dev,3,qc,as_keywords,1 12,0.14
+q097,several_notes,dev,3,qc,as_spoken,3 8,0.7
+q098,several_notes,dev,2,a,as_keywords,3,0.13
+q098,several_notes,dev,2,a,as_spoken,2,0.2
+q098,several_notes,dev,2,b,as_keywords,6,1.72
+q098,several_notes,dev,2,b,as_spoken,16,2.23
+q098,several_notes,dev,2,b1,as_keywords,3,1.71
+q098,several_notes,dev,2,b1,as_spoken,7,2.59
+q098,several_notes,dev,2,b2,as_keywords,3,1.8
+q098,several_notes,dev,2,b2,as_spoken,10,2.4
+q098,several_notes,dev,2,c1,as_keywords,3,0.17
+q098,several_notes,dev,2,c1,as_spoken,2,0.34
+q098,several_notes,dev,2,c2,as_keywords,3,0.18
+q098,several_notes,dev,2,c2,as_spoken,2,0.32
+q098,several_notes,dev,2,c3,as_keywords,3,0.15
+q098,several_notes,dev,2,c3,as_spoken,2,0.3
+q098,several_notes,dev,2,f,as_keywords,3,1.69
+q098,several_notes,dev,2,f,as_spoken,1,3.78
+q098,several_notes,dev,2,q,as_keywords,3,0.14
+q098,several_notes,dev,2,q,as_spoken,2 7,0.55
+q098,several_notes,dev,2,qc,as_keywords,3,0.14
+q098,several_notes,dev,2,qc,as_spoken,2 5,0.62
+q099,other_language,dev,1,a,as_keywords,,0.09
+q099,other_language,dev,1,a,as_spoken,,0.1
+q099,other_language,dev,1,b,as_keywords,,1.82
+q099,other_language,dev,1,b,as_spoken,,1.97
+q099,other_language,dev,1,b1,as_keywords,,1.9
+q099,other_language,dev,1,b1,as_spoken,,1.91
+q099,other_language,dev,1,b2,as_keywords,,1.62
+q099,other_language,dev,1,b2,as_spoken,,1.77
+q099,other_language,dev,1,c1,as_keywords,,0.17
+q099,other_language,dev,1,c1,as_spoken,,0.2
+q099,other_language,dev,1,c2,as_keywords,,0.12
+q099,other_language,dev,1,c2,as_spoken,,0.17
+q099,other_language,dev,1,c3,as_keywords,13,0.11
+q099,other_language,dev,1,c3,as_spoken,16,0.14
+q099,other_language,dev,1,f,as_keywords,,1.62
+q099,other_language,dev,1,f,as_spoken,,1.77
+q099,other_language,dev,1,q,as_keywords,,0.08
+q099,other_language,dev,1,q,as_spoken,6,0.38
+q099,other_language,dev,1,qc,as_keywords,,0.12
+q099,other_language,dev,1,qc,as_spoken,5,0.5
+q104,several_notes,dev,3,a,as_keywords,2 7,0.17
+q104,several_notes,dev,3,a,as_spoken,5,0.19
+q104,several_notes,dev,3,b,as_keywords,1 2,1.73
+q104,several_notes,dev,3,b,as_spoken,16,1.94
+q104,several_notes,dev,3,b1,as_keywords,1 5,1.7
+q104,several_notes,dev,3,b1,as_spoken,10,1.85
+q104,several_notes,dev,3,b2,as_keywords,1 2,1.73
+q104,several_notes,dev,3,b2,as_spoken,11,1.67
+q104,several_notes,dev,3,c1,as_keywords,2 4,0.24
+q104,several_notes,dev,3,c1,as_spoken,4,0.3
+q104,several_notes,dev,3,c2,as_keywords,2 4 12,0.21
+q104,several_notes,dev,3,c2,as_spoken,4,0.31
+q104,several_notes,dev,3,c3,as_keywords,2 4 7,0.17
+q104,several_notes,dev,3,c3,as_spoken,4,0.29
+q104,several_notes,dev,3,f,as_keywords,9 12,1.68
+q104,several_notes,dev,3,f,as_spoken,7,1.93
+q104,several_notes,dev,3,q,as_keywords,2 7,0.18
+q104,several_notes,dev,3,q,as_spoken,13,0.59
+q104,several_notes,dev,3,qc,as_keywords,2 4 12,0.17
+q104,several_notes,dev,3,qc,as_spoken,14,0.65
+q105,several_notes,dev,4,a,as_keywords,1 3 4 13,0.13
+q105,several_notes,dev,4,a,as_spoken,1 4 6 9,0.16
+q105,several_notes,dev,4,b,as_keywords,1 2 15 19,2.12
+q105,several_notes,dev,4,b,as_spoken,1 2 6,1.98
+q105,several_notes,dev,4,b1,as_keywords,1 5 7 11,1.74
+q105,several_notes,dev,4,b1,as_spoken,1 3 5 16,1.85
+q105,several_notes,dev,4,b2,as_keywords,1 4 10 15,1.72
+q105,several_notes,dev,4,b2,as_spoken,1 2 5 17,2.32
+q105,several_notes,dev,4,c1,as_keywords,1 3 8 13,0.17
+q105,several_notes,dev,4,c1,as_spoken,1 4 6 12,0.2
+q105,several_notes,dev,4,c2,as_keywords,1 3 12 13,0.16
+q105,several_notes,dev,4,c2,as_spoken,1 4 7 12,0.2
+q105,several_notes,dev,4,c3,as_keywords,1 3 12 13,0.14
+q105,several_notes,dev,4,c3,as_spoken,1 4 7 13,0.17
+q105,several_notes,dev,4,f,as_keywords,2 4 8 14,1.58
+q105,several_notes,dev,4,f,as_spoken,2 3 8,1.89
+q105,several_notes,dev,4,q,as_keywords,1 3 4 13,0.13
+q105,several_notes,dev,4,q,as_spoken,1 4 6 7,0.52
+q105,several_notes,dev,4,qc,as_keywords,1 3 12 13,0.14
+q105,several_notes,dev,4,qc,as_spoken,1 4 5 7,0.56
+q106,one_note,dev,1,a,as_keywords,1,0.13
+q106,one_note,dev,1,a,as_spoken,5,0.14
+q106,one_note,dev,1,b,as_keywords,1,1.53
+q106,one_note,dev,1,b,as_spoken,5,1.87
+q106,one_note,dev,1,b1,as_keywords,1,1.43
+q106,one_note,dev,1,b1,as_spoken,3,1.76
+q106,one_note,dev,1,b2,as_keywords,1,1.44
+q106,one_note,dev,1,b2,as_spoken,3,1.72
+q106,one_note,dev,1,c1,as_keywords,1,0.21
+q106,one_note,dev,1,c1,as_spoken,9,0.22
+q106,one_note,dev,1,c2,as_keywords,1,0.18
+q106,one_note,dev,1,c2,as_spoken,10,0.22
+q106,one_note,dev,1,c3,as_keywords,1,0.18
+q106,one_note,dev,1,c3,as_spoken,10,0.23
+q106,one_note,dev,1,f,as_keywords,6,1.56
+q106,one_note,dev,1,f,as_spoken,10,1.66
+q106,one_note,dev,1,q,as_keywords,1,0.15
+q106,one_note,dev,1,q,as_spoken,6,0.53
+q106,one_note,dev,1,qc,as_keywords,1,0.16
+q106,one_note,dev,1,qc,as_spoken,9,0.56
+q107,other_language,dev,1,a,as_keywords,1,0.14
+q107,other_language,dev,1,a,as_spoken,,0.08
+q107,other_language,dev,1,b,as_keywords,10,1.83
+q107,other_language,dev,1,b,as_spoken,,2.19
+q107,other_language,dev,1,b1,as_keywords,4,1.88
+q107,other_language,dev,1,b1,as_spoken,,1.79
+q107,other_language,dev,1,b2,as_keywords,6,1.76
+q107,other_language,dev,1,b2,as_spoken,,1.68
+q107,other_language,dev,1,c1,as_keywords,1,0.18
+q107,other_language,dev,1,c1,as_spoken,,0.13
+q107,other_language,dev,1,c2,as_keywords,1,0.16
+q107,other_language,dev,1,c2,as_spoken,,0.14
+q107,other_language,dev,1,c3,as_keywords,1,0.16
+q107,other_language,dev,1,c3,as_spoken,14,0.14
+q107,other_language,dev,1,f,as_keywords,9,1.58
+q107,other_language,dev,1,f,as_spoken,17,1.77
+q107,other_language,dev,1,q,as_keywords,1,0.14
+q107,other_language,dev,1,q,as_spoken,,0.44
+q107,other_language,dev,1,qc,as_keywords,1,0.15
+q107,other_language,dev,1,qc,as_spoken,,0.55
+q108,several_notes,dev,3,a,as_keywords,2 7,0.09
+q108,several_notes,dev,3,a,as_spoken,5 11,0.17
+q108,several_notes,dev,3,b,as_keywords,10,1.59
+q108,several_notes,dev,3,b,as_spoken,14 17,2.04
+q108,several_notes,dev,3,b1,as_keywords,8 10,1.59
+q108,several_notes,dev,3,b1,as_spoken,9 12,1.87
+q108,several_notes,dev,3,b2,as_keywords,9 14,1.56
+q108,several_notes,dev,3,b2,as_spoken,14 15,1.79
+q108,several_notes,dev,3,c1,as_keywords,2 10,0.15
+q108,several_notes,dev,3,c1,as_spoken,5 9,0.25
+q108,several_notes,dev,3,c2,as_keywords,2 10,0.14
+q108,several_notes,dev,3,c2,as_spoken,5 9,0.26
+q108,several_notes,dev,3,c3,as_keywords,2 12,0.13
+q108,several_notes,dev,3,c3,as_spoken,5 9,0.25
+q108,several_notes,dev,3,f,as_keywords,5 11,1.57
+q108,several_notes,dev,3,f,as_spoken,4,2.04
+q108,several_notes,dev,3,q,as_keywords,2 7,0.1
+q108,several_notes,dev,3,q,as_spoken,6 14,0.46
+q108,several_notes,dev,3,qc,as_keywords,2 10,0.12
+q108,several_notes,dev,3,qc,as_spoken,4 10,0.52
+q109,several_notes,dev,2,a,as_keywords,2,0.07
+q109,several_notes,dev,2,a,as_spoken,11 12,0.14
+q109,several_notes,dev,2,b,as_keywords,7,1.84
+q109,several_notes,dev,2,b,as_spoken,1 9,1.92
+q109,several_notes,dev,2,b1,as_keywords,3,2.06
+q109,several_notes,dev,2,b1,as_spoken,6 12,2.23
+q109,several_notes,dev,2,b2,as_keywords,4,1.7
+q109,several_notes,dev,2,b2,as_spoken,2 9,1.95
+q109,several_notes,dev,2,c1,as_keywords,2,0.14
+q109,several_notes,dev,2,c1,as_spoken,9 13,0.22
+q109,several_notes,dev,2,c2,as_keywords,2,0.12
+q109,several_notes,dev,2,c2,as_spoken,7 13,0.23
+q109,several_notes,dev,2,c3,as_keywords,2,0.12
+q109,several_notes,dev,2,c3,as_spoken,7 20,0.2
+q109,several_notes,dev,2,f,as_keywords,9 14,1.62
+q109,several_notes,dev,2,f,as_spoken,11 15,2.97
+q109,several_notes,dev,2,q,as_keywords,2,0.11
+q109,several_notes,dev,2,q,as_spoken,3 18,0.4
+q109,several_notes,dev,2,qc,as_keywords,2,0.11
+q109,several_notes,dev,2,qc,as_spoken,10 17,0.46
+q126,several_notes,dev,2,a,as_keywords,3 4,0.13
+q126,several_notes,dev,2,a,as_spoken,12,0.12
+q126,several_notes,dev,2,b,as_keywords,1 9,1.84
+q126,several_notes,dev,2,b,as_spoken,13,1.84
+q126,several_notes,dev,2,b1,as_keywords,1 6,2.04
+q126,several_notes,dev,2,b1,as_spoken,13,2.17
+q126,several_notes,dev,2,b2,as_keywords,1 5,1.76
+q126,several_notes,dev,2,b2,as_spoken,14,1.86
+q126,several_notes,dev,2,c1,as_keywords,3 4,0.17
+q126,several_notes,dev,2,c1,as_spoken,5,0.21
+q126,several_notes,dev,2,c2,as_keywords,3 4,0.18
+q126,several_notes,dev,2,c2,as_spoken,5,0.22
+q126,several_notes,dev,2,c3,as_keywords,3 4,0.15
+q126,several_notes,dev,2,c3,as_spoken,5 12,0.16
+q126,several_notes,dev,2,f,as_keywords,1 2,1.58
+q126,several_notes,dev,2,f,as_spoken,1 10,1.92
+q126,several_notes,dev,2,q,as_keywords,3 4,0.14
+q126,several_notes,dev,2,q,as_spoken,3,0.52
+q126,several_notes,dev,2,qc,as_keywords,3 4,0.17
+q126,several_notes,dev,2,qc,as_spoken,3 16,0.54
+q127,several_notes,dev,2,a,as_keywords,1 2,0.12
+q127,several_notes,dev,2,a,as_spoken,3,0.13
+q127,several_notes,dev,2,b,as_keywords,2 17,1.36
+q127,several_notes,dev,2,b,as_spoken,,1.78
+q127,several_notes,dev,2,b1,as_keywords,1 7,1.32
+q127,several_notes,dev,2,b1,as_spoken,7,1.68
+q127,several_notes,dev,2,b2,as_keywords,2 12,1.31
+q127,several_notes,dev,2,b2,as_spoken,15,1.71
+q127,several_notes,dev,2,c1,as_keywords,1 2,0.16
+q127,several_notes,dev,2,c1,as_spoken,3,0.19
+q127,several_notes,dev,2,c2,as_keywords,1 2,0.18
+q127,several_notes,dev,2,c2,as_spoken,3 16,0.22
+q127,several_notes,dev,2,c3,as_keywords,1 2,0.14
+q127,several_notes,dev,2,c3,as_spoken,3 7,0.16
+q127,several_notes,dev,2,f,as_keywords,2 3,1.67
+q127,several_notes,dev,2,f,as_spoken,1 7,2.02
+q127,several_notes,dev,2,q,as_keywords,1 2,0.14
+q127,several_notes,dev,2,q,as_spoken,5 6,0.4
+q127,several_notes,dev,2,qc,as_keywords,1 2,0.14
+q127,several_notes,dev,2,qc,as_spoken,4 7,0.52
+q128,several_notes,dev,2,a,as_keywords,1 2,0.11
+q128,several_notes,dev,2,a,as_spoken,,0.12
+q128,several_notes,dev,2,b,as_keywords,1 2,1.59
+q128,several_notes,dev,2,b,as_spoken,,1.61
+q128,several_notes,dev,2,b1,as_keywords,1 2,1.53
+q128,several_notes,dev,2,b1,as_spoken,,1.49
+q128,several_notes,dev,2,b2,as_keywords,1 2,1.53
+q128,several_notes,dev,2,b2,as_spoken,,1.57
+q128,several_notes,dev,2,c1,as_keywords,1 2,0.14
+q128,several_notes,dev,2,c1,as_spoken,,0.17
+q128,several_notes,dev,2,c2,as_keywords,1 2,0.13
+q128,several_notes,dev,2,c2,as_spoken,,0.18
+q128,several_notes,dev,2,c3,as_keywords,1 2,0.16
+q128,several_notes,dev,2,c3,as_spoken,7 20,0.21
+q128,several_notes,dev,2,f,as_keywords,1 2,1.69
+q128,several_notes,dev,2,f,as_spoken,,1.91
+q128,several_notes,dev,2,q,as_keywords,1 2,0.11
+q128,several_notes,dev,2,q,as_spoken,3,0.38
+q128,several_notes,dev,2,qc,as_keywords,1 2,0.13
+q128,several_notes,dev,2,qc,as_spoken,3,0.52
+q129,several_notes,dev,3,a,as_keywords,10,0.13
+q129,several_notes,dev,3,a,as_spoken,3,0.21
+q129,several_notes,dev,3,b,as_keywords,6,1.65
+q129,several_notes,dev,3,b,as_spoken,7,2.14
+q129,several_notes,dev,3,b1,as_keywords,5,1.62
+q129,several_notes,dev,3,b1,as_spoken,3,2.09
+q129,several_notes,dev,3,b2,as_keywords,6,1.61
+q129,several_notes,dev,3,b2,as_spoken,4,2.16
+q129,several_notes,dev,3,c1,as_keywords,8,0.17
+q129,several_notes,dev,3,c1,as_spoken,3,0.31
+q129,several_notes,dev,3,c2,as_keywords,8,0.17
+q129,several_notes,dev,3,c2,as_spoken,3,0.3
+q129,several_notes,dev,3,c3,as_keywords,8 14,0.2
+q129,several_notes,dev,3,c3,as_spoken,3,0.32
+q129,several_notes,dev,3,f,as_keywords,8 10,1.6
+q129,several_notes,dev,3,f,as_spoken,7,2.79
+q129,several_notes,dev,3,q,as_keywords,10,0.15
+q129,several_notes,dev,3,q,as_spoken,3,0.57
+q129,several_notes,dev,3,qc,as_keywords,8,0.15
+q129,several_notes,dev,3,qc,as_spoken,3,0.58
+q130,one_note,dev,1,a,as_keywords,1,0.12
+q130,one_note,dev,1,a,as_spoken,,0.14
+q130,one_note,dev,1,b,as_keywords,2,1.75
+q130,one_note,dev,1,b,as_spoken,,1.95
+q130,one_note,dev,1,b1,as_keywords,1,1.75
+q130,one_note,dev,1,b1,as_spoken,,1.88
+q130,one_note,dev,1,b2,as_keywords,1,1.72
+q130,one_note,dev,1,b2,as_spoken,,1.95
+q130,one_note,dev,1,c1,as_keywords,1,0.15
+q130,one_note,dev,1,c1,as_spoken,,0.21
+q130,one_note,dev,1,c2,as_keywords,1,0.17
+q130,one_note,dev,1,c2,as_spoken,,0.21
+q130,one_note,dev,1,c3,as_keywords,1,0.15
+q130,one_note,dev,1,c3,as_spoken,,0.19
+q130,one_note,dev,1,f,as_keywords,12,1.58
+q130,one_note,dev,1,f,as_spoken,,1.69
+q130,one_note,dev,1,q,as_keywords,1,0.12
+q130,one_note,dev,1,q,as_spoken,,0.5
+q130,one_note,dev,1,qc,as_keywords,1,0.12
+q130,one_note,dev,1,qc,as_spoken,,0.54
+q133,several_notes,dev,2,a,as_keywords,1 2,0.09
+q133,several_notes,dev,2,a,as_spoken,1 2,0.11
+q133,several_notes,dev,2,b,as_keywords,1 3,1.06
+q133,several_notes,dev,2,b,as_spoken,12,1.77
+q133,several_notes,dev,2,b1,as_keywords,1 2,1.04
+q133,several_notes,dev,2,b1,as_spoken,5 10,1.71
+q133,several_notes,dev,2,b2,as_keywords,1 3,0.95
+q133,several_notes,dev,2,b2,as_spoken,7 16,1.62
+q133,several_notes,dev,2,c1,as_keywords,1 2,0.15
+q133,several_notes,dev,2,c1,as_spoken,1 2,0.19
+q133,several_notes,dev,2,c2,as_keywords,1 2,0.11
+q133,several_notes,dev,2,c2,as_spoken,1 2,0.17
+q133,several_notes,dev,2,c3,as_keywords,1 2,0.13
+q133,several_notes,dev,2,c3,as_spoken,1 2,0.15
+q133,several_notes,dev,2,f,as_keywords,1 2,1.56
+q133,several_notes,dev,2,f,as_spoken,5 8,1.92
+q133,several_notes,dev,2,q,as_keywords,1 2,0.1
+q133,several_notes,dev,2,q,as_spoken,1 2,0.33
+q133,several_notes,dev,2,qc,as_keywords,1 2,0.12
+q133,several_notes,dev,2,qc,as_spoken,1 2,0.47
+q135,several_notes,dev,2,a,as_keywords,5 12,0.1
+q135,several_notes,dev,2,a,as_spoken,1,0.21
+q135,several_notes,dev,2,b,as_keywords,3 14,1.12
+q135,several_notes,dev,2,b,as_spoken,9,1.86
+q135,several_notes,dev,2,b1,as_keywords,3 14,1.05
+q135,several_notes,dev,2,b1,as_spoken,5,1.74
+q135,several_notes,dev,2,b2,as_keywords,2 15,1.01
+q135,several_notes,dev,2,b2,as_spoken,6,1.75
+q135,several_notes,dev,2,c1,as_keywords,4 11,0.14
+q135,several_notes,dev,2,c1,as_spoken,1,0.28
+q135,several_notes,dev,2,c2,as_keywords,4 10,0.14
+q135,several_notes,dev,2,c2,as_spoken,1,0.27
+q135,several_notes,dev,2,c3,as_keywords,4 9,0.11
+q135,several_notes,dev,2,c3,as_spoken,1 14,0.26
+q135,several_notes,dev,2,f,as_keywords,1 5,1.53
+q135,several_notes,dev,2,f,as_spoken,1 11,1.97
+q135,several_notes,dev,2,q,as_keywords,5 12,0.09
+q135,several_notes,dev,2,q,as_spoken,1,0.43
+q135,several_notes,dev,2,qc,as_keywords,4 10,0.11
+q135,several_notes,dev,2,qc,as_spoken,1,0.53
+q136,several_notes,dev,2,a,as_keywords,1 3,0.17
+q136,several_notes,dev,2,a,as_spoken,13,0.22
+q136,several_notes,dev,2,b,as_keywords,1 3,1.63
+q136,several_notes,dev,2,b,as_spoken,2,2.05
+q136,several_notes,dev,2,b1,as_keywords,1 2,1.48
+q136,several_notes,dev,2,b1,as_spoken,4,1.99
+q136,several_notes,dev,2,b2,as_keywords,1 2,1.47
+q136,several_notes,dev,2,b2,as_spoken,3,1.72
+q136,several_notes,dev,2,c1,as_keywords,1 3,0.22
+q136,several_notes,dev,2,c1,as_spoken,3,0.27
+q136,several_notes,dev,2,c2,as_keywords,1 3,0.23
+q136,several_notes,dev,2,c2,as_spoken,3,0.29
+q136,several_notes,dev,2,c3,as_keywords,1 3,0.23
+q136,several_notes,dev,2,c3,as_spoken,3,0.28
+q136,several_notes,dev,2,f,as_keywords,1 2,1.71
+q136,several_notes,dev,2,f,as_spoken,3 7,2.11
+q136,several_notes,dev,2,q,as_keywords,1 3,0.18
+q136,several_notes,dev,2,q,as_spoken,3 11,0.5
+q136,several_notes,dev,2,qc,as_keywords,1 3,0.21
+q136,several_notes,dev,2,qc,as_spoken,3 13,0.55
+q145,several_notes,dev,3,a,as_keywords,1 3,0.12
+q145,several_notes,dev,3,a,as_spoken,,0.14
+q145,several_notes,dev,3,b,as_keywords,1 3,1.32
+q145,several_notes,dev,3,b,as_spoken,,1.92
+q145,several_notes,dev,3,b1,as_keywords,1 2,1.22
+q145,several_notes,dev,3,b1,as_spoken,,1.76
+q145,several_notes,dev,3,b2,as_keywords,1 2,1.23
+q145,several_notes,dev,3,b2,as_spoken,,1.67
+q145,several_notes,dev,3,c1,as_keywords,1 3,0.17
+q145,several_notes,dev,3,c1,as_spoken,,0.19
+q145,several_notes,dev,3,c2,as_keywords,1 3,0.16
+q145,several_notes,dev,3,c2,as_spoken,17,0.2
+q145,several_notes,dev,3,c3,as_keywords,1 3,0.16
+q145,several_notes,dev,3,c3,as_spoken,6 19,0.19
+q145,several_notes,dev,3,f,as_keywords,1 4 11,1.49
+q145,several_notes,dev,3,f,as_spoken,,1.98
+q145,several_notes,dev,3,q,as_keywords,1 3,0.13
+q145,several_notes,dev,3,q,as_spoken,9,0.47
+q145,several_notes,dev,3,qc,as_keywords,1 3,0.14
+q145,several_notes,dev,3,qc,as_spoken,5 19,0.57
+q146,several_notes,dev,2,a,as_keywords,1 2,0.09
+q146,several_notes,dev,2,a,as_spoken,1,0.16
+q146,several_notes,dev,2,b,as_keywords,2 16,1.21
+q146,several_notes,dev,2,b,as_spoken,2 20,2.0
+q146,several_notes,dev,2,b1,as_keywords,1 7,1.12
+q146,several_notes,dev,2,b1,as_spoken,1,1.82
+q146,several_notes,dev,2,b2,as_keywords,2 10,1.16
+q146,several_notes,dev,2,b2,as_spoken,1,1.94
+q146,several_notes,dev,2,c1,as_keywords,1 2,0.14
+q146,several_notes,dev,2,c1,as_spoken,1,0.23
+q146,several_notes,dev,2,c2,as_keywords,1 2,0.12
+q146,several_notes,dev,2,c2,as_spoken,1 11,0.25
+q146,several_notes,dev,2,c3,as_keywords,1 2,0.13
+q146,several_notes,dev,2,c3,as_spoken,1 8,0.19
+q146,several_notes,dev,2,f,as_keywords,1 7,1.53
+q146,several_notes,dev,2,f,as_spoken,2 10,1.84
+q146,several_notes,dev,2,q,as_keywords,1 2,0.08
+q146,several_notes,dev,2,q,as_spoken,1 4,0.5
+q146,several_notes,dev,2,qc,as_keywords,1 2,0.11
+q146,several_notes,dev,2,qc,as_spoken,1 3,0.62
+q147,one_note,dev,1,a,as_keywords,5,0.11
+q147,one_note,dev,1,a,as_spoken,,0.11
+q147,one_note,dev,1,b,as_keywords,1,1.68
+q147,one_note,dev,1,b,as_spoken,,1.76
+q147,one_note,dev,1,b1,as_keywords,2,1.63
+q147,one_note,dev,1,b1,as_spoken,,1.72
+q147,one_note,dev,1,b2,as_keywords,1,1.59
+q147,one_note,dev,1,b2,as_spoken,,1.61
+q147,one_note,dev,1,c1,as_keywords,4,0.14
+q147,one_note,dev,1,c1,as_spoken,,0.13
+q147,one_note,dev,1,c2,as_keywords,4,0.12
+q147,one_note,dev,1,c2,as_spoken,,0.17
+q147,one_note,dev,1,c3,as_keywords,4,0.15
+q147,one_note,dev,1,c3,as_spoken,,0.15
+q147,one_note,dev,1,f,as_keywords,6,1.59
+q147,one_note,dev,1,f,as_spoken,,1.8
+q147,one_note,dev,1,q,as_keywords,5,0.1
+q147,one_note,dev,1,q,as_spoken,,0.45
+q147,one_note,dev,1,qc,as_keywords,4,0.13
+q147,one_note,dev,1,qc,as_spoken,,0.55
+q148,other_language,dev,1,a,as_keywords,3,0.08
+q148,other_language,dev,1,a,as_spoken,,0.08
+q148,other_language,dev,1,b,as_keywords,1,1.73
+q148,other_language,dev,1,b,as_spoken,,1.5
+q148,other_language,dev,1,b1,as_keywords,1,1.55
+q148,other_language,dev,1,b1,as_spoken,,1.34
+q148,other_language,dev,1,b2,as_keywords,1,1.56
+q148,other_language,dev,1,b2,as_spoken,,1.37
+q148,other_language,dev,1,c1,as_keywords,3,0.1
+q148,other_language,dev,1,c1,as_spoken,,0.11
+q148,other_language,dev,1,c2,as_keywords,3,0.12
+q148,other_language,dev,1,c2,as_spoken,,0.11
+q148,other_language,dev,1,c3,as_keywords,3,0.14
+q148,other_language,dev,1,c3,as_spoken,19,0.12
+q148,other_language,dev,1,f,as_keywords,1,1.65
+q148,other_language,dev,1,f,as_spoken,,1.74
+q148,other_language,dev,1,q,as_keywords,3,0.06
+q148,other_language,dev,1,q,as_spoken,8,0.41
+q148,other_language,dev,1,qc,as_keywords,3,0.1
+q148,other_language,dev,1,qc,as_spoken,8,0.52
+q149,several_notes,dev,3,a,as_keywords,1 2 5,0.13
+q149,several_notes,dev,3,a,as_spoken,3 4 9,0.13
+q149,several_notes,dev,3,b,as_keywords,9 10 11,1.74
+q149,several_notes,dev,3,b,as_spoken,3 5 11,1.93
+q149,several_notes,dev,3,b1,as_keywords,5 6 7,1.71
+q149,several_notes,dev,3,b1,as_spoken,1 2 5,1.67
+q149,several_notes,dev,3,b2,as_keywords,7 8 9,1.81
+q149,several_notes,dev,3,b2,as_spoken,1 2 7,1.73
+q149,several_notes,dev,3,c1,as_keywords,1 2 6,0.15
+q149,several_notes,dev,3,c1,as_spoken,3 4 5,0.21
+q149,several_notes,dev,3,c2,as_keywords,1 2 6,0.15
+q149,several_notes,dev,3,c2,as_spoken,3 4 5,0.2
+q149,several_notes,dev,3,c3,as_keywords,1 2 8,0.15
+q149,several_notes,dev,3,c3,as_spoken,3 4 5,0.19
+q149,several_notes,dev,3,f,as_keywords,1 5 6,1.61
+q149,several_notes,dev,3,f,as_spoken,1 6 7,2.12
+q149,several_notes,dev,3,q,as_keywords,1 2 5,0.11
+q149,several_notes,dev,3,q,as_spoken,5 6 9,0.45
+q149,several_notes,dev,3,qc,as_keywords,1 2 6,0.15
+q149,several_notes,dev,3,qc,as_spoken,6 7 8,0.53
+q150,several_notes,dev,3,a,as_keywords,1 4 5,0.1
+q150,several_notes,dev,3,a,as_spoken,2 4 6,0.17
+q150,several_notes,dev,3,b,as_keywords,3 7 10,1.56
+q150,several_notes,dev,3,b,as_spoken,3 4 11,1.76
+q150,several_notes,dev,3,b1,as_keywords,2 3 5,1.39
+q150,several_notes,dev,3,b1,as_spoken,2 4 6,1.76
+q150,several_notes,dev,3,b2,as_keywords,2 5 6,1.43
+q150,several_notes,dev,3,b2,as_spoken,3 4 10,1.79
+q150,several_notes,dev,3,c1,as_keywords,1 5 6,0.13
+q150,several_notes,dev,3,c1,as_spoken,2 4 5,0.24
+q150,several_notes,dev,3,c2,as_keywords,1 5 6,0.13
+q150,several_notes,dev,3,c2,as_spoken,2 3 5,0.25
+q150,several_notes,dev,3,c3,as_keywords,1 5 6,0.14
+q150,several_notes,dev,3,c3,as_spoken,2 3 5,0.23
+q150,several_notes,dev,3,f,as_keywords,1 5 10,1.54
+q150,several_notes,dev,3,f,as_spoken,2 5,1.95
+q150,several_notes,dev,3,q,as_keywords,1 4 5,0.09
+q150,several_notes,dev,3,q,as_spoken,2 8 9,0.53
+q150,several_notes,dev,3,qc,as_keywords,1 5 6,0.11
+q150,several_notes,dev,3,qc,as_spoken,2 8 9,0.65
+q151,one_note,dev,1,a,as_keywords,1,0.14
+q151,one_note,dev,1,a,as_spoken,2,0.14
+q151,one_note,dev,1,b,as_keywords,1,1.67
+q151,one_note,dev,1,b,as_spoken,5,1.85
+q151,one_note,dev,1,b1,as_keywords,1,1.3
+q151,one_note,dev,1,b1,as_spoken,3,1.52
+q151,one_note,dev,1,b2,as_keywords,1,1.43
+q151,one_note,dev,1,b2,as_spoken,3,1.56
+q151,one_note,dev,1,c1,as_keywords,1,0.15
+q151,one_note,dev,1,c1,as_spoken,2,0.19
+q151,one_note,dev,1,c2,as_keywords,1,0.14
+q151,one_note,dev,1,c2,as_spoken,2,0.18
+q151,one_note,dev,1,c3,as_keywords,1,0.13
+q151,one_note,dev,1,c3,as_spoken,2,0.16
+q151,one_note,dev,1,f,as_keywords,2,1.6
+q151,one_note,dev,1,f,as_spoken,1,1.71
+q151,one_note,dev,1,q,as_keywords,1,0.14
+q151,one_note,dev,1,q,as_spoken,2,0.45
+q151,one_note,dev,1,qc,as_keywords,1,0.13
+q151,one_note,dev,1,qc,as_spoken,2,0.53
+q152,several_notes,dev,2,a,as_keywords,1 2,0.09
+q152,several_notes,dev,2,a,as_spoken,2,0.12
+q152,several_notes,dev,2,b,as_keywords,1 4,1.97
+q152,several_notes,dev,2,b,as_spoken,1,1.99
+q152,several_notes,dev,2,b1,as_keywords,1 2,1.6
+q152,several_notes,dev,2,b1,as_spoken,1,1.78
+q152,several_notes,dev,2,b2,as_keywords,1 2,1.64
+q152,several_notes,dev,2,b2,as_spoken,1,1.88
+q152,several_notes,dev,2,c1,as_keywords,1 2,0.13
+q152,several_notes,dev,2,c1,as_spoken,2,0.19
+q152,several_notes,dev,2,c2,as_keywords,1 2,0.13
+q152,several_notes,dev,2,c2,as_spoken,2,0.19
+q152,several_notes,dev,2,c3,as_keywords,1 2,0.13
+q152,several_notes,dev,2,c3,as_spoken,2 15,0.19
+q152,several_notes,dev,2,f,as_keywords,2 4,1.58
+q152,several_notes,dev,2,f,as_spoken,1 6,2.85
+q152,several_notes,dev,2,q,as_keywords,1 2,0.11
+q152,several_notes,dev,2,q,as_spoken,2,0.46
+q152,several_notes,dev,2,qc,as_keywords,1 2,0.1
+q152,several_notes,dev,2,qc,as_spoken,2,0.52
+q153,several_notes,dev,2,a,as_keywords,1 11,0.09
+q153,several_notes,dev,2,a,as_spoken,11,0.21
+q153,several_notes,dev,2,b,as_keywords,1 10,1.92
+q153,several_notes,dev,2,b,as_spoken,3,2.18
+q153,several_notes,dev,2,b1,as_keywords,5 6,1.63
+q153,several_notes,dev,2,b1,as_spoken,4,1.83
+q153,several_notes,dev,2,b2,as_keywords,3 6,1.76
+q153,several_notes,dev,2,b2,as_spoken,3,1.93
+q153,several_notes,dev,2,c1,as_keywords,1 8,0.11
+q153,several_notes,dev,2,c1,as_spoken,5,0.25
+q153,several_notes,dev,2,c2,as_keywords,1 7,0.13
+q153,several_notes,dev,2,c2,as_spoken,5,0.24
+q153,several_notes,dev,2,c3,as_keywords,1 7,0.11
+q153,several_notes,dev,2,c3,as_spoken,5 19,0.2
+q153,several_notes,dev,2,f,as_keywords,1 4,1.69
+q153,several_notes,dev,2,f,as_spoken,13,2.0
+q153,several_notes,dev,2,q,as_keywords,1 11,0.1
+q153,several_notes,dev,2,q,as_spoken,7,0.5
+q153,several_notes,dev,2,qc,as_keywords,1 7,0.11
+q153,several_notes,dev,2,qc,as_spoken,6 15,0.56
+q154,other_language,dev,1,a,as_keywords,1,0.06
+q154,other_language,dev,1,a,as_spoken,,0.11
+q154,other_language,dev,1,b,as_keywords,1,1.62
+q154,other_language,dev,1,b,as_spoken,,2.35
+q154,other_language,dev,1,b1,as_keywords,1,1.39
+q154,other_language,dev,1,b1,as_spoken,,2.13
+q154,other_language,dev,1,b2,as_keywords,1,1.44
+q154,other_language,dev,1,b2,as_spoken,,2.15
+q154,other_language,dev,1,c1,as_keywords,1,0.1
+q154,other_language,dev,1,c1,as_spoken,,0.17
+q154,other_language,dev,1,c2,as_keywords,1,0.14
+q154,other_language,dev,1,c2,as_spoken,,0.16
+q154,other_language,dev,1,c3,as_keywords,1,0.07
+q154,other_language,dev,1,c3,as_spoken,,0.16
+q154,other_language,dev,1,f,as_keywords,3,1.57
+q154,other_language,dev,1,f,as_spoken,12,1.67
+q154,other_language,dev,1,q,as_keywords,1,0.08
+q154,other_language,dev,1,q,as_spoken,12,0.31
+q154,other_language,dev,1,qc,as_keywords,1,0.09
+q154,other_language,dev,1,qc,as_spoken,14,0.43
+q159,several_notes,dev,2,a,as_keywords,1,0.08
+q159,several_notes,dev,2,a,as_spoken,7,0.15
+q159,several_notes,dev,2,b,as_keywords,1,2.02
+q159,several_notes,dev,2,b,as_spoken,1,2.37
+q159,several_notes,dev,2,b1,as_keywords,1,1.49
+q159,several_notes,dev,2,b1,as_spoken,4,1.75
+q159,several_notes,dev,2,b2,as_keywords,1,1.61
+q159,several_notes,dev,2,b2,as_spoken,2,1.78
+q159,several_notes,dev,2,c1,as_keywords,1,0.12
+q159,several_notes,dev,2,c1,as_spoken,3,0.22
+q159,several_notes,dev,2,c2,as_keywords,1,0.14
+q159,several_notes,dev,2,c2,as_spoken,3,0.25
+q159,several_notes,dev,2,c3,as_keywords,1,0.11
+q159,several_notes,dev,2,c3,as_spoken,3,0.21
+q159,several_notes,dev,2,f,as_keywords,1,1.62
+q159,several_notes,dev,2,f,as_spoken,11,1.83
+q159,several_notes,dev,2,q,as_keywords,1,0.09
+q159,several_notes,dev,2,q,as_spoken,3,0.45
+q159,several_notes,dev,2,qc,as_keywords,1,0.1
+q159,several_notes,dev,2,qc,as_spoken,3,0.56
+q160,several_notes,dev,2,a,as_keywords,1 5,0.1
+q160,several_notes,dev,2,a,as_spoken,1 2,0.13
+q160,several_notes,dev,2,b,as_keywords,1 14,2.06
+q160,several_notes,dev,2,b,as_spoken,1,2.05
+q160,several_notes,dev,2,b1,as_keywords,1 8,1.76
+q160,several_notes,dev,2,b1,as_spoken,1 11,1.74
+q160,several_notes,dev,2,b2,as_keywords,1 10,1.87
+q160,several_notes,dev,2,b2,as_spoken,1 17,1.67
+q160,several_notes,dev,2,c1,as_keywords,1 4,0.13
+q160,several_notes,dev,2,c1,as_spoken,1 2,0.19
+q160,several_notes,dev,2,c2,as_keywords,1 4,0.17
+q160,several_notes,dev,2,c2,as_spoken,1 2,0.17
+q160,several_notes,dev,2,c3,as_keywords,1 4,0.17
+q160,several_notes,dev,2,c3,as_spoken,1 2,0.18
+q160,several_notes,dev,2,f,as_keywords,1 11,1.58
+q160,several_notes,dev,2,f,as_spoken,1 8,1.78
+q160,several_notes,dev,2,q,as_keywords,1 5,0.11
+q160,several_notes,dev,2,q,as_spoken,1 2,0.5
+q160,several_notes,dev,2,qc,as_keywords,1 4,0.12
+q160,several_notes,dev,2,qc,as_spoken,1 2,0.6
+q161,several_notes,dev,2,a,as_keywords,3,0.07
+q161,several_notes,dev,2,a,as_spoken,8,0.18
+q161,several_notes,dev,2,b,as_keywords,4,1.19
+q161,several_notes,dev,2,b,as_spoken,,1.76
+q161,several_notes,dev,2,b1,as_keywords,2,1.11
+q161,several_notes,dev,2,b1,as_spoken,16,1.61
+q161,several_notes,dev,2,b2,as_keywords,3,1.22
+q161,several_notes,dev,2,b2,as_spoken,20,1.8
+q161,several_notes,dev,2,c1,as_keywords,3,0.12
+q161,several_notes,dev,2,c1,as_spoken,5,0.21
+q161,several_notes,dev,2,c2,as_keywords,3,0.11
+q161,several_notes,dev,2,c2,as_spoken,5,0.26
+q161,several_notes,dev,2,c3,as_keywords,3,0.12
+q161,several_notes,dev,2,c3,as_spoken,5,0.18
+q161,several_notes,dev,2,f,as_keywords,,1.51
+q161,several_notes,dev,2,f,as_spoken,5,1.69
+q161,several_notes,dev,2,q,as_keywords,3,0.09
+q161,several_notes,dev,2,q,as_spoken,3 16,0.46
+q161,several_notes,dev,2,qc,as_keywords,3,0.12
+q161,several_notes,dev,2,qc,as_spoken,3 19,0.56
+q162,one_note,dev,1,a,as_keywords,5,0.06
+q162,one_note,dev,1,a,as_spoken,,0.07
+q162,one_note,dev,1,b,as_keywords,2,1.77
+q162,one_note,dev,1,b,as_spoken,,1.84
+q162,one_note,dev,1,b1,as_keywords,3,1.45
+q162,one_note,dev,1,b1,as_spoken,,1.74
+q162,one_note,dev,1,b2,as_keywords,2,1.67
+q162,one_note,dev,1,b2,as_spoken,,1.83
+q162,one_note,dev,1,c1,as_keywords,5,0.08
+q162,one_note,dev,1,c1,as_spoken,,0.12
+q162,one_note,dev,1,c2,as_keywords,5,0.09
+q162,one_note,dev,1,c2,as_spoken,,0.15
+q162,one_note,dev,1,c3,as_keywords,5,0.09
+q162,one_note,dev,1,c3,as_spoken,11,0.12
+q162,one_note,dev,1,f,as_keywords,,1.57
+q162,one_note,dev,1,f,as_spoken,,1.63
+q162,one_note,dev,1,q,as_keywords,5,0.07
+q162,one_note,dev,1,q,as_spoken,12,0.31
+q162,one_note,dev,1,qc,as_keywords,5,0.08
+q162,one_note,dev,1,qc,as_spoken,11,0.4
+q163,other_language,dev,1,a,as_keywords,2,0.1
+q163,other_language,dev,1,a,as_spoken,7,0.11
+q163,other_language,dev,1,b,as_keywords,1,1.67
+q163,other_language,dev,1,b,as_spoken,2,2.49
+q163,other_language,dev,1,b1,as_keywords,1,1.57
+q163,other_language,dev,1,b1,as_spoken,3,1.88
+q163,other_language,dev,1,b2,as_keywords,1,1.6
+q163,other_language,dev,1,b2,as_spoken,3,2.22
+q163,other_language,dev,1,c1,as_keywords,2,0.14
+q163,other_language,dev,1,c1,as_spoken,3,0.17
+q163,other_language,dev,1,c2,as_keywords,2,0.14
+q163,other_language,dev,1,c2,as_spoken,3,0.2
+q163,other_language,dev,1,c3,as_keywords,2,0.11
+q163,other_language,dev,1,c3,as_spoken,3,0.16
+q163,other_language,dev,1,f,as_keywords,2,1.61
+q163,other_language,dev,1,f,as_spoken,4,1.63
+q163,other_language,dev,1,q,as_keywords,2,0.1
+q163,other_language,dev,1,q,as_spoken,3,0.29
+q163,other_language,dev,1,qc,as_keywords,2,0.13
+q163,other_language,dev,1,qc,as_spoken,3,0.4
+q169,several_notes,dev,2,a,as_keywords,3,0.11
+q169,several_notes,dev,2,a,as_spoken,,0.2
+q169,several_notes,dev,2,b,as_keywords,11 16,1.64
+q169,several_notes,dev,2,b,as_spoken,,2.14
+q169,several_notes,dev,2,b1,as_keywords,8 18,1.42
+q169,several_notes,dev,2,b1,as_spoken,,1.68
+q169,several_notes,dev,2,b2,as_keywords,12 15,1.53
+q169,several_notes,dev,2,b2,as_spoken,,1.81
+q169,several_notes,dev,2,c1,as_keywords,3,0.15
+q169,several_notes,dev,2,c1,as_spoken,,0.26
+q169,several_notes,dev,2,c2,as_keywords,3,0.17
+q169,several_notes,dev,2,c2,as_spoken,,0.27
+q169,several_notes,dev,2,c3,as_keywords,3,0.14
+q169,several_notes,dev,2,c3,as_spoken,18,0.22
+q169,several_notes,dev,2,f,as_keywords,9 10,1.48
+q169,several_notes,dev,2,f,as_spoken,5,2.08
+q169,several_notes,dev,2,q,as_keywords,3,0.1
+q169,several_notes,dev,2,q,as_spoken,12,0.5
+q169,several_notes,dev,2,qc,as_keywords,3,0.14
+q169,several_notes,dev,2,qc,as_spoken,11,0.65
+q170,several_notes,dev,4,a,as_keywords,1 2 14,0.11
+q170,several_notes,dev,4,a,as_spoken,8 10,0.17
+q170,several_notes,dev,4,b,as_keywords,1 4 12,1.75
+q170,several_notes,dev,4,b,as_spoken,2 14,2.31
+q170,several_notes,dev,4,b1,as_keywords,1 6 8,1.43
+q170,several_notes,dev,4,b1,as_spoken,4 10,1.86
+q170,several_notes,dev,4,b2,as_keywords,1 6 7,1.51
+q170,several_notes,dev,4,b2,as_spoken,3 11,1.89
+q170,several_notes,dev,4,c1,as_keywords,1 2 16,0.16
+q170,several_notes,dev,4,c1,as_spoken,5 12,0.23
+q170,several_notes,dev,4,c2,as_keywords,1 2 17,0.14
+q170,several_notes,dev,4,c2,as_spoken,5 14,0.23
+q170,several_notes,dev,4,c3,as_keywords,1 2 17,0.13
+q170,several_notes,dev,4,c3,as_spoken,5 15 19,0.23
+q170,several_notes,dev,4,f,as_keywords,1 2 3,1.61
+q170,several_notes,dev,4,f,as_spoken,6 12 17,1.75
+q170,several_notes,dev,4,q,as_keywords,1 2 14,0.13
+q170,several_notes,dev,4,q,as_spoken,4 6,0.43
+q170,several_notes,dev,4,qc,as_keywords,1 2 17,0.15
+q170,several_notes,dev,4,qc,as_spoken,4 7,0.6
+q171,one_note,dev,1,a,as_keywords,1,0.12
+q171,one_note,dev,1,a,as_spoken,,0.17
+q171,one_note,dev,1,b,as_keywords,12,1.51
+q171,one_note,dev,1,b,as_spoken,,1.73
+q171,one_note,dev,1,b1,as_keywords,7,1.35
+q171,one_note,dev,1,b1,as_spoken,,1.65
+q171,one_note,dev,1,b2,as_keywords,8,1.34
+q171,one_note,dev,1,b2,as_spoken,,1.69
+q171,one_note,dev,1,c1,as_keywords,1,0.15
+q171,one_note,dev,1,c1,as_spoken,,0.23
+q171,one_note,dev,1,c2,as_keywords,1,0.18
+q171,one_note,dev,1,c2,as_spoken,,0.21
+q171,one_note,dev,1,c3,as_keywords,1,0.15
+q171,one_note,dev,1,c3,as_spoken,17,0.2
+q171,one_note,dev,1,f,as_keywords,1,1.66
+q171,one_note,dev,1,f,as_spoken,2,1.67
+q171,one_note,dev,1,q,as_keywords,1,0.11
+q171,one_note,dev,1,q,as_spoken,4,0.5
+q171,one_note,dev,1,qc,as_keywords,1,0.14
+q171,one_note,dev,1,qc,as_spoken,4,0.65
+q172,several_notes,dev,2,a,as_keywords,3 10,0.11
+q172,several_notes,dev,2,a,as_spoken,,0.18
+q172,several_notes,dev,2,b,as_keywords,2 11,1.93
+q172,several_notes,dev,2,b,as_spoken,,2.06
+q172,several_notes,dev,2,b1,as_keywords,4 10,1.79
+q172,several_notes,dev,2,b1,as_spoken,,1.82
+q172,several_notes,dev,2,b2,as_keywords,2 10,1.51
+q172,several_notes,dev,2,b2,as_spoken,,1.76
+q172,several_notes,dev,2,c1,as_keywords,3 7,0.18
+q172,several_notes,dev,2,c1,as_spoken,,0.22
+q172,several_notes,dev,2,c2,as_keywords,3 5,0.2
+q172,several_notes,dev,2,c2,as_spoken,,0.23
+q172,several_notes,dev,2,c3,as_keywords,4 5,0.17
+q172,several_notes,dev,2,c3,as_spoken,12,0.22
+q172,several_notes,dev,2,f,as_keywords,5 10,1.63
+q172,several_notes,dev,2,f,as_spoken,,1.74
+q172,several_notes,dev,2,q,as_keywords,3 10,0.11
+q172,several_notes,dev,2,q,as_spoken,,0.42
+q172,several_notes,dev,2,qc,as_keywords,3 5,0.16
+q172,several_notes,dev,2,qc,as_spoken,,0.56
+q173,several_notes,dev,3,a,as_keywords,1 13,0.1
+q173,several_notes,dev,3,a,as_spoken,3 4 7,0.13
+q173,several_notes,dev,3,b,as_keywords,2 3 19,1.75
+q173,several_notes,dev,3,b,as_spoken,1 4 7,2.08
+q173,several_notes,dev,3,b1,as_keywords,1 5,1.8
+q173,several_notes,dev,3,b1,as_spoken,1 2 3,2.08
+q173,several_notes,dev,3,b2,as_keywords,1 5,1.58
+q173,several_notes,dev,3,b2,as_spoken,1 2 4,1.77
+q173,several_notes,dev,3,c1,as_keywords,1 8,0.15
+q173,several_notes,dev,3,c1,as_spoken,3 4 6,0.23
+q173,several_notes,dev,3,c2,as_keywords,1 6 15,0.16
+q173,several_notes,dev,3,c2,as_spoken,3 4 6,0.25
+q173,several_notes,dev,3,c3,as_keywords,1 6 10,0.13
+q173,several_notes,dev,3,c3,as_spoken,3 4 6,0.25
+q173,several_notes,dev,3,f,as_keywords,3 8 10,1.55
+q173,several_notes,dev,3,f,as_spoken,1 5 17,1.62
+q173,several_notes,dev,3,q,as_keywords,1 13,0.12
+q173,several_notes,dev,3,q,as_spoken,5 6 9,0.52
+q173,several_notes,dev,3,qc,as_keywords,1 6 15,0.14
+q173,several_notes,dev,3,qc,as_spoken,6 7 9,0.66
+q174,other_language,dev,1,a,as_keywords,1,0.09
+q174,other_language,dev,1,a,as_spoken,,0.08
+q174,other_language,dev,1,b,as_keywords,1,1.76
+q174,other_language,dev,1,b,as_spoken,,2.01
+q174,other_language,dev,1,b1,as_keywords,1,1.46
+q174,other_language,dev,1,b1,as_spoken,,1.73
+q174,other_language,dev,1,b2,as_keywords,1,1.49
+q174,other_language,dev,1,b2,as_spoken,,1.61
+q174,other_language,dev,1,c1,as_keywords,1,0.19
+q174,other_language,dev,1,c1,as_spoken,,0.17
+q174,other_language,dev,1,c2,as_keywords,1,0.16
+q174,other_language,dev,1,c2,as_spoken,,0.16
+q174,other_language,dev,1,c3,as_keywords,1,0.14
+q174,other_language,dev,1,c3,as_spoken,16,0.15
+q174,other_language,dev,1,f,as_keywords,1,1.6
+q174,other_language,dev,1,f,as_spoken,4,1.55
+q174,other_language,dev,1,q,as_keywords,1,0.14
+q174,other_language,dev,1,q,as_spoken,3,0.39
+q174,other_language,dev,1,qc,as_keywords,1,0.17
+q174,other_language,dev,1,qc,as_spoken,3,0.53
+q175,several_notes,dev,2,a,as_keywords,1 6,0.12
+q175,several_notes,dev,2,a,as_spoken,3 17,0.18
+q175,several_notes,dev,2,b,as_keywords,3 16,2.36
+q175,several_notes,dev,2,b,as_spoken,6 11,2.67
+q175,several_notes,dev,2,b1,as_keywords,1 15,2.03
+q175,several_notes,dev,2,b1,as_spoken,4 13,2.14
+q175,several_notes,dev,2,b2,as_keywords,2 14,1.97
+q175,several_notes,dev,2,b2,as_spoken,4 11,2.12
+q175,several_notes,dev,2,c1,as_keywords,1 5,0.17
+q175,several_notes,dev,2,c1,as_spoken,3 17,0.26
+q175,several_notes,dev,2,c2,as_keywords,1 5,0.15
+q175,several_notes,dev,2,c2,as_spoken,3 20,0.3
+q175,several_notes,dev,2,c3,as_keywords,1 5,0.17
+q175,several_notes,dev,2,c3,as_spoken,3,0.28
+q175,several_notes,dev,2,f,as_keywords,1 4,1.58
+q175,several_notes,dev,2,f,as_spoken,10 15,3.02
+q175,several_notes,dev,2,q,as_keywords,1 6,0.13
+q175,several_notes,dev,2,q,as_spoken,5,0.52
+q175,several_notes,dev,2,qc,as_keywords,1 5,0.15
+q175,several_notes,dev,2,qc,as_spoken,5,0.66
+q176,one_note,dev,1,a,as_keywords,11,0.1
+q176,one_note,dev,1,a,as_spoken,,0.15
+q176,one_note,dev,1,b,as_keywords,1,2.19
+q176,one_note,dev,1,b,as_spoken,,2.14
+q176,one_note,dev,1,b1,as_keywords,4,1.86
+q176,one_note,dev,1,b1,as_spoken,,1.88
+q176,one_note,dev,1,b2,as_keywords,4,1.83
+q176,one_note,dev,1,b2,as_spoken,,1.82
+q176,one_note,dev,1,c1,as_keywords,9,0.14
+q176,one_note,dev,1,c1,as_spoken,,0.24
+q176,one_note,dev,1,c2,as_keywords,9,0.14
+q176,one_note,dev,1,c2,as_spoken,,0.2
+q176,one_note,dev,1,c3,as_keywords,9,0.14
+q176,one_note,dev,1,c3,as_spoken,,0.23
+q176,one_note,dev,1,f,as_keywords,10,1.53
+q176,one_note,dev,1,f,as_spoken,,2.66
+q176,one_note,dev,1,q,as_keywords,11,0.11
+q176,one_note,dev,1,q,as_spoken,20,0.44
+q176,one_note,dev,1,qc,as_keywords,9,0.12
+q176,one_note,dev,1,qc,as_spoken,15,0.58
+q178,several_notes,dev,2,a,as_keywords,1 2,0.09
+q178,several_notes,dev,2,a,as_spoken,1 6,0.13
+q178,several_notes,dev,2,b,as_keywords,15 20,1.39
+q178,several_notes,dev,2,b,as_spoken,2 11,2.3
+q178,several_notes,dev,2,b1,as_keywords,6 9,1.13
+q178,several_notes,dev,2,b1,as_spoken,1 8,1.78
+q178,several_notes,dev,2,b2,as_keywords,8 13,1.23
+q178,several_notes,dev,2,b2,as_spoken,1 8,1.85
+q178,several_notes,dev,2,c1,as_keywords,1 2,0.12
+q178,several_notes,dev,2,c1,as_spoken,1 3,0.24
+q178,several_notes,dev,2,c2,as_keywords,1 2,0.12
+q178,several_notes,dev,2,c2,as_spoken,1 3,0.24
+q178,several_notes,dev,2,c3,as_keywords,1 2,0.14
+q178,several_notes,dev,2,c3,as_spoken,1 3,0.22
+q178,several_notes,dev,2,f,as_keywords,1 2,1.75
+q178,several_notes,dev,2,f,as_spoken,1,1.88
+q178,several_notes,dev,2,q,as_keywords,1 2,0.09
+q178,several_notes,dev,2,q,as_spoken,1 3,0.51
+q178,several_notes,dev,2,qc,as_keywords,1 2,0.1
+q178,several_notes,dev,2,qc,as_spoken,1 5,0.68
+q179,several_notes,dev,2,a,as_keywords,1 7,0.13
+q179,several_notes,dev,2,a,as_spoken,12,0.15
+q179,several_notes,dev,2,b,as_keywords,2 4,1.7
+q179,several_notes,dev,2,b,as_spoken,6,1.99
+q179,several_notes,dev,2,b1,as_keywords,2 4,1.54
+q179,several_notes,dev,2,b1,as_spoken,6,1.7
+q179,several_notes,dev,2,b2,as_keywords,2 4,1.64
+q179,several_notes,dev,2,b2,as_spoken,6,1.75
+q179,several_notes,dev,2,c1,as_keywords,1 9,0.17
+q179,several_notes,dev,2,c1,as_spoken,7,0.21
+q179,several_notes,dev,2,c2,as_keywords,1 11,0.17
+q179,several_notes,dev,2,c2,as_spoken,7,0.23
+q179,several_notes,dev,2,c3,as_keywords,1 11,0.15
+q179,several_notes,dev,2,c3,as_spoken,7 20,0.23
+q179,several_notes,dev,2,f,as_keywords,3 8,1.69
+q179,several_notes,dev,2,f,as_spoken,,1.88
+q179,several_notes,dev,2,q,as_keywords,1 7,0.15
+q179,several_notes,dev,2,q,as_spoken,8 10,0.59
+q179,several_notes,dev,2,qc,as_keywords,1 11,0.12
+q179,several_notes,dev,2,qc,as_spoken,6 11,0.7
+q180,several_notes,dev,2,a,as_keywords,1 2,0.09
+q180,several_notes,dev,2,a,as_spoken,1 4,0.17
+q180,several_notes,dev,2,b,as_keywords,1 7,1.68
+q180,several_notes,dev,2,b,as_spoken,1 3,1.92
+q180,several_notes,dev,2,b1,as_keywords,1 3,1.53
+q180,several_notes,dev,2,b1,as_spoken,1 2,1.8
+q180,several_notes,dev,2,b2,as_keywords,1 3,1.49
+q180,several_notes,dev,2,b2,as_spoken,1 2,1.92
+q180,several_notes,dev,2,c1,as_keywords,1 2,0.15
+q180,several_notes,dev,2,c1,as_spoken,1 3,0.25
+q180,several_notes,dev,2,c2,as_keywords,1 2,0.11
+q180,several_notes,dev,2,c2,as_spoken,1 4,0.23
+q180,several_notes,dev,2,c3,as_keywords,1 2,0.12
+q180,several_notes,dev,2,c3,as_spoken,1 4,0.21
+q180,several_notes,dev,2,f,as_keywords,2 7,1.57
+q180,several_notes,dev,2,f,as_spoken,4 10,1.98
+q180,several_notes,dev,2,q,as_keywords,1 2,0.1
+q180,several_notes,dev,2,q,as_spoken,1 5,0.41
+q180,several_notes,dev,2,qc,as_keywords,1 2,0.1
+q180,several_notes,dev,2,qc,as_spoken,1 4,0.49
+q181,other_language,dev,2,a,as_keywords,1 2,0.1
+q181,other_language,dev,2,a,as_spoken,,0.13
+q181,other_language,dev,2,b,as_keywords,1 2,1.59
+q181,other_language,dev,2,b,as_spoken,,2.46
+q181,other_language,dev,2,b1,as_keywords,1 2,1.57
+q181,other_language,dev,2,b1,as_spoken,,2.29
+q181,other_language,dev,2,b2,as_keywords,1 2,1.47
+q181,other_language,dev,2,b2,as_spoken,,2.06
+q181,other_language,dev,2,c1,as_keywords,1 2,0.14
+q181,other_language,dev,2,c1,as_spoken,,0.2
+q181,other_language,dev,2,c2,as_keywords,1 2,0.15
+q181,other_language,dev,2,c2,as_spoken,,0.19
+q181,other_language,dev,2,c3,as_keywords,1 2,0.14
+q181,other_language,dev,2,c3,as_spoken,,0.21
+q181,other_language,dev,2,f,as_keywords,1 2,1.53
+q181,other_language,dev,2,f,as_spoken,,1.73
+q181,other_language,dev,2,q,as_keywords,1 2,0.11
+q181,other_language,dev,2,q,as_spoken,3 5,0.39
+q181,other_language,dev,2,qc,as_keywords,1 2,0.14
+q181,other_language,dev,2,qc,as_spoken,3 5,0.49
+q182,several_notes,dev,2,a,as_keywords,1 2,0.13
+q182,several_notes,dev,2,a,as_spoken,1,0.28
+q182,several_notes,dev,2,b,as_keywords,2 6,1.68
+q182,several_notes,dev,2,b,as_spoken,1 13,2.23
+q182,several_notes,dev,2,b1,as_keywords,2 3,1.46
+q182,several_notes,dev,2,b1,as_spoken,1,2.27
+q182,several_notes,dev,2,b2,as_keywords,2 3,1.45
+q182,several_notes,dev,2,b2,as_spoken,1 19,1.89
+q182,several_notes,dev,2,c1,as_keywords,1 2,0.21
+q182,several_notes,dev,2,c1,as_spoken,1,0.4
+q182,several_notes,dev,2,c2,as_keywords,1 2,0.16
+q182,several_notes,dev,2,c2,as_spoken,1 12,0.35
+q182,several_notes,dev,2,c3,as_keywords,1 2,0.2
+q182,several_notes,dev,2,c3,as_spoken,1 9,0.35
+q182,several_notes,dev,2,f,as_keywords,1 6,1.61
+q182,several_notes,dev,2,f,as_spoken,5,2.35
+q182,several_notes,dev,2,q,as_keywords,1 2,0.17
+q182,several_notes,dev,2,q,as_spoken,1 14,0.66
+q182,several_notes,dev,2,qc,as_keywords,1 2,0.16
+q182,several_notes,dev,2,qc,as_spoken,1 5,0.78
+q183,several_notes,dev,3,a,as_keywords,4 10 16,0.16
+q183,several_notes,dev,3,a,as_spoken,,0.17
+q183,several_notes,dev,3,b,as_keywords,6 9 16,1.74
+q183,several_notes,dev,3,b,as_spoken,,2.51
+q183,several_notes,dev,3,b1,as_keywords,4 11 13,1.62
+q183,several_notes,dev,3,b1,as_spoken,,2.01
+q183,several_notes,dev,3,b2,as_keywords,7 11 14,1.52
+q183,several_notes,dev,3,b2,as_spoken,,1.93
+q183,several_notes,dev,3,c1,as_keywords,4 11 17,0.2
+q183,several_notes,dev,3,c1,as_spoken,,0.26
+q183,several_notes,dev,3,c2,as_keywords,4 13 19,0.16
+q183,several_notes,dev,3,c2,as_spoken,,0.28
+q183,several_notes,dev,3,c3,as_keywords,4 14,0.14
+q183,several_notes,dev,3,c3,as_spoken,8 10,0.25
+q183,several_notes,dev,3,f,as_keywords,,1.58
+q183,several_notes,dev,3,f,as_spoken,7,4.58
+q183,several_notes,dev,3,q,as_keywords,4 10 16,0.15
+q183,several_notes,dev,3,q,as_spoken,4,0.6
+q183,several_notes,dev,3,qc,as_keywords,4 13 19,0.17
+q183,several_notes,dev,3,qc,as_spoken,4,0.69
+q184,one_note,dev,1,a,as_keywords,7,0.12
+q184,one_note,dev,1,a,as_spoken,,0.09
+q184,one_note,dev,1,b,as_keywords,1,1.66
+q184,one_note,dev,1,b,as_spoken,6,1.93
+q184,one_note,dev,1,b1,as_keywords,1,1.52
+q184,one_note,dev,1,b1,as_spoken,19,1.6
+q184,one_note,dev,1,b2,as_keywords,1,1.48
+q184,one_note,dev,1,b2,as_spoken,12,1.69
+q184,one_note,dev,1,c1,as_keywords,3,0.17
+q184,one_note,dev,1,c1,as_spoken,,0.16
+q184,one_note,dev,1,c2,as_keywords,3,0.17
+q184,one_note,dev,1,c2,as_spoken,12,0.14
+q184,one_note,dev,1,c3,as_keywords,3,0.17
+q184,one_note,dev,1,c3,as_spoken,8,0.15
+q184,one_note,dev,1,f,as_keywords,,1.64
+q184,one_note,dev,1,f,as_spoken,,1.58
+q184,one_note,dev,1,q,as_keywords,7,0.12
+q184,one_note,dev,1,q,as_spoken,,0.38
+q184,one_note,dev,1,qc,as_keywords,3,0.17
+q184,one_note,dev,1,qc,as_spoken,,0.51
+q187,several_notes,dev,3,a,as_keywords,1 6 7,0.09
+q187,several_notes,dev,3,a,as_spoken,3,0.17
+q187,several_notes,dev,3,b,as_keywords,4 5 10,1.59
+q187,several_notes,dev,3,b,as_spoken,1,2.08
+q187,several_notes,dev,3,b1,as_keywords,3 6 7,1.46
+q187,several_notes,dev,3,b1,as_spoken,1,1.94
+q187,several_notes,dev,3,b2,as_keywords,3 5 8,1.46
+q187,several_notes,dev,3,b2,as_spoken,1,1.82
+q187,several_notes,dev,3,c1,as_keywords,1 3 7,0.14
+q187,several_notes,dev,3,c1,as_spoken,3,0.24
+q187,several_notes,dev,3,c2,as_keywords,1 3 8,0.09
+q187,several_notes,dev,3,c2,as_spoken,3,0.23
+q187,several_notes,dev,3,c3,as_keywords,1 3 8,0.11
+q187,several_notes,dev,3,c3,as_spoken,3 17,0.24
+q187,several_notes,dev,3,f,as_keywords,1 19,1.59
+q187,several_notes,dev,3,f,as_spoken,1 20,1.69
+q187,several_notes,dev,3,q,as_keywords,1 6 7,0.09
+q187,several_notes,dev,3,q,as_spoken,3 7 9,0.42
+q187,several_notes,dev,3,qc,as_keywords,1 3 8,0.09
+q187,several_notes,dev,3,qc,as_spoken,3 7 11,0.53
+q188,several_notes,dev,3,a,as_keywords,3 6,0.09
+q188,several_notes,dev,3,a,as_spoken,,0.16
+q188,several_notes,dev,3,b,as_keywords,6 8,1.82
+q188,several_notes,dev,3,b,as_spoken,8,1.87
+q188,several_notes,dev,3,b1,as_keywords,3 4,1.81
+q188,several_notes,dev,3,b1,as_spoken,17,1.82
+q188,several_notes,dev,3,b2,as_keywords,5 6,1.65
+q188,several_notes,dev,3,b2,as_spoken,12,1.77
+q188,several_notes,dev,3,c1,as_keywords,3 4,0.12
+q188,several_notes,dev,3,c1,as_spoken,,0.23
+q188,several_notes,dev,3,c2,as_keywords,3 4,0.12
+q188,several_notes,dev,3,c2,as_spoken,14,0.17
+q188,several_notes,dev,3,c3,as_keywords,3 4,0.13
+q188,several_notes,dev,3,c3,as_spoken,7,0.21
+q188,several_notes,dev,3,f,as_keywords,5 7,1.65
+q188,several_notes,dev,3,f,as_spoken,,2.53
+q188,several_notes,dev,3,q,as_keywords,3 6,0.1
+q188,several_notes,dev,3,q,as_spoken,7 9,0.4
+q188,several_notes,dev,3,qc,as_keywords,3 4,0.13
+q188,several_notes,dev,3,qc,as_spoken,4 9,0.53
+q189,other_language,dev,1,a,as_keywords,1,0.12
+q189,other_language,dev,1,a,as_spoken,1,0.12
+q189,other_language,dev,1,b,as_keywords,1,1.39
+q189,other_language,dev,1,b,as_spoken,2,2.13
+q189,other_language,dev,1,b1,as_keywords,1,1.35
+q189,other_language,dev,1,b1,as_spoken,1,1.94
+q189,other_language,dev,1,b2,as_keywords,1,1.37
+q189,other_language,dev,1,b2,as_spoken,1,1.71
+q189,other_language,dev,1,c1,as_keywords,1,0.18
+q189,other_language,dev,1,c1,as_spoken,1,0.2
+q189,other_language,dev,1,c2,as_keywords,1,0.16
+q189,other_language,dev,1,c2,as_spoken,1,0.17
+q189,other_language,dev,1,c3,as_keywords,1,0.09
+q189,other_language,dev,1,c3,as_spoken,1,0.14
+q189,other_language,dev,1,f,as_keywords,1,1.55
+q189,other_language,dev,1,f,as_spoken,9,1.82
+q189,other_language,dev,1,q,as_keywords,1,0.12
+q189,other_language,dev,1,q,as_spoken,1,0.29
+q189,other_language,dev,1,qc,as_keywords,1,0.16
+q189,other_language,dev,1,qc,as_spoken,1,0.46
+q190,several_notes,dev,2,a,as_keywords,1 2,0.12
+q190,several_notes,dev,2,a,as_spoken,1 2,0.37
+q190,several_notes,dev,2,b,as_keywords,1 2,1.86
+q190,several_notes,dev,2,b,as_spoken,1 3,4.07
+q190,several_notes,dev,2,b1,as_keywords,1 2,1.68
+q190,several_notes,dev,2,b1,as_spoken,1 2,4.26
+q190,several_notes,dev,2,b2,as_keywords,1 2,1.52
+q190,several_notes,dev,2,b2,as_spoken,1 3,3.54
+q190,several_notes,dev,2,c1,as_keywords,1 2,0.14
+q190,several_notes,dev,2,c1,as_spoken,1 2,0.47
+q190,several_notes,dev,2,c2,as_keywords,1 2,0.12
+q190,several_notes,dev,2,c2,as_spoken,1 2,0.49
+q190,several_notes,dev,2,c3,as_keywords,1 2,0.11
+q190,several_notes,dev,2,c3,as_spoken,1 2,0.46
+q190,several_notes,dev,2,f,as_keywords,1 4,1.58
+q190,several_notes,dev,2,f,as_spoken,1 2,1.96
+q190,several_notes,dev,2,q,as_keywords,1 2,0.1
+q190,several_notes,dev,2,q,as_spoken,1 2,0.72
+q190,several_notes,dev,2,qc,as_keywords,1 2,0.13
+q190,several_notes,dev,2,qc,as_spoken,1 2,0.85
+q195,several_notes,dev,2,a,as_keywords,,0.13
+q195,several_notes,dev,2,a,as_spoken,,0.23
+q195,several_notes,dev,2,b,as_keywords,,2.03
+q195,several_notes,dev,2,b,as_spoken,,2.06
+q195,several_notes,dev,2,b1,as_keywords,,1.79
+q195,several_notes,dev,2,b1,as_spoken,,1.9
+q195,several_notes,dev,2,b2,as_keywords,,1.66
+q195,several_notes,dev,2,b2,as_spoken,,1.7
+q195,several_notes,dev,2,c1,as_keywords,,0.18
+q195,several_notes,dev,2,c1,as_spoken,,0.32
+q195,several_notes,dev,2,c2,as_keywords,,0.17
+q195,several_notes,dev,2,c2,as_spoken,,0.25
+q195,several_notes,dev,2,c3,as_keywords,,0.13
+q195,several_notes,dev,2,c3,as_spoken,,0.21
+q195,several_notes,dev,2,f,as_keywords,,1.58
+q195,several_notes,dev,2,f,as_spoken,,1.81
+q195,several_notes,dev,2,q,as_keywords,,0.14
+q195,several_notes,dev,2,q,as_spoken,,0.55
+q195,several_notes,dev,2,qc,as_keywords,,0.12
+q195,several_notes,dev,2,qc,as_spoken,,0.56
+q196,several_notes,dev,2,a,as_keywords,7,0.11
+q196,several_notes,dev,2,a,as_spoken,,0.19
+q196,several_notes,dev,2,b,as_keywords,1,1.58
+q196,several_notes,dev,2,b,as_spoken,,2.06
+q196,several_notes,dev,2,b1,as_keywords,2,1.59
+q196,several_notes,dev,2,b1,as_spoken,,1.95
+q196,several_notes,dev,2,b2,as_keywords,1,1.47
+q196,several_notes,dev,2,b2,as_spoken,,1.7
+q196,several_notes,dev,2,c1,as_keywords,11,0.15
+q196,several_notes,dev,2,c1,as_spoken,,0.27
+q196,several_notes,dev,2,c2,as_keywords,12,0.16
+q196,several_notes,dev,2,c2,as_spoken,,0.21
+q196,several_notes,dev,2,c3,as_keywords,14,0.17
+q196,several_notes,dev,2,c3,as_spoken,,0.21
+q196,several_notes,dev,2,f,as_keywords,,1.6
+q196,several_notes,dev,2,f,as_spoken,,2.23
+q196,several_notes,dev,2,q,as_keywords,7,0.09
+q196,several_notes,dev,2,q,as_spoken,,0.54
+q196,several_notes,dev,2,qc,as_keywords,12,0.12
+q196,several_notes,dev,2,qc,as_spoken,,0.58
+q197,other_language,dev,1,a,as_keywords,1,0.12
+q197,other_language,dev,1,a,as_spoken,,0.11
+q197,other_language,dev,1,b,as_keywords,12,1.57
+q197,other_language,dev,1,b,as_spoken,,2.13
+q197,other_language,dev,1,b1,as_keywords,4,1.79
+q197,other_language,dev,1,b1,as_spoken,,2.35
+q197,other_language,dev,1,b2,as_keywords,6,1.4
+q197,other_language,dev,1,b2,as_spoken,,1.99
+q197,other_language,dev,1,c1,as_keywords,1,0.15
+q197,other_language,dev,1,c1,as_spoken,,0.17
+q197,other_language,dev,1,c2,as_keywords,1,0.17
+q197,other_language,dev,1,c2,as_spoken,,0.16
+q197,other_language,dev,1,c3,as_keywords,1,0.16
+q197,other_language,dev,1,c3,as_spoken,12,0.16
+q197,other_language,dev,1,f,as_keywords,1,1.64
+q197,other_language,dev,1,f,as_spoken,,1.77
+q197,other_language,dev,1,q,as_keywords,1,0.12
+q197,other_language,dev,1,q,as_spoken,5,0.46
+q197,other_language,dev,1,qc,as_keywords,1,0.13
+q197,other_language,dev,1,qc,as_spoken,4,0.53

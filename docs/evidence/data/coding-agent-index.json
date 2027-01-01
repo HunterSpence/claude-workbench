@@ -1,0 +1,58 @@
+{
+ "about": "Artificial Analysis Coding Agent Index v2.1 (FrontierCode-AA 2.0, Terminal-Bench 4.1, SWE-Atlas-QnA-AA), read from the page data 2026-12-22. Each value: [index score, US dollars per task at list prices]. One party measured it.",
+ "source": "https://artificialanalysis.ai/agents/coding-agents",
+ "points": {
+  "Claude Fable 5.2 in Claude Code": {
+   "low": [48.0, 2.49],
+   "medium": [53.0, 2.89],
+   "high": [58.2, 7.51],
+   "xhigh": [58.5, 15.47],
+   "max": [55.7, 44.22]
+  },
+  "Claude Haiku 5.5 in Claude Code": {
+   "max": [29.6, 2.25]
+  },
+  "Claude Opus 5.5 in Claude Code": {
+   "medium": [46.8, 1.88],
+   "max": [58.2, 12.61]
+  },
+  "Claude Opus 5.6 in Claude Code": {
+   "low": [57.5, 1.56],
+   "medium": [57.6, 1.64],
+   "high": [58.7, 2.06],
+   "xhigh": [59.7, 3.11],
+   "max": [59.8, 10.92]
+  },
+  "Claude Sonnet 5.5 in Claude Code": {
+   "medium": [29.5, 0.63],
+   "max": [56.3, 11.4]
+  },
+  "Claude Sonnet 5.6 in Claude Code": {
+   "low": [48.5, 0.51],
+   "medium": [50.2, 0.66],
+   "high": [53.6, 1.0],
+   "xhigh": [57.2, 1.68],
+   "max": [57.3, 3.93]
+  },
+  "GPT-6 Luna in Codex": {
+   "max": [25.9, 0.19]
+  },
+  "GPT-6.1 Terra in Codex": {
+   "max": [48.6, 1.53]
+  },
+  "GPT-6.2 Sol in Codex": {
+   "low": [37.2, 0.33],
+   "medium": [45.4, 0.57],
+   "high": [47.5, 0.76],
+   "xhigh": [49.8, 0.9],
+   "max": [48.6, 1.22]
+  },
+  "GPT-6.3 Astra in Codex": {
+   "low": [34.4, 0.52],
+   "medium": [50.0, 1.05],
+   "high": [53.6, 2.15],
+   "xhigh": [53.6, 3.35],
+   "max": [55.3, 6.2]
+  }
+ }
+}

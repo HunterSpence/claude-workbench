@@ -1,0 +1,16 @@
+unit,engine,machine,before,after,measure,times_faster,equal_results,outcome
+"syntax checker, tokenizer only",fast-anything,Linux,12.9,6.4,"s end to end, median",2.0,274/274,not applied: rarely on the live path
+"syntax checker, tokenizer only",fast-anything,Windows,5.82,2.62,"s end to end, median",2.2,274/274,not applied: rarely on the live path
+"syntax checker, tokenizer only",rust-anything,Windows,,,per call,0.6,42/42,slower: the result is too big for the bridge
+"syntax checker, whole unit",rust-anything,Windows,4.98,0.22,"s end to end, median",22.6,466/466,"first port, proves the engine"
+"syntax checker, whole unit, by an agent with the skill",rust-anything,Windows,4.92,0.29,s process wall,17,1557/1557 held out,not shipped: a C library runs first on the live path
+"string validator, 110751 calls",fast-anything,Windows,1.28,0.08,s end to end,16,3045/3045 held out,head to head
+"string validator, 110751 calls",rust-anything,Windows,1.28,0.11,s end to end,12,3045/3045 held out,head to head
+"string validator, by an agent with the skill",fast-anything,Windows,1.432,0.179,s median of 5,8.0,3045/3045 held out,passed
+"language detector, by an agent with the skill",fast-anything,Windows,29.77,18.06,s survey,1.65,50136/50136 held out,passed
+"language detector, live",fast-anything,Windows,30.99,18.72,s survey,1.65,output identical,shipped
+page-overlap scorer (JavaScript),fast-anything,Windows,115,42,ms,2.7,987/987,7 MB of arguments cross per call
+page-overlap scorer (JavaScript),rust-anything,Windows,115,68,ms,1.7,987/987,7 MB of arguments cross per call
+"archive scan, read each file once","Python, no port",Windows,7.06,6.45,s best of 5,1.09,92/92 reports,shipped
+"notes search app, plain query","Python, no port",Windows,5.3,2.4,s,2.2,509/509 queries,shipped
+"notes search app, exact query","Python, no port",Windows,4.3,0.075,s,57,509/509 queries,shipped

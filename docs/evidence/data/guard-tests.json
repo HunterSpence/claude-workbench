@@ -1,0 +1,58 @@
+{
+ "tested": "2026-12-22",
+ "superset_run": {
+  "question": "does the new guard still deny every command the old guard denied?",
+  "planted_rows_in_other_shapes": {
+   "inputs": 20916,
+   "old_guard_denies": 17992,
+   "denials_lost": 0,
+   "new_denials": 1199
+  },
+  "recorded_calls_21_days": {
+   "inputs": 75627,
+   "old_guard_denies": 54,
+   "denials_lost": 0,
+   "new_denials": 5,
+   "new_denials_were": "all test scripts of the guard itself"
+  },
+  "control_one_rule_removed": {
+   "inputs": 1596,
+   "old_guard_denies": 1104,
+   "denials_lost": 878
+  }
+ },
+ "earlier_gate_built_from_old_test_rows": {
+  "inputs": 20237,
+  "old_guard_denies": 11300,
+  "new_allows_all_excused_by_rule": 1058,
+  "planted_bypass_control_violations": 217
+ },
+ "test_rows": {
+  "2026-09-29": 61,
+  "2026-10-19": 1078,
+  "2026-11-01": 1257,
+  "2026-11-21": 1766,
+  "2026-12-19": 3344,
+  "2026-12-22": 3774
+ },
+ "thirty_day_audit_2026-12-19": {
+  "denies": 62,
+  "false": 33,
+  "worst_single_rule": "21 of 21 false"
+ },
+ "latency_ms": {
+  "cached_bytecode_launcher": {
+   "calls": 561,
+   "median_before": 71,
+   "median_after": 50,
+   "identical": 561
+  },
+  "thirty_day_replay_worst_call": {
+   "calls": 77493,
+   "before": 1076,
+   "after": 303,
+   "p95_after": 10.3,
+   "note": "in process, shell syntax check stubbed"
+  }
+ }
+}

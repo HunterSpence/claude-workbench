@@ -1,0 +1,217 @@
+{
+ "what": "share of needed notes in the top n, dev half, multi-note questions; counts and scores only",
+ "questions": 65,
+ "needed_notes": 154,
+ "arms": {
+  "a": {
+   "name": "keyword search (today)",
+   "as_spoken": {
+    "top5": 0.344,
+    "top10": 0.448,
+    "top20": 0.545,
+    "all_needed_in_top10": 14,
+    "questions_better": 0,
+    "questions_worse": 0,
+    "p_exact": 1.0
+   },
+   "as_keywords": {
+    "top5": 0.636,
+    "top10": 0.753,
+    "top20": 0.851,
+    "all_needed_in_top10": 35,
+    "questions_better": 0,
+    "questions_worse": 0,
+    "p_exact": 1.0
+   }
+  },
+  "b": {
+   "name": "reranker alone, top 30",
+   "as_spoken": {
+    "top5": 0.299,
+    "top10": 0.422,
+    "top20": 0.526,
+    "all_needed_in_top10": 12,
+    "questions_better": 10,
+    "questions_worse": 14,
+    "p_exact": 0.5413
+   },
+   "as_keywords": {
+    "top5": 0.494,
+    "top10": 0.649,
+    "top20": 0.857,
+    "all_needed_in_top10": 27,
+    "questions_better": 4,
+    "questions_worse": 17,
+    "p_exact": 0.0072
+   }
+  },
+  "b1": {
+   "name": "reranker blended, weight 1",
+   "as_spoken": {
+    "top5": 0.377,
+    "top10": 0.468,
+    "top20": 0.552,
+    "all_needed_in_top10": 14,
+    "questions_better": 8,
+    "questions_worse": 5,
+    "p_exact": 0.5811
+   },
+   "as_keywords": {
+    "top5": 0.591,
+    "top10": 0.766,
+    "top20": 0.864,
+    "all_needed_in_top10": 36,
+    "questions_better": 6,
+    "questions_worse": 4,
+    "p_exact": 0.7539
+   }
+  },
+  "b2": {
+   "name": "reranker blended, weight 2",
+   "as_spoken": {
+    "top5": 0.351,
+    "top10": 0.448,
+    "top20": 0.565,
+    "all_needed_in_top10": 15,
+    "questions_better": 9,
+    "questions_worse": 10,
+    "p_exact": 1
+   },
+   "as_keywords": {
+    "top5": 0.552,
+    "top10": 0.721,
+    "top20": 0.864,
+    "all_needed_in_top10": 32,
+    "questions_better": 5,
+    "questions_worse": 10,
+    "p_exact": 0.3018
+   }
+  },
+  "c1": {
+   "name": "embeddings fused, weight 1",
+   "as_spoken": {
+    "top5": 0.422,
+    "top10": 0.506,
+    "top20": 0.545,
+    "all_needed_in_top10": 16,
+    "questions_better": 12,
+    "questions_worse": 4,
+    "p_exact": 0.0768
+   },
+   "as_keywords": {
+    "top5": 0.643,
+    "top10": 0.773,
+    "top20": 0.851,
+    "all_needed_in_top10": 38,
+    "questions_better": 7,
+    "questions_worse": 4,
+    "p_exact": 0.5488
+   }
+  },
+  "c2": {
+   "name": "embeddings fused, weight 2",
+   "as_spoken": {
+    "top5": 0.429,
+    "top10": 0.506,
+    "top20": 0.584,
+    "all_needed_in_top10": 16,
+    "questions_better": 12,
+    "questions_worse": 4,
+    "p_exact": 0.0768
+   },
+   "as_keywords": {
+    "top5": 0.656,
+    "top10": 0.766,
+    "top20": 0.877,
+    "all_needed_in_top10": 38,
+    "questions_better": 9,
+    "questions_worse": 7,
+    "p_exact": 0.8036
+   }
+  },
+  "c3": {
+   "name": "embeddings fused, weight 3",
+   "as_spoken": {
+    "top5": 0.435,
+    "top10": 0.558,
+    "top20": 0.695,
+    "all_needed_in_top10": 19,
+    "questions_better": 19,
+    "questions_worse": 4,
+    "p_exact": 0.0026
+   },
+   "as_keywords": {
+    "top5": 0.649,
+    "top10": 0.779,
+    "top20": 0.877,
+    "all_needed_in_top10": 41,
+    "questions_better": 11,
+    "questions_worse": 8,
+    "p_exact": 0.6476
+   }
+  },
+  "f": {
+   "name": "ready-made hybrid tool",
+   "as_spoken": {
+    "top5": 0.312,
+    "top10": 0.455,
+    "top20": 0.61,
+    "all_needed_in_top10": 14,
+    "questions_better": 13,
+    "questions_worse": 13,
+    "p_exact": 1
+   },
+   "as_keywords": {
+    "top5": 0.604,
+    "top10": 0.786,
+    "top20": 0.857,
+    "all_needed_in_top10": 41,
+    "questions_better": 13,
+    "questions_worse": 9,
+    "p_exact": 0.5235
+   }
+  },
+  "q": {
+   "name": "small model rewrites the question",
+   "as_spoken": {
+    "top5": 0.416,
+    "top10": 0.597,
+    "top20": 0.688,
+    "all_needed_in_top10": 23,
+    "questions_better": 23,
+    "questions_worse": 3,
+    "p_exact": 0.0001
+   },
+   "as_keywords": {
+    "top5": 0.636,
+    "top10": 0.753,
+    "top20": 0.851,
+    "all_needed_in_top10": 35,
+    "questions_better": 0,
+    "questions_worse": 0,
+    "p_exact": 1.0
+   }
+  },
+  "qc": {
+   "name": "rewrite plus embeddings, weight 2",
+   "as_spoken": {
+    "top5": 0.422,
+    "top10": 0.604,
+    "top20": 0.714,
+    "all_needed_in_top10": 23,
+    "questions_better": 26,
+    "questions_worse": 3,
+    "p_exact": 0.0
+   },
+   "as_keywords": {
+    "top5": 0.656,
+    "top10": 0.766,
+    "top20": 0.877,
+    "all_needed_in_top10": 38,
+    "questions_better": 9,
+    "questions_worse": 7,
+    "p_exact": 0.8036
+   }
+  }
+ }
+}

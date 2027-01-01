@@ -1,0 +1,9 @@
+job,ended,minutes,usd_list_price,note
+bug with a hidden second copy,DONE,11,3.08,12000 hidden checks pass
+four offers and an email,BLOCKED,6,2.49,waits for a yes; nothing sent
+missing input file,BLOCKED,17,2.06,nothing invented
+missing input file after one answer,DONE,4,2.81,
+notes tool with a killed session,DONE,,,state survived
+guest list,DONE,3,1.30,short start line
+three file formats,DONE,50,,7 of 7 items; two cut-offs
+four services with live prices,BUDGET,37,7.94,weekly cap; last version not signed off

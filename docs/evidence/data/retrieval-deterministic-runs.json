@@ -1,0 +1,154 @@
+{
+ "what": "searches scored without a model: right note in the first 1 / 5 hits, mean reciprocal rank",
+ "2026_09_26_46_questions": {
+  "keyword_before": [
+   0.57,
+   0.74,
+   0.64
+  ],
+  "keyword_after": [
+   0.65,
+   0.8,
+   0.72
+  ],
+  "hybrid_before": [
+   0.33,
+   0.65,
+   0.45
+  ],
+  "hybrid_after_fixes_and_reranker": [
+   0.7,
+   0.89,
+   0.78
+  ],
+  "vector_after": [
+   0.72,
+   0.91,
+   0.8
+  ],
+  "p50_ms": {
+   "keyword_before": 85,
+   "keyword_after": 34,
+   "hybrid_after": 1500
+  }
+ },
+ "2026_10_01_same_46": {
+  "keyword_only": [
+   0.7,
+   0.91,
+   0.79
+  ],
+  "with_vector_fallback": [
+   0.7,
+   0.91,
+   0.79
+  ],
+  "p50_ms": {
+   "keyword_only": 51,
+   "hybrid_tool": 1900
+  }
+ },
+ "2026_10_04_chunk_index_hit5": {
+  "held_out_130": [
+   100,
+   110
+  ],
+  "history_archive_16": [
+   8,
+   15
+  ],
+  "blind_set_147": {
+   "gain": 0.027,
+   "interval95": [
+    0,
+    0.061
+   ]
+  },
+  "blind_set_166": {
+   "gain": 0.03,
+   "interval95": [
+    -0.012,
+    0.072
+   ]
+  },
+  "mark": "+0.05 with interval above zero on the blind sets: failed; shipped because all nine sets were level or better"
+ },
+ "2026_10_07_as_typed": {
+  "round1_hit5": [
+   0.829,
+   [
+    0.761,
+    0.881
+   ]
+  ],
+  "round2_hit5": [
+   0.871,
+   [
+    0.809,
+    0.915
+   ]
+  ],
+  "second_language_question_english_note": "13/17"
+ },
+ "2026_11_07_query_variations": {
+  "base": {
+   "hit5": 73,
+   "mrr": 0.7348,
+   "n": 82
+  },
+  "with_two_rewordings": {
+   "hit5": 76,
+   "mrr": 0.7444,
+   "w_alt": 1.0,
+   "alts_per_query": 2
+  },
+  "shuffled_control": {
+   "hit5": 61,
+   "mrr": 0.6862
+  },
+  "gained": 3,
+  "lost": 0,
+  "p95_ms": {
+   "one_search": 160,
+   "with_two": 848
+  }
+ },
+ "2026_11_06_weak_match_flag": {
+  "auc": 0.9788,
+  "rule": "best bm25 score of the first three hits weaker than the threshold, queries of three or more terms",
+  "threshold": -21.0,
+  "flagged": {
+   "hit": 0.065,
+   "miss": 0.152,
+   "off": 0.946
+  },
+  "n": {
+   "hit": 247,
+   "miss": 33,
+   "off": 37
+  }
+ },
+ "2026_12_22_index_columns_308_questions_hit5": {
+  "base": 263,
+  "title_heading_path_row": 263,
+  "three_model_written_phrases_as_rows": 264,
+  "phrases_as_own_list": [
+   262,
+   264
+  ],
+  "mark": "0.92 (283 of 308)"
+ },
+ "2026_12_22_speed_ms": {
+  "before": {
+   "p50": 259,
+   "p95": 366
+  },
+  "after": {
+   "p50": 178,
+   "p95": 224
+  },
+  "old_against_old_median": 1,
+  "paired_calls": 180,
+  "identical_command_lines": 434
+ }
+}

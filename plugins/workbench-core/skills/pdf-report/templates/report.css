@@ -1,0 +1,181 @@
+/* pdf-report: report.css. Change only the tokens in :root to match your brand (BRAND_SPEC.md); the rules below use tokens.
+   Margin boxes cannot read :root variables in Edge, so the few colours inside @page are literals: keep them in step.
+   Page size comes from build_pdf.py (--page A4|Letter) as --page-h plus an @page size rule; your own @page size wins.
+   The page parts below are shown in use in parts.html. Colour means something: the accent marks data and the one thing to decide,
+   the alert colour marks a target that was missed. Everything else is ink, grey and white, so it survives a black and white printer. */
+:root {
+  --color-ink: #17202a;
+  --color-muted: #56616c;
+  --color-accent: #0b5cad;
+  --color-accent-ink: #ffffff;
+  --color-alert: #a63d12;
+  --color-tint: #eaf1f9;       /* behind the decision */
+  --color-panel: #f3f4f5;      /* behind figures and grouped notes */
+  --color-quiet: #b9c2cb;      /* data that is only there to compare with */
+  --color-rule: #d5dae0;
+  --color-cover: #0a3566;
+  --color-cover-ink: #ffffff;
+  --font-body: "Segoe UI", Calibri, "Helvetica Neue", Arial, sans-serif;
+  --font-head: var(--font-body);
+  --font-mono: Consolas, "Courier New", monospace;
+  --size-small: 9pt;           /* type scale: 9, 10.5, 12.5, 16, 25 */
+  --size-body: 10.5pt;
+  --size-lead: 12.5pt;
+  --size-h2: 16pt;
+  --size-h1: 25pt;
+  --space-1: 4pt;              /* spacing grid: 4, 8, 12, 16, 24 */
+  --space-2: 8pt;
+  --space-3: 12pt;
+  --space-4: 16pt;
+  --space-5: 24pt;
+  --row: 5pt;                  /* padding above and below a table row: 4 to 8pt settles a page that is a little too full or too short */
+  --chart-h: 46mm;             /* height of a column chart, for the same purpose: 38 to 70mm */
+  --page-h: 296mm;             /* cover height: the page height minus 1 mm, never the full page (a full-height cover adds a blank page) */
+}
+
+@page {
+  margin: 18mm 18mm 23mm;
+  @top-right { content: ""; font: 8.5pt "Segoe UI", Calibri, Arial, sans-serif; color: #56616c; }
+  @bottom-left { content: ""; width: 75%; vertical-align: top; margin-top: 7mm; padding-top: 5pt; border-top: 0.5pt solid #b9c2cb; font: 8.5pt "Segoe UI", Calibri, Arial, sans-serif; color: #56616c; }
+  @bottom-right { content: "Page " counter(page) " of " counter(pages); width: 25%; vertical-align: top; margin-top: 7mm; padding-top: 5pt; border-top: 0.5pt solid #b9c2cb; font: 8.5pt "Segoe UI", Calibri, Arial, sans-serif; color: #56616c; }
+}
+@page cover { margin: 0; @top-right { content: none; } @bottom-left { content: none; border: 0; } @bottom-right { content: none; border: 0; } }
+
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+  margin: 0; color: var(--color-ink); font-family: var(--font-body); font-size: var(--size-body); line-height: 1.5;
+  font-variant-ligatures: none; font-variant-numeric: lining-nums; hyphens: manual; overflow-wrap: break-word;
+}
+p, li, dd { orphans: 3; widows: 3; text-wrap: pretty; }
+p { margin: 0 0 var(--space-2); }
+a { color: var(--color-accent); text-decoration: underline; text-underline-offset: 1.5pt; }
+strong { font-weight: 700; }
+small, .muted { color: var(--color-muted); }
+
+h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 700; line-height: 1.2; text-wrap: balance; break-after: avoid; margin: var(--space-5) 0 var(--space-2); }
+h1 { font-size: 20pt; }
+h2 { font-size: var(--size-h2); }
+h3 { font-size: 11.5pt; margin-top: var(--space-4); margin-bottom: var(--space-1); }
+h4 { font-size: var(--size-body); color: var(--color-muted); margin-top: var(--space-3); margin-bottom: var(--space-1); }
+h2 { padding-top: var(--space-2); border-top: 0.75pt solid var(--color-quiet); }      /* a quiet line opens each part of the page */
+:is(.panel, .decide, blockquote, nav, .cover) h2 { padding-top: 0; border-top: 0; }
+h2 + h3 { margin-top: var(--space-2); }
+/* a heading at the very top of a page keeps 1pt of margin: with 0 (or less than 1pt) Edge 155 doubles its bookmark title */
+h1.pb, .chapter, .pb { break-before: page; margin-top: 1pt; }
+main > :first-child { margin-top: 1pt; }
+
+ul, ol { margin: 0 0 var(--space-2); padding-left: 14pt; }
+li { margin: 0 0 var(--space-1); }
+li > ul, li > ol { margin-top: var(--space-1); }
+
+/* ---- title block: <header class="title"><p class="kicker">..</p><h1>..</h1><p class="lead">..</p></header> */
+.title { margin: 0 0 var(--space-4); }
+.kicker { margin: 1pt 0 var(--space-2); color: var(--color-muted); font-size: var(--size-small); }
+.title h1, main > h1:first-child { font-size: var(--size-h1); line-height: 1.12; margin: 1pt 0 var(--space-3); }
+.lead { font-size: var(--size-lead); line-height: 1.45; margin: 0 0 var(--space-3); }
+
+/* ---- key figures: <div class="facts"><div><span>what</span><b>84</b><p><strong>Met.</strong> Target under 90.</p></div> <div class="miss">..</div></div>
+   four stand two by two, three or six stand three in a row */
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2); margin: var(--space-4) 0; break-inside: avoid; }
+.facts:has(> :nth-child(3):last-child), .facts:has(> :nth-child(6):last-child) { grid-template-columns: repeat(3, 1fr); }
+.facts > div { padding: var(--space-3) var(--space-4); border-radius: 4pt; background: var(--color-panel); font-size: 9.5pt; line-height: 1.4; }
+.facts span { display: block; }
+.facts b { display: block; font-family: var(--font-head); font-weight: 700; font-size: 25pt; line-height: 1.2; }
+.facts p { margin: 0; color: var(--color-muted); }
+.facts p strong { color: var(--color-ink); }
+.facts .miss b, .facts .miss p strong { color: var(--color-alert); }
+
+/* ---- panels: .panel groups things that belong together, .decide is the one thing the reader must decide (once in a document) */
+blockquote, .callout, .panel, .decide {
+  margin: var(--space-4) 0; padding: var(--space-3) var(--space-4); background: var(--color-panel); border-radius: 4pt; break-inside: avoid;
+}
+.decide { background: var(--color-tint); border: 1pt solid var(--color-accent); }
+:is(blockquote, .callout, .panel, .decide) > :first-child { margin-top: 0; }
+:is(blockquote, .callout, .panel, .decide) > :last-child, .panel li:last-child, .decide li:last-child { margin-bottom: 0; }
+.decide > :is(h2, h3):first-child { font-size: 13pt; color: var(--color-accent); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--space-5); break-inside: avoid; }
+.two > * { min-width: 0; }
+.two > .panel, .two > .decide { margin: 0; }
+
+pre, code { font-family: var(--font-mono); font-size: 9pt; }
+pre { margin: var(--space-3) 0; padding: var(--space-2) var(--space-3); background: var(--color-panel); white-space: pre-wrap; overflow-wrap: anywhere; break-inside: avoid; }
+hr { border: 0; border-top: 0.5pt solid var(--color-rule); margin: var(--space-3) 0; }
+
+/* ---- tables: hairlines, no fills. class="num" right-aligns a number, tr.pick is the row the text is about, tr.total the sum */
+table { width: 100%; border-collapse: collapse; table-layout: auto; margin: var(--space-2) 0 var(--space-3); font-size: 10pt; line-height: 1.4; font-variant-numeric: tabular-nums; }
+table.fixed { table-layout: fixed; }   /* with <colgroup> widths; build_pdf.py adds both to every Markdown table, sized by the text in each column */
+table.fixed th, table.fixed td { overflow-wrap: anywhere; }   /* never in an auto table: it shrinks every column to one character */
+caption { caption-side: top; text-align: left; font-weight: 700; font-size: 11.5pt; padding-bottom: var(--space-1); break-after: avoid; }
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+th, td { padding: var(--row) 5pt; text-align: left; vertical-align: top; border-bottom: 0.5pt solid var(--color-rule); }
+th:first-child, td:first-child { padding-left: 0; }
+th:last-child, td:last-child { padding-right: 0; }
+thead th { vertical-align: bottom; font-size: var(--size-small); font-weight: 700; border-bottom: 1pt solid var(--color-ink); }
+th.num, td.num { text-align: right; }
+tr.total > * { font-weight: 700; }
+tr:has(+ tr.total) > * { border-bottom: 1pt solid var(--color-ink); }
+tr.pick > * { --bar: var(--color-accent); font-weight: 700; color: var(--color-accent); }
+tr.pick > *, tr:has(+ tr.pick) > * { border-bottom: 1pt solid var(--color-accent); }
+thead tr:has(+ tr.pick) > *, thead tr > * { border-bottom-color: var(--color-ink); }
+.miss { color: var(--color-alert); font-weight: 700; }
+.facts .miss { color: inherit; font-weight: inherit; }
+th.bar, td.bar { padding-left: 16pt; white-space: nowrap; }      /* a small bar beside its number: <td class="bar"><i style="--v:71"></i>71%</td>, --v from 0 to 100 */
+td.bar i { display: inline-block; width: 22mm; height: 8pt; margin-right: 6pt; vertical-align: -0.5pt; background: linear-gradient(var(--bar, var(--color-quiet)) 0 0) 0 0 / calc(var(--v) * 1%) 100% no-repeat var(--color-panel); }
+table.plan td:first-child { white-space: nowrap; font-weight: 700; padding-right: var(--space-4); }   /* actions: when, what, why or who */
+
+/* ---- figures. Charts are drawn from the numbers by the stylesheet, so nobody computes coordinates: see parts.html and charts-svg.md */
+figure { margin: var(--space-3) 0 var(--space-4); break-inside: avoid; }
+figure > h3:first-child { margin-top: 0; margin-bottom: var(--space-2); }
+figcaption { margin-top: var(--space-2); color: var(--color-muted); font-size: var(--size-small); line-height: 1.4; }
+img, svg { max-width: 100%; height: auto; }
+
+/* columns: <div class="cols" style="--max:160; --target:90"> <div style="--v:148"><i><b>148</b></i><span>April</span></div> .. <em>Target: under 90</em></div>
+   The value stands inside the top of its column and the target line runs behind the columns, so the two never collide. */
+.cols { position: relative; display: flex; align-items: flex-end; gap: 4%; padding-top: 15pt; }
+.cols > div { position: relative; flex: 1; min-width: 0; text-align: center; font-size: var(--size-small); line-height: 14pt; }
+.cols i { position: relative; z-index: 1; display: block; height: calc(var(--v) / var(--max) * var(--chart-h)); background: var(--color-quiet); border-radius: 2pt 2pt 0 0; font-style: normal; color: var(--color-ink); }
+.cols b { position: absolute; left: 0; right: 0; top: 3pt; font-size: 10.5pt; }
+.cols .mark i { background: var(--color-accent); color: var(--color-accent-ink); }
+.cols .low b { top: auto; bottom: 100%; color: var(--color-ink); }        /* a column too short to hold its number */
+.cols span { display: block; margin: 0 -8%; padding-top: 3pt; height: 17pt; white-space: nowrap; }
+.cols:has(> em) { --side: 25mm; padding-right: var(--side); }
+.cols::after { content: ""; position: absolute; left: 0; right: var(--side, 0mm); bottom: 17pt; z-index: 2; border-top: 0.75pt solid var(--color-muted); }
+.cols > em { position: absolute; left: 0; right: var(--side); bottom: calc(17pt + var(--target) / var(--max) * var(--chart-h)); border-top: 1pt dashed var(--color-ink);
+  font-style: normal; font-size: var(--size-small); line-height: 0; text-indent: calc(100% + 4pt); white-space: nowrap; }
+.cols small { position: absolute; left: -14%; bottom: 17pt; height: calc(var(--chart-h) + 15pt); padding-left: 4pt; border-left: 0.75pt solid var(--color-muted); white-space: nowrap; font-size: var(--size-small); line-height: 11pt; }
+
+/* bars: <div class="bars" style="--max:9.7"> <div class="mark" style="--v:9.7"><span>Lock</span><i></i><b>9.7 days</b></div> .. */
+.bars { display: grid; grid-template-columns: max-content 1fr; gap: 5pt var(--space-3); font-size: 10pt; line-height: 14pt; }
+.bars > div { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; align-items: center; }
+.bars span { grid-column: 1; }
+.bars i { grid-column: 2; grid-row: 1; height: 13pt; width: calc(var(--v) / var(--max) * 82%); background: var(--color-quiet); border-radius: 0 2pt 2pt 0; }
+.bars b { grid-column: 2; grid-row: 1; margin-left: calc(var(--v) / var(--max) * 82% + 5pt); white-space: nowrap; }
+.bars .mark i { background: var(--color-accent); }
+
+.sources, .footnote { margin-top: var(--space-4); font-size: var(--size-small); line-height: 1.4; color: var(--color-muted); }
+.footnote hr { display: none; }
+
+/* cover: page-sized, full bleed, no running header or footer */
+.cover {
+  page: cover; height: var(--page-h); padding: 70mm 22mm 24mm; background: var(--color-cover); color: var(--color-cover-ink);
+  display: flex; flex-direction: column; justify-content: flex-end; break-after: page;
+}
+.cover h1 { font-size: 34pt; line-height: 1.1; color: var(--color-cover-ink); margin: 0 0 var(--space-3); }
+.cover .subtitle { font-size: 14pt; margin: 0 0 var(--space-5); opacity: 0.9; }
+.cover .meta { font-size: 10.5pt; margin: 0; }
+.cover .tag { align-self: flex-start; margin-top: var(--space-3); padding: 2pt 8pt; border: 1pt solid var(--color-cover-ink); border-radius: 2pt; font-size: 9pt; }
+
+/* contents: the page numbers sit in fixed-width cells so writing them in never reflows the page */
+nav.toc { break-after: page; }
+nav.toc h2 { margin-top: 1pt; }
+nav.toc ol { list-style: none; margin: 0; padding: 0; }
+nav.toc li { margin: 0; padding: 3pt 0; }
+nav.toc li.l1 { font-weight: 700; padding-top: 7pt; }
+nav.toc li.l2 { padding-left: 14pt; }
+nav.toc a { display: flex; align-items: baseline; color: inherit; text-decoration: none; }
+nav.toc .t { flex: 0 1 auto; }
+nav.toc .dots { flex: 1 1 auto; margin: 0 4pt; border-bottom: 0.5pt solid var(--color-rule); }
+nav.toc .n { flex: 0 0 2.4em; text-align: right; font-variant-numeric: tabular-nums; }
+nav.toc.nonum .n, nav.toc.nonum .dots { display: none; }

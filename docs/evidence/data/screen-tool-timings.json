@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-16 to 2026-12-23",
+ "looks": {
+  "screen": {
+   "n": 35,
+   "capture_ms": {
+    "median": 39,
+    "min": 28,
+    "p90": 69,
+    "max": 78
+   },
+   "png_ms": {
+    "median": 119,
+    "min": 95,
+    "p90": 148,
+    "max": 2944
+   },
+   "total_ms": {
+    "median": 156,
+    "min": 132,
+    "p90": 187,
+    "max": 3023
+   }
+  },
+  "window": {
+   "n": 19,
+   "capture_ms": {
+    "median": 20,
+    "min": 16,
+    "p90": 25,
+    "max": 33
+   },
+   "png_ms": {
+    "median": 173,
+    "min": 90,
+    "p90": 223,
+    "max": 318
+   },
+   "total_ms": {
+    "median": 194,
+    "min": 123,
+    "p90": 244,
+    "max": 340
+   }
+  }
+ },
+ "looks_all_total_ms": {
+  "median": 168.5,
+  "min": 123,
+  "p90": 237,
+  "max": 3023
+ },
+ "live_click_lines_ms": [
+  108,
+  108,
+  109,
+  110,
+  110,
+  111,
+  111,
+  111,
+  111,
+  111
+ ],
+ "click_ring_pause_ms": 100,
+ "hidden_desktop_check_2026-12-23": {
+  "window": "8 controls",
+  "walk_ms_medians_of_3_runs": [
+   10.1,
+   11.0,
+   9.7
+  ],
+  "control_under_point_with_ancestors_ms_medians_of_3_runs": [
+   4.2,
+   5.4,
+   4.2
+  ],
+  "find_ms_medians_of_3_runs": [
+   9.9,
+   11.2,
+   10.3
+  ]
+ },
+ "note": "looks and live_click_lines: our own clicking tool, not in the kit"
+}

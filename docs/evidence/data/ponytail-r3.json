@@ -1,0 +1,209 @@
+{
+ "about": "Round 3, 2026-10-19. Same twelve tickets, both models at xhigh, 264 sessions in all rounds of that day. One repetition per arm, two for the rules-text arms.",
+ "claude-opus-5-5 xhigh": {
+  "arms": {
+   "none": {
+    "sessions": 12,
+    "usd_per_ticket": 0.761,
+    "turns": 24.6,
+    "source_lines": 104.0,
+    "test_lines": 71.0,
+    "completeness_0_3": 2.92,
+    "overbuild": 0.5
+   },
+   "hook_first_write": {
+    "sessions": 12,
+    "usd_per_ticket": 0.695,
+    "turns": 23.2,
+    "source_lines": 83.0,
+    "test_lines": 44.0,
+    "completeness_0_3": 2.92,
+    "overbuild": 0.33
+   },
+   "hook_first_read": {
+    "sessions": 12,
+    "usd_per_ticket": 0.456,
+    "turns": 17.8,
+    "source_lines": 34.0,
+    "test_lines": 32.0,
+    "completeness_0_3": 2.92,
+    "overbuild": 0.12
+   },
+   "plugin_with_map": {
+    "sessions": 12,
+    "usd_per_ticket": 0.273,
+    "turns": 10.8,
+    "source_lines": 39.0,
+    "test_lines": 23.0,
+    "completeness_0_3": 2.88,
+    "overbuild": 0.04
+   },
+   "plugin_without_map": {
+    "sessions": 12,
+    "usd_per_ticket": 0.334,
+    "turns": 13.6,
+    "source_lines": 32.0,
+    "test_lines": 26.0,
+    "completeness_0_3": 2.92,
+    "overbuild": 0.17
+   },
+   "rules_text_v4_10": {
+    "sessions": 24,
+    "usd_per_ticket": 0.306,
+    "turns": 13.1,
+    "source_lines": 38.0,
+    "test_lines": 24.0,
+    "completeness_0_3": 2.9,
+    "overbuild": 0.08
+   },
+   "rules_text_v5_3_2": {
+    "sessions": 24,
+    "usd_per_ticket": 0.31,
+    "turns": 13.0,
+    "source_lines": 39.0,
+    "test_lines": 25.0,
+    "completeness_0_3": 2.9,
+    "overbuild": 0.17
+   },
+   "rules_and_map": {
+    "sessions": 12,
+    "usd_per_ticket": 0.257,
+    "turns": 10.8,
+    "source_lines": 46.0,
+    "test_lines": 23.0,
+    "completeness_0_3": 2.88,
+    "overbuild": 0.04
+   },
+   "rules_text_ultra": {
+    "sessions": 12,
+    "usd_per_ticket": 0.327,
+    "turns": 13.3,
+    "source_lines": 26.0,
+    "test_lines": 23.0,
+    "completeness_0_3": 2.92,
+    "overbuild": 0.12
+   }
+  },
+  "cost_ratio_90ci": {
+   "hook_first_write / none": [0.85, 0.76, 0.94],
+   "hook_first_read / none": [0.62, 0.53, 0.72],
+   "plugin_with_map / none": [0.37, 0.29, 0.46],
+   "plugin_without_map / none": [0.47, 0.37, 0.58],
+   "rules_text_v4_10 / none": [0.41, 0.33, 0.52],
+   "rules_text_v5_3_2 / none": [0.42, 0.34, 0.51],
+   "rules_and_map / none": [0.36, 0.29, 0.46],
+   "rules_text_ultra / none": [0.44, 0.36, 0.54],
+   "rules_text_v5_3_2 / rules_text_v4_10": [1.01, 0.95, 1.08],
+   "hook_first_write / rules_text_v5_3_2": [2.03, 1.59, 2.65],
+   "rules_text_ultra / rules_text_v5_3_2": [1.05, 0.96, 1.16],
+   "plugin_without_map / plugin_with_map": [1.26, 1.16, 1.36],
+   "hook_first_read / rules_text_v5_3_2": [1.47, 1.31, 1.68],
+   "hook_first_read / hook_first_write": [0.73, 0.6, 0.87],
+   "rules_and_map / rules_text_v5_3_2": [0.87, 0.77, 0.96],
+   "rules_and_map / plugin_with_map": [0.99, 0.84, 1.14]
+  }
+ },
+ "claude-sonnet-5-5 xhigh": {
+  "arms": {
+   "none": {
+    "sessions": 12,
+    "usd_per_ticket": 0.254,
+    "turns": 22.2,
+    "source_lines": 72.0,
+    "test_lines": 72.0,
+    "completeness_0_3": 2.92,
+    "overbuild": 0.38
+   },
+   "hook_first_write": {
+    "sessions": 12,
+    "usd_per_ticket": 0.241,
+    "turns": 21.5,
+    "source_lines": 55.0,
+    "test_lines": 44.0,
+    "completeness_0_3": 2.92,
+    "overbuild": 0.38
+   },
+   "hook_first_read": {
+    "sessions": 12,
+    "usd_per_ticket": 0.159,
+    "turns": 15.0,
+    "source_lines": 50.0,
+    "test_lines": 34.0,
+    "completeness_0_3": 2.92,
+    "overbuild": 0.12
+   },
+   "plugin_with_map": {
+    "sessions": 12,
+    "usd_per_ticket": 0.127,
+    "turns": 10.9,
+    "source_lines": 44.0,
+    "test_lines": 27.0,
+    "completeness_0_3": 2.92,
+    "overbuild": 0.17
+   },
+   "plugin_without_map": {
+    "sessions": 12,
+    "usd_per_ticket": 0.148,
+    "turns": 13.8,
+    "source_lines": 44.0,
+    "test_lines": 29.0,
+    "completeness_0_3": 2.92,
+    "overbuild": 0.0
+   },
+   "rules_text_v4_10": {
+    "sessions": 24,
+    "usd_per_ticket": 0.114,
+    "turns": 12.1,
+    "source_lines": 35.0,
+    "test_lines": 21.0,
+    "completeness_0_3": 2.9,
+    "overbuild": 0.08
+   },
+   "rules_text_v5_3_2": {
+    "sessions": 24,
+    "usd_per_ticket": 0.118,
+    "turns": 12.1,
+    "source_lines": 46.0,
+    "test_lines": 25.0,
+    "completeness_0_3": 2.9,
+    "overbuild": 0.12
+   },
+   "rules_and_map": {
+    "sessions": 12,
+    "usd_per_ticket": 0.101,
+    "turns": 9.7,
+    "source_lines": 46.0,
+    "test_lines": 22.0,
+    "completeness_0_3": 2.88,
+    "overbuild": 0.0
+   },
+   "rules_text_ultra": {
+    "sessions": 12,
+    "usd_per_ticket": 0.125,
+    "turns": 12.9,
+    "source_lines": 38.0,
+    "test_lines": 23.0,
+    "completeness_0_3": 2.92,
+    "overbuild": 0.12
+   }
+  },
+  "cost_ratio_90ci": {
+   "hook_first_write / none": [0.96, 0.88, 1.05],
+   "hook_first_read / none": [0.66, 0.57, 0.77],
+   "plugin_with_map / none": [0.51, 0.42, 0.62],
+   "plugin_without_map / none": [0.61, 0.51, 0.72],
+   "rules_text_v4_10 / none": [0.48, 0.4, 0.57],
+   "rules_text_v5_3_2 / none": [0.51, 0.42, 0.6],
+   "rules_and_map / none": [0.41, 0.34, 0.51],
+   "rules_text_ultra / none": [0.52, 0.43, 0.61],
+   "rules_text_v5_3_2 / rules_text_v4_10": [1.05, 0.99, 1.12],
+   "hook_first_write / rules_text_v5_3_2": [1.9, 1.59, 2.28],
+   "rules_text_ultra / rules_text_v5_3_2": [1.02, 0.94, 1.1],
+   "plugin_without_map / plugin_with_map": [1.2, 1.1, 1.3],
+   "hook_first_read / rules_text_v5_3_2": [1.31, 1.21, 1.42],
+   "hook_first_read / hook_first_write": [0.69, 0.58, 0.83],
+   "rules_and_map / rules_text_v5_3_2": [0.82, 0.72, 0.93],
+   "rules_and_map / plugin_with_map": [0.81, 0.73, 0.92]
+  }
+ }
+}

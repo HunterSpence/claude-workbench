@@ -1,0 +1,75 @@
+{
+ "about": "What loads into a request, measured on one heavy setup with Claude Code 2.1.354, 2026-12-22 and 2026-12-23. Tokens. Shares move with your own files and tools.",
+ "fresh_main_session": {
+  "total": 60300,
+  "rules_and_memory_files": 17300,
+  "built_in_tools": 16100,
+  "skill_list": 13100,
+  "start_messages": 6900,
+  "system_prompt": 2200,
+  "mcp_server_instructions": 2300,
+  "agent_list": 1700,
+  "mcp_tools_loaded": 685,
+  "deferred_mcp_tools_not_loaded": 36000,
+  "deferred_built_in_tools_not_loaded": 13900
+ },
+ "opus_subagent_request": {
+  "with_skill_list": 44180,
+  "without_skill_list": 29105
+ },
+ "search_agent_first_request": {
+  "with_rules_files": 30002,
+  "without_rules_files": 11737
+ },
+ "skill_list_versions": [
+  {
+   "version": "61 rare skills as names only",
+   "tokens": 6300,
+   "test": "real sessions",
+   "right_skill_loaded_of": 80,
+   "full_list": 69,
+   "this_version": 57,
+   "p": 0.004
+  },
+  {
+   "version": "rare skills cut to about 20 words",
+   "tokens": 7600,
+   "test": "simulated",
+   "right_skill_loaded_of": 80,
+   "full_list": 77,
+   "this_version": 73
+  },
+  {
+   "version": "22 built-in and account skills as names",
+   "tokens": 9500,
+   "test": "simulated",
+   "right_skill_loaded_of": 115,
+   "full_list": 108,
+   "this_version": 97
+  },
+  {
+   "version": "14 of those with the clearest names",
+   "tokens": 10800,
+   "test": "real sessions",
+   "right_skill_loaded_of": 42,
+   "full_list": 37,
+   "this_version": 34
+  }
+ ],
+ "one_hour_cache_per_agent_cost_change_percent": {
+  "implementer": -43.6,
+  "ops-runner": -32.8,
+  "flagship": 2.2,
+  "security-auditor": 13.3,
+  "breadth": 21.0,
+  "blue-verify": 23.5,
+  "green-team": 25.1,
+  "red-team": 25.9,
+  "researcher": 32.9,
+  "searcher": 39.2
+ },
+ "reply_words": {
+  "Concise (built in)": [392, 384, 353, 381],
+  "Brief": [193, 194, 176, 195]
+ }
+}

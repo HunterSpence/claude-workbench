@@ -1,0 +1,346 @@
+{
+ "about": "One run per cell, same prompt, blind judge who re-checked at least 12 claims. Judge name = model family. Scores 0-10. Cost at list prices without search fees.",
+ "tasks": {
+  "q1": "price table over 14 vendors",
+  "q2": "dated timeline of a public rule",
+  "q3": "list of model releases"
+ },
+ "rows": [
+  {
+   "task": "q1",
+   "model": "claude-fable-5-2",
+   "effort": "high",
+   "scores": {
+    "opus": 9.0
+   },
+   "confirmed_errors": {
+    "opus": 1
+   },
+   "usd": 8.497,
+   "turns": 125,
+   "tool_calls": 124,
+   "seconds": 891,
+   "output_tokens": 59457
+  },
+  {
+   "task": "q1",
+   "model": "claude-fable-5-2",
+   "effort": "low",
+   "scores": {
+    "opus": 6.9
+   },
+   "confirmed_errors": {
+    "opus": 2
+   },
+   "usd": 3.909,
+   "turns": 41,
+   "tool_calls": 40,
+   "seconds": 524,
+   "output_tokens": 31098
+  },
+  {
+   "task": "q1",
+   "model": "claude-opus-5-6",
+   "effort": "high",
+   "scores": {
+    "opus": 7.4
+   },
+   "confirmed_errors": {
+    "opus": 1
+   },
+   "usd": 2.652,
+   "turns": 21,
+   "tool_calls": 39,
+   "seconds": 581,
+   "output_tokens": 34584
+  },
+  {
+   "task": "q1",
+   "model": "claude-opus-5-6",
+   "effort": "low",
+   "scores": {
+    "opus": 7.2
+   },
+   "confirmed_errors": {
+    "opus": 3
+   },
+   "usd": 1.69,
+   "turns": 12,
+   "tool_calls": 21,
+   "seconds": 290,
+   "output_tokens": 19374
+  },
+  {
+   "task": "q1",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "scores": {
+    "opus": 7.1
+   },
+   "confirmed_errors": {
+    "opus": 3
+   },
+   "usd": 1.975,
+   "turns": 15,
+   "tool_calls": 22,
+   "seconds": 411,
+   "output_tokens": 26322
+  },
+  {
+   "task": "q1",
+   "model": "claude-sonnet-5-6",
+   "effort": "high",
+   "scores": {
+    "opus": 7.8
+   },
+   "confirmed_errors": {
+    "opus": 1
+   },
+   "usd": 2.747,
+   "turns": 67,
+   "tool_calls": 83,
+   "seconds": 609,
+   "output_tokens": 52184
+  },
+  {
+   "task": "q1",
+   "model": "claude-sonnet-5-6",
+   "effort": "medium",
+   "scores": {
+    "opus": 6.5
+   },
+   "confirmed_errors": {
+    "opus": 3
+   },
+   "usd": 1.112,
+   "turns": 30,
+   "tool_calls": 40,
+   "seconds": 401,
+   "output_tokens": 31738
+  },
+  {
+   "task": "q2",
+   "model": "claude-fable-5-2",
+   "effort": "high",
+   "scores": {
+    "opus": 8.7
+   },
+   "confirmed_errors": {
+    "opus": 2
+   },
+   "usd": 1.903,
+   "turns": 23,
+   "tool_calls": 26,
+   "seconds": 242,
+   "output_tokens": 16419
+  },
+  {
+   "task": "q2",
+   "model": "claude-fable-5-2",
+   "effort": "low",
+   "scores": {
+    "opus": 8.8
+   },
+   "confirmed_errors": {
+    "opus": 0
+   },
+   "usd": 1.116,
+   "turns": 10,
+   "tool_calls": 9,
+   "seconds": 83,
+   "output_tokens": 7439
+  },
+  {
+   "task": "q2",
+   "model": "claude-opus-5-6",
+   "effort": "high",
+   "scores": {
+    "opus": 9.4
+   },
+   "confirmed_errors": {
+    "opus": 0
+   },
+   "usd": 1.194,
+   "turns": 13,
+   "tool_calls": 20,
+   "seconds": 251,
+   "output_tokens": 13561
+  },
+  {
+   "task": "q2",
+   "model": "claude-opus-5-6",
+   "effort": "low",
+   "scores": {
+    "opus": 9.3
+   },
+   "confirmed_errors": {
+    "opus": 0
+   },
+   "usd": 0.988,
+   "turns": 9,
+   "tool_calls": 14,
+   "seconds": 231,
+   "output_tokens": 11669
+  },
+  {
+   "task": "q2",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "scores": {
+    "opus": 9.5
+   },
+   "confirmed_errors": {
+    "opus": 0
+   },
+   "usd": 0.976,
+   "turns": 9,
+   "tool_calls": 14,
+   "seconds": 223,
+   "output_tokens": 11500
+  },
+  {
+   "task": "q2",
+   "model": "claude-sonnet-5-6",
+   "effort": "high",
+   "scores": {
+    "opus": 9.4
+   },
+   "confirmed_errors": {
+    "opus": 0
+   },
+   "usd": 0.722,
+   "turns": 18,
+   "tool_calls": 27,
+   "seconds": 153,
+   "output_tokens": 18163
+  },
+  {
+   "task": "q2",
+   "model": "claude-sonnet-5-6",
+   "effort": "medium",
+   "scores": {
+    "opus": 8.5
+   },
+   "confirmed_errors": {
+    "opus": 0
+   },
+   "usd": 0.543,
+   "turns": 18,
+   "tool_calls": 20,
+   "seconds": 168,
+   "output_tokens": 13153
+  },
+  {
+   "task": "q3",
+   "model": "claude-fable-5-2",
+   "effort": "high",
+   "scores": {
+    "opus": 8.7
+   },
+   "confirmed_errors": {
+    "opus": 0
+   },
+   "usd": 6.812,
+   "turns": 82,
+   "tool_calls": 81,
+   "seconds": 572,
+   "output_tokens": 44874
+  },
+  {
+   "task": "q3",
+   "model": "claude-fable-5-2",
+   "effort": "low",
+   "scores": {
+    "opus": 8.1
+   },
+   "confirmed_errors": {
+    "opus": 1
+   },
+   "usd": 4.267,
+   "turns": 57,
+   "tool_calls": 57,
+   "seconds": 406,
+   "output_tokens": 24293
+  },
+  {
+   "task": "q3",
+   "model": "claude-opus-5-6",
+   "effort": "high",
+   "scores": {
+    "opus": 8.8
+   },
+   "confirmed_errors": {
+    "opus": 0
+   },
+   "usd": 2.303,
+   "turns": 12,
+   "tool_calls": 37,
+   "seconds": 282,
+   "output_tokens": 25978
+  },
+  {
+   "task": "q3",
+   "model": "claude-opus-5-6",
+   "effort": "low",
+   "scores": {
+    "opus": 9.0
+   },
+   "confirmed_errors": {
+    "opus": 0
+   },
+   "usd": 1.917,
+   "turns": 12,
+   "tool_calls": 28,
+   "seconds": 299,
+   "output_tokens": 20532
+  },
+  {
+   "task": "q3",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "scores": {
+    "opus": 9.0
+   },
+   "confirmed_errors": {
+    "opus": 0
+   },
+   "usd": 1.851,
+   "turns": 12,
+   "tool_calls": 28,
+   "seconds": 166,
+   "output_tokens": 17891
+  },
+  {
+   "task": "q3",
+   "model": "claude-sonnet-5-6",
+   "effort": "high",
+   "scores": {
+    "opus": 8.1
+   },
+   "confirmed_errors": {
+    "opus": 0
+   },
+   "usd": 1.747,
+   "turns": 43,
+   "tool_calls": 51,
+   "seconds": 413,
+   "output_tokens": 34047
+  },
+  {
+   "task": "q3",
+   "model": "claude-sonnet-5-6",
+   "effort": "medium",
+   "scores": {
+    "opus": 7.6
+   },
+   "confirmed_errors": {
+    "opus": 1
+   },
+   "usd": 1.393,
+   "turns": 39,
+   "tool_calls": 42,
+   "seconds": 303,
+   "output_tokens": 23050
+  }
+ ]
+}

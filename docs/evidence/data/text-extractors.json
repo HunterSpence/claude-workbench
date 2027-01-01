@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-22",
+ "reference_tokens_total": 116024,
+ "note": "Reference cut from the full text of each page by hand, so arms that keep all text score 1.00 by construction.",
+ "arms": [
+  {
+   "arm": "all text by line (lxml)",
+   "pages": 20,
+   "text_kept_mean": 1.0,
+   "text_kept_median": 1.0,
+   "pages_kept_90pct": 20,
+   "pages_kept_under_50pct": 0,
+   "extra_words_share_mean": 0.224,
+   "tokens_total": 202469,
+   "ms_median": 16.5
+  },
+  {
+   "arm": "trafilatura 2.4 markdown",
+   "pages": 20,
+   "text_kept_mean": 0.782,
+   "text_kept_median": 0.91,
+   "pages_kept_90pct": 11,
+   "pages_kept_under_50pct": 3,
+   "extra_words_share_mean": 0.064,
+   "tokens_total": 108880,
+   "ms_median": 99.5
+  },
+  {
+   "arm": "trafilatura 2.4, favour recall",
+   "pages": 20,
+   "text_kept_mean": 0.789,
+   "text_kept_median": 0.923,
+   "pages_kept_90pct": 12,
+   "pages_kept_under_50pct": 3,
+   "extra_words_share_mean": 0.062,
+   "tokens_total": 124966,
+   "ms_median": 75.0
+  },
+  {
+   "arm": "trafilatura 2.4, favour recall, links",
+   "pages": 20,
+   "text_kept_mean": 0.75,
+   "text_kept_median": 0.923,
+   "pages_kept_90pct": 12,
+   "pages_kept_under_50pct": 4,
+   "extra_words_share_mean": 0.08,
+   "tokens_total": 116654,
+   "ms_median": 66.5
+  },
+  {
+   "arm": "defuddle 0.19.13",
+   "pages": 20,
+   "text_kept_mean": 0.849,
+   "text_kept_median": 0.921,
+   "pages_kept_90pct": 13,
+   "pages_kept_under_50pct": 2,
+   "extra_words_share_mean": 0.022,
+   "tokens_total": 137347,
+   "ms_median": 986.5
+  },
+  {
+   "arm": "readability 0.6 + turndown",
+   "pages": 20,
+   "text_kept_mean": 0.768,
+   "text_kept_median": 0.908,
+   "pages_kept_90pct": 10,
+   "pages_kept_under_50pct": 5,
+   "extra_words_share_mean": 0.011,
+   "tokens_total": 136015,
+   "ms_median": 738.0
+  },
+  {
+   "arm": "resiliparse 2.1, main content",
+   "pages": 20,
+   "text_kept_mean": 0.787,
+   "text_kept_median": 0.947,
+   "pages_kept_90pct": 13,
+   "pages_kept_under_50pct": 5,
+   "extra_words_share_mean": 0.032,
+   "tokens_total": 126878,
+   "ms_median": 9.5
+  },
+  {
+   "arm": "resiliparse 2.1, all text",
+   "pages": 20,
+   "text_kept_mean": 0.985,
+   "text_kept_median": 0.998,
+   "pages_kept_90pct": 19,
+   "pages_kept_under_50pct": 0,
+   "extra_words_share_mean": 0.223,
+   "tokens_total": 210928,
+   "ms_median": 3.5
+  }
+ ]
+}

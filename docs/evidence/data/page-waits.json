@@ -1,0 +1,568 @@
+{
+ "date": "2026-12-22",
+ "note": "text_lost_pct null = that load did not return the page. Reference = the lines every good fixed-wait load had, so the fixed wait loses 0 by construction.",
+ "test_1_two_loads": [
+  {
+   "page": "listing site 1",
+   "reference_chars": 7775,
+   "fixed_wait": [
+    {
+     "seconds": 9.9,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 10.3,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "until_quiet": [
+    {
+     "seconds": 11.5,
+     "text_lost_pct": 61.9
+    },
+    {
+     "seconds": 10.5,
+     "text_lost_pct": 61.9
+    }
+   ],
+   "until_quiet_half_second": [
+    {
+     "seconds": 15.1,
+     "text_lost_pct": 1.1
+    },
+    {
+     "seconds": 10.5,
+     "text_lost_pct": 2.0
+    }
+   ]
+  },
+  {
+   "page": "news site",
+   "reference_chars": 24828,
+   "fixed_wait": [
+    {
+     "seconds": 13.1,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 12.8,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "until_quiet": [
+    {
+     "seconds": 13.6,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 13.5,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "until_quiet_half_second": [
+    {
+     "seconds": 13.9,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 15.7,
+     "text_lost_pct": 0.0
+    }
+   ]
+  },
+  {
+   "page": "review site",
+   "reference_chars": 15767,
+   "fixed_wait": [
+    {
+     "seconds": 11.0,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 10.2,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "until_quiet": [
+    {
+     "seconds": 22.4,
+     "text_lost_pct": 2.9
+    },
+    {
+     "seconds": 10.5,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "until_quiet_half_second": [
+    {
+     "seconds": 8.7,
+     "text_lost_pct": 2.9
+    },
+    {
+     "seconds": 9.1,
+     "text_lost_pct": 2.9
+    }
+   ]
+  },
+  {
+   "page": "shop A",
+   "reference_chars": 4764,
+   "fixed_wait": [
+    {
+     "seconds": 17.8,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 16.7,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "until_quiet": [
+    {
+     "seconds": 15.6,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 17.1,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "until_quiet_half_second": [
+    {
+     "seconds": 15.5,
+     "text_lost_pct": 20.1
+    },
+    {
+     "seconds": 14.3,
+     "text_lost_pct": 20.1
+    }
+   ]
+  },
+  {
+   "page": "shop B",
+   "reference_chars": 7082,
+   "fixed_wait": [
+    {
+     "seconds": 13.0,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 11.8,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "until_quiet": [
+    {
+     "seconds": 11.8,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 13.5,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "until_quiet_half_second": [
+    {
+     "seconds": 12.7,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 11.0,
+     "text_lost_pct": 0.0
+    }
+   ]
+  },
+  {
+   "page": "shop C",
+   "reference_chars": 17975,
+   "fixed_wait": [
+    {
+     "seconds": 17.6,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 32.2,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "until_quiet": [
+    {
+     "seconds": 8.6,
+     "text_lost_pct": null
+    },
+    {
+     "seconds": 54.9,
+     "text_lost_pct": 2.7
+    }
+   ],
+   "until_quiet_half_second": [
+    {
+     "seconds": 29.3,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 40.8,
+     "text_lost_pct": 9.1
+    }
+   ]
+  },
+  {
+   "page": "shop D",
+   "reference_chars": 5379,
+   "fixed_wait": [
+    {
+     "seconds": 18.6,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 16.1,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "until_quiet": [
+    {
+     "seconds": 18.5,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 19.0,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "until_quiet_half_second": [
+    {
+     "seconds": 22.1,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 14.7,
+     "text_lost_pct": 0.0
+    }
+   ]
+  },
+  {
+   "page": "listing site 2",
+   "reference_chars": 7712,
+   "fixed_wait": [
+    {
+     "seconds": 17.3,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 21.7,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "until_quiet": [
+    {
+     "seconds": 14.7,
+     "text_lost_pct": 50.1
+    },
+    {
+     "seconds": 15.5,
+     "text_lost_pct": 50.1
+    }
+   ],
+   "until_quiet_half_second": [
+    {
+     "seconds": 26.0,
+     "text_lost_pct": 4.1
+    },
+    {
+     "seconds": 27.1,
+     "text_lost_pct": 0.0
+    }
+   ]
+  }
+ ],
+ "test_2_three_loads": [
+  {
+   "page": "listing site 1",
+   "reference_chars": 2969,
+   "fixed_wait": [
+    {
+     "seconds": 12.0,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 9.7,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 9.6,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "shorter_fixed_wait": [
+    {
+     "seconds": 8.0,
+     "text_lost_pct": 9.5
+    },
+    {
+     "seconds": 8.1,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 9.2,
+     "text_lost_pct": 0.0
+    }
+   ]
+  },
+  {
+   "page": "listing site 2",
+   "reference_chars": 3833,
+   "fixed_wait": [
+    {
+     "seconds": 15.4,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 19.4,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 14.8,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "shorter_fixed_wait": [
+    {
+     "seconds": 13.1,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 12.9,
+     "text_lost_pct": 75.0
+    },
+    {
+     "seconds": 12.9,
+     "text_lost_pct": 0.0
+    }
+   ]
+  },
+  {
+   "page": "shop A",
+   "reference_chars": 3808,
+   "fixed_wait": [
+    {
+     "seconds": 19.4,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 19.1,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 19.1,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "shorter_fixed_wait": [
+    {
+     "seconds": 15.7,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 15.2,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 15.4,
+     "text_lost_pct": 0.0
+    }
+   ]
+  },
+  {
+   "page": "review site",
+   "reference_chars": 23894,
+   "fixed_wait": [
+    {
+     "seconds": 10.9,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 10.2,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 12.8,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "shorter_fixed_wait": [
+    {
+     "seconds": 10.3,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 9.9,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 18.9,
+     "text_lost_pct": 0.0
+    }
+   ]
+  },
+  {
+   "page": "news site",
+   "reference_chars": 24025,
+   "fixed_wait": [
+    {
+     "seconds": 18.6,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 14.1,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 12.9,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "shorter_fixed_wait": [
+    {
+     "seconds": 38.6,
+     "text_lost_pct": null
+    },
+    {
+     "seconds": 12.0,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 11.5,
+     "text_lost_pct": 0.0
+    }
+   ]
+  },
+  {
+   "page": "shop B",
+   "reference_chars": 7082,
+   "fixed_wait": [
+    {
+     "seconds": 12.3,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 12.4,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 11.9,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "shorter_fixed_wait": [
+    {
+     "seconds": 11.6,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 10.9,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 10.7,
+     "text_lost_pct": 0.0
+    }
+   ]
+  },
+  {
+   "page": "shop E",
+   "reference_chars": 7077,
+   "fixed_wait": [
+    {
+     "seconds": 13.4,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 11.8,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 11.7,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "shorter_fixed_wait": [
+    {
+     "seconds": 10.3,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 10.6,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 10.1,
+     "text_lost_pct": 0.0
+    }
+   ]
+  },
+  {
+   "page": "shop D",
+   "reference_chars": 5379,
+   "fixed_wait": [
+    {
+     "seconds": 15.6,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 16.6,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 24.1,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "shorter_fixed_wait": [
+    {
+     "seconds": 13.4,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 43.9,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 7.2,
+     "text_lost_pct": null
+    }
+   ]
+  },
+  {
+   "page": "forum",
+   "reference_chars": 4105,
+   "fixed_wait": [
+    {
+     "seconds": 26.5,
+     "text_lost_pct": null
+    },
+    {
+     "seconds": 45.5,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 31.3,
+     "text_lost_pct": 0.0
+    }
+   ],
+   "shorter_fixed_wait": [
+    {
+     "seconds": 14.3,
+     "text_lost_pct": 2.0
+    },
+    {
+     "seconds": 26.3,
+     "text_lost_pct": 0.0
+    },
+    {
+     "seconds": 26.7,
+     "text_lost_pct": 2.0
+    }
+   ]
+  }
+ ]
+}

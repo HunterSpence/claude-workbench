@@ -1,0 +1,132 @@
+{
+ "what": "answers from what the model had after a real compaction; clustered by session",
+ "one_compaction": {
+  "about_735K": {
+   "score": 0.82,
+   "interval95": [
+    0.74,
+    0.91
+   ],
+   "questions": 124,
+   "sessions": 8,
+   "constraint": 0.9,
+   "decision": 0.7,
+   "identifier": 0.86,
+   "status": 0.8
+  },
+  "200K_to_541K": {
+   "score": 0.91,
+   "interval95": [
+    0.86,
+    0.97
+   ],
+   "questions": 84,
+   "sessions": 13,
+   "constraint": 0.91,
+   "decision": 0.86,
+   "identifier": 0.96,
+   "status": 0.89
+  }
+ },
+ "difference_interval95": [
+  -0.02,
+  0.19
+ ],
+ "after_the_next_one": {
+  "pooled": 0.67,
+  "about_735K": {
+   "score": 0.63,
+   "interval95": [
+    0.37,
+    0.93
+   ],
+   "questions": 56,
+   "sessions": 3,
+   "constraint": 0.94,
+   "decision": 0.27
+  },
+  "smaller": {
+   "score": 0.72,
+   "interval95": [
+    0.55,
+    0.95
+   ],
+   "questions": 34,
+   "sessions": 5,
+   "constraint": 0.85,
+   "decision": 0.71
+  }
+ },
+ "user_sentences_kept_by_version": [
+  {
+   "claude_code": "2.1.322",
+   "compactions": 9,
+   "sentences": 490,
+   "kept_in_summary_pct": 17,
+   "kept_in_everything_pct": 17
+  },
+  {
+   "claude_code": "2.1.323",
+   "compactions": 7,
+   "sentences": 214,
+   "kept_in_summary_pct": 58,
+   "kept_in_everything_pct": 60
+  },
+  {
+   "claude_code": "2.1.325",
+   "compactions": 1,
+   "sentences": 9,
+   "kept_in_summary_pct": 100,
+   "kept_in_everything_pct": 100
+  },
+  {
+   "claude_code": "2.1.326",
+   "compactions": 19,
+   "sentences": 1103,
+   "kept_in_summary_pct": 22,
+   "kept_in_everything_pct": 22
+  },
+  {
+   "claude_code": "2.1.330",
+   "compactions": 9,
+   "sentences": 444,
+   "kept_in_summary_pct": 27,
+   "kept_in_everything_pct": 27
+  },
+  {
+   "claude_code": "2.1.331",
+   "compactions": 4,
+   "sentences": 59,
+   "kept_in_summary_pct": 49,
+   "kept_in_everything_pct": 49
+  },
+  {
+   "claude_code": "2.1.332",
+   "compactions": 48,
+   "sentences": 1258,
+   "kept_in_summary_pct": 58,
+   "kept_in_everything_pct": 58
+  },
+  {
+   "claude_code": "2.1.345",
+   "compactions": 23,
+   "sentences": 639,
+   "kept_in_summary_pct": 66,
+   "kept_in_everything_pct": 100
+  },
+  {
+   "claude_code": "2.1.352",
+   "compactions": 4,
+   "sentences": 133,
+   "kept_in_summary_pct": 87,
+   "kept_in_everything_pct": 100
+  },
+  {
+   "claude_code": "2.1.354",
+   "compactions": 4,
+   "sentences": 25,
+   "kept_in_summary_pct": 48,
+   "kept_in_everything_pct": 100
+  }
+ ]
+}

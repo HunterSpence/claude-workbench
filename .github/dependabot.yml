@@ -1,0 +1,7 @@
+# Keeps the pinned actions current. Dependencies of the skills are pinned on purpose and moved by hand, with their tests.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

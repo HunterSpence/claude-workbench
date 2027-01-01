@@ -1,0 +1,27 @@
+date,what,before,after,unit,measure,proof
+2026-09-02,A plugin hook that probed for Python hung on the Store alias,60161,865,ms,one real call,a script that does nothing took 60161 ms through the same launcher
+2026-09-26,"Notes search: stop words dropped, one hit per note",85,34,ms,median,right note in the first five 0.74 -> 0.80
+2026-10-01,Notes search: no fallback to embeddings,218,51,ms,median,0.91 in the first five before and after; p95 3100 -> 68 ms
+2026-10-01,Rebuild of the text index without the embedding models,7.7,3.1,s,one run,same index
+2026-10-01,A hook that searched the home folder for a missing path,3.2,0.14,s,one path,hook test suite
+2026-10-10,Embedding model limited to 2 CPU threads,1.0,0.30-0.48,relative wall time,per search,same results; processor time 7.5 to 12 times lower
+2026-10-19,Replay harness: shell check stubbed and run apart,7,0.1,h,133898 recorded calls,"same verdicts, see the page"
+2026-11-28,Guard started from cached bytecode,71,50,ms,median of 561 recorded calls,561 of 561 answers equal
+2026-11-28,Rust port of a tokenizer (fast-anything),5.82,2.62,s,"median, end to end",274 of 274; planted bug caught
+2026-11-28,Rust port of a whole syntax checker (rust-anything),4.98,0.22,s,"median, end to end","466 of 466; not shipped, not on the live path"
+2026-11-28,Rust port of a small validator called 110751 times,1.432,0.179,s,median of 5,3045 of 3045 held out
+2026-11-29,Rust port of a language detector in a real tool,30.99,18.72,s,live run,output identical; 50136 of 50136 held out
+2026-11-29,Archive scan: each file read once (Python),7.06,6.45,s,"best of 5, alternating",92 of 92 reports equal
+2026-11-29,Notes search app: start-up skipped (Python),5.3,2.4,s,plain query,509 of 509 recorded queries equal
+2026-11-29,Notes search app: exact queries read the database directly,4.3,0.075,s,AND/OR/NOT query,same 509
+2026-12-19,"Guard: worst recorded call, two helpers remembered",1076,303,ms,slowest of 77493,0 decisions changed
+2026-12-22,Security plugin: prompt hook made asynchronous,693,73,ms,"median, 126 and 68 prompts","live telemetry; other sessions, maybe mostly automated"
+2026-12-22,Guard test suite inside one process,481,92,s,"one run each, same busy PC",3378 of 3378 lines equal; 3 planted bugs caught
+2026-12-22,Health check of the notes,159,27,s,one run each,same report; new test
+2026-12-22,One query inside it: one pass over the table,107,0.1,s,one run each,"same counts, also on 3000 mixed fixtures in the review"
+2026-12-22,First read of 1500 new files with 16 threads,6.8,0.47,s,cold read,same bytes
+2026-12-22,"20 test scripts, 4 at a time",45,12,s,one run each,every exit code equal
+2026-12-22,"Notes search: rank first, then fetch the text",259,178,ms,median of 180 paired calls,434 recorded commands equal; p95 366 -> 224 ms
+2026-12-22,End of a session save in the background,8.6-9.2,0.3,s,5 warm runs on a copy,same end state
+2026-12-22,Setup status: eight commands into one parallel command,33,6,s,one run each,"rules moved into code, with tests"
+2026-12-22,Four web searches at once,6.6,1.0-3.7,s,several runs,"result counts checked, see the page"
