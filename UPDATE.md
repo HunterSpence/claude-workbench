@@ -35,10 +35,10 @@ Everything is downloaded at one commit, so it cannot change between your check a
 <!-- pin:start (written by tools/pin_update.py) -->
 | What | Value (commit id, or SHA-256 of the file) |
 |---|---|
-| Commit | `8acafd65139431b9d0dbc72182a37cc8fddf7f5b` |
-| `catalog.json` | `da149ebd484558e3dcb9fe24aa30658ce6f0e935925bc38665e57f5f3cb2a818` |
-| `CATALOG.md` | `9c889f625fcb67b6ee592e22a58e6b05517a11e1c5ec02e9cc7bfe3e2d3b7ba7` |
-| `tools/take.py` | `8a1942008513218c0b7ba1f9c83d18af7806aa441896bc09f5c6c83f019e00d1` |
+| Commit | `1cb4ffa495af7aac856ddcb3a37cb480b2dfc1dc` |
+| `catalog.json` | `7f12a2b99c5961da5309fa8a00bef4f8a1cd1f07fc09168516a0b053f2ab5b20` |
+| `CATALOG.md` | `7d9f7461433b577a97e108d63be5783bb518e373647a271106602c2745385869` |
+| `tools/take.py` | `5311bb8a465ab1e3b5a5dbefb19b98a5b5088e0e7152a669046f0680d920a068` |
 <!-- pin:end -->
 
 If the table says "not pinned yet", you are reading a version that is still being built: do steps 1 and 3 from the web pages, take
